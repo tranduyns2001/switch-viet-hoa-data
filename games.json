@@ -1,7 +1,7 @@
 {
   "catalog_version": 1,
   "store_name": "SWITCH VIET HOA STORE",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "games": [
     {
       "id": "valiant-hearts-the-great-war",
@@ -910,7 +910,7 @@
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Contra-Operation-Galuga/Contra-Operation-Galuga__v1.0882291_dlc-v131072.zip",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co72z7.jpg",
-      "description_vi": "Loạt game Contra huyền thoại đã trở lại! Contra: Operation Galuga là phiên bản hiện đại hóa của tựa game hành động bắn súng kinh điển thập niên 80, với đồ họa và âm thanh hiện đại.",
+      "description_vi": "Loạt game Contra huyền thoại đã trở lại! Contra: Operation Galuga là phiên bản hiện đại hóa của tựa game hành động bắn súng kinh điển từ những năm 80, với đồ họa và âm thanh hiện đại.",
       "release_date": "2024-03-12"
     },
     {
