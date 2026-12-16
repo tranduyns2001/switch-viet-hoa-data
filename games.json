@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "solar-ash",
+      "title_id": "",
+      "name": "solar ash",
+      "genre": "Hành động",
+      "description": "Journey through a surreal, vivid and highly stylized world filled with mystery, wild high-speed traversal, endearing characters, and massive enemy encounters. The Void beckons…",
+      "author": "",
+      "version": "unknown__010083501AB36000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Solar-Ash/Solar-Ash__vunknown__010083501AB36000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co49qe.jpg",
+      "description_vi": "Hành trình xuyên qua một thế giới siêu thực, sống động và đầy phong cách, ngập tràn bí ẩn, những pha di chuyển tốc độ cao ngoạn mục, các nhân vật đáng yêu và những cuộc chạm trán kẻ thù hùng mạnh. Vực Thẳm đang vẫy gọi…",
+      "release_date": "2021-12-02"
+    },
+    {
       "id": "slay-the-spire",
       "title_id": "",
       "name": "slay the spire",
