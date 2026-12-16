@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "rune-factory-4-special-eng",
+      "title_id": "",
+      "name": "rune factory 4 special eng",
+      "genre": "",
+      "description": "See what the heart-pounding newlywed life has in store for you, new to this version of the game! Available in 2019.",
+      "author": "",
+      "version": "unknown__010027100C79A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Rune-Factory-4-Special-Eng/Rune-Factory-4-Special-Eng__vunknown__010027100C79A000.rar",
+      "cover": "",
+      "description_vi": "Hãy khám phá những điều thú vị đang chờ đón bạn trong cuộc sống vợ chồng mới cưới, với những tính năng mới trong phiên bản game này! Có mặt vào năm 2019.",
+      "release_date": "2020-02-25"
+    },
+    {
       "id": "romance-of-the-three-kingdoms-xiv",
       "title_id": "",
       "name": "romance of the three kingdoms xiv",
@@ -1360,20 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockca.jpg",
       "description_vi": "“Bloodstained: Curse of the Moon” sở hữu đầy đủ nét quyến rũ cổ điển đã làm nên sự hấp dẫn của những tựa game hành động 2D huyền thoại thập niên 80.",
       "release_date": "2018-05-23"
-    },
-    {
-      "id": "valiant-hearts-the-great-war",
-      "title_id": "",
-      "name": "valiant hearts the great war",
-      "genre": "Hành động",
-      "description": "Valiant Hearts: The Great War is the story of 4 crossed destinies and a broken love in a world torn apart. Dive into a 2D animated comic book adventure, mixing exploration, action and puzzles.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Valiant-Hearts-The-Great-War/Valiant-Hearts-The-Great-War__vunknown.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25zo.jpg",
-      "description_vi": "Valiant Hearts: The Great War là câu chuyện về 4 số phận giao nhau và một tình yêu tan vỡ trong một thế giới tan nát. Hòa mình vào cuộc phiêu lưu truyện tranh hoạt hình 2D, kết hợp khám phá, hành động và giải đố.",
-      "release_date": "2014-06-24"
     }
   ]
 }
