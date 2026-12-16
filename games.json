@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "final-fantasy-i-remastered",
+      "title_id": "",
+      "name": "final fantasy i remastered",
+      "genre": "",
+      "description": "Coming in 2019, FINAL FANTASY VIII Remastered marks the 20th Anniversary of its original release with a new visual refresh and brings the game’s beloved story to PS4.",
+      "author": "",
+      "version": "unknown__01000EA014150000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Final-Fantasy-I-Remastered/Final-Fantasy-I-Remastered__vunknown__01000EA014150000.rar",
+      "cover": "",
+      "description_vi": "Ra mắt vào năm 2019, FINAL FANTASY VIII Remastered đánh dấu kỷ niệm 20 năm ngày phát hành phiên bản gốc với đồ họa được làm mới và mang câu chuyện được yêu thích của trò chơi lên PS4.",
+      "release_date": "2019-09-02"
+    },
+    {
       "id": "fatal-frame-maiden-of-black-water",
       "title_id": "",
       "name": "fatal frame maiden of black water",
