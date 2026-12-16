@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "skyrim",
+      "title_id": "",
+      "name": "skyrim",
+      "genre": "Nhập vai",
+      "description": "Dragons, long lost to the passages of the Elder Scrolls, have returned and the future of Skyrim hangs in the balance.",
+      "author": "",
+      "version": "unknown__01000A10041EA000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Skyrim/Skyrim__vunknown__01000A10041EA000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ybo.jpg",
+      "description_vi": "Những con rồng, tưởng chừng đã biến mất khỏi lịch sử của Elder Scrolls, nay đã trở lại và tương lai của Skyrim đang bị đe dọa.",
+      "release_date": "2017-11-17"
+    },
+    {
       "id": "skul-the-hero-slayer",
       "title_id": "",
       "name": "skul the hero slayer",
