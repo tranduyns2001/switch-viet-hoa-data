@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "lovechoice",
+      "title_id": "",
+      "name": "lovechoice",
+      "genre": "Nhập vai",
+      "description": "Do you know what love is? This game is trying to give our answer. This game encourages people to have a sensitive and gentle heart. Enjoy!",
+      "author": "",
+      "version": "unknown__0100807015FF4000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/LoveChoice/LoveChoice__vunknown__0100807015FF4000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co45gs.jpg",
+      "description_vi": "Bạn có biết tình yêu là gì không? Trò chơi này đang cố gắng đưa ra câu trả lời. Trò chơi này khuyến khích mọi người có một trái tim nhạy cảm và dịu dàng. Chúc bạn chơi vui vẻ!",
+      "release_date": "2018-09-30"
+    },
+    {
       "id": "lost-ember",
       "title_id": "",
       "name": "lost ember",
@@ -1290,34 +1304,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2i5j.jpg",
       "description_vi": "Xuan-Yuan Sword VII là một game nhập vai hành động (ARPG) lấy bối cảnh lịch sử và thần thoại Trung Quốc. Người chơi sẽ vào vai Taishi Zhao, một kiếm sĩ điềm tĩnh và đáng tin cậy, người vô tình vướng vào một số phận bi thảm.",
       "release_date": "2020-10-28"
-    },
-    {
-      "id": "the-witcher-3",
-      "title_id": "",
-      "name": "the witcher 3",
-      "genre": "Nhập vai",
-      "description": "The Witcher 3: Wild Hunt is an open-world action role-playing game developed by CD Projekt Red.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-Witcher-3/The-Witcher-3__vunknown.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaarl.jpg",
-      "description_vi": "The Witcher 3: Wild Hunt là một trò chơi nhập vai hành động thế giới mở được phát triển bởi CD Projekt Red.",
-      "release_date": "2015-05-19"
-    },
-    {
-      "id": "naruto-x-boruto-ultimate",
-      "title_id": "",
-      "name": "naruto x boruto ultimate",
-      "genre": "Hành động",
-      "description": "The next exciting entry in the STORM series, celebrating the 20th anniversary of Naruto's anime debut, releases 2023!",
-      "author": "",
-      "version": "1.71_us",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/NARUTO-X-BORUTO-Ultimate/Naruto-X-Boruto-Ultimate__v1.71_us.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jto.jpg",
-      "description_vi": "Phần tiếp theo đầy hấp dẫn trong series STORM, kỷ niệm 20 năm ngày ra mắt anime Naruto, sẽ được phát hành vào năm 2023!",
-      "release_date": "2023-11-16"
     }
   ]
 }
