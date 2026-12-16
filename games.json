@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "romance-of-the-three-kingdoms-xiv",
+      "title_id": "",
+      "name": "romance of the three kingdoms xiv",
+      "genre": "Mô phỏng",
+      "description": "The Diplomacy and Strategy Expansion Pack for the series' latest title \"Romance of the Three Kingdoms XIV\" is available at last! An all new world of strategy awaits you.",
+      "author": "",
+      "version": "unknown__0100ED7012DB2000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Romance-of-the-three-Kingdoms-XIV/Romance-of-the-three-Kingdoms-XIV__vunknown__0100ED7012DB2000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ar9.jpg",
+      "description_vi": "Gói mở rộng Ngoại giao và Chiến lược dành cho tựa game mới nhất của series \"Tam Quốc Chí XIV\" cuối cùng cũng đã ra mắt! Một thế giới chiến lược hoàn toàn mới đang chờ đón bạn.",
+      "release_date": "2021-02-10"
+    },
+    {
       "id": "resident-evil-revelations",
       "title_id": "",
       "name": "resident evil revelations",
@@ -1360,34 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25zo.jpg",
       "description_vi": "Valiant Hearts: The Great War là câu chuyện về 4 số phận giao nhau và một tình yêu tan vỡ trong một thế giới tan nát. Hòa mình vào cuộc phiêu lưu truyện tranh hoạt hình 2D, kết hợp khám phá, hành động và giải đố.",
       "release_date": "2014-06-24"
-    },
-    {
-      "id": "unruly-heroes",
-      "title_id": "",
-      "name": "unruly heroes",
-      "genre": "Hành động",
-      "description": "Unruly Heroes is a 2D action-packed adventure game inspired by the famous chinese novel ‘A journey to the west’ better known as the Monkey King Legend.",
-      "author": "",
-      "version": "262144",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Unruly-Heroes/Unruly-Heroes__v262144.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xlc.jpg",
-      "description_vi": "Unruly Heroes là một trò chơi phiêu lưu hành động 2D lấy cảm hứng từ tiểu thuyết nổi tiếng Trung Quốc \"Tây Du Ký\", hay còn được biết đến với tên gọi Truyền thuyết Tôn Ngộ Không.",
-      "release_date": "2019-01-23"
-    },
-    {
-      "id": "ultra-age",
-      "title_id": "",
-      "name": "ultra age",
-      "genre": "Hành động",
-      "description": "Ultra Age follows the story of a young warrior named Age, who embarks on a mission to save humankind from extinction.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Ultra-Age/Ultra-Age__vunknown.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2t7e.jpg",
-      "description_vi": "Ultra Age kể về câu chuyện của một chiến binh trẻ tên Age, người bắt đầu một nhiệm vụ giải cứu nhân loại khỏi nguy cơ tuyệt chủng.",
-      "release_date": "2021-09-09"
     }
   ]
 }
