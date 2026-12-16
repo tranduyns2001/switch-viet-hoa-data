@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "jitsu-squad",
+      "title_id": "",
+      "name": "jitsu squad",
+      "genre": "Hành động",
+      "description": "4 Player Co-op Beat 'Em Up that's all about insanly fast paced action with colour 2D graphics.",
+      "author": "",
+      "version": "unknown__0100A0701949E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Jitsu-Squad/Jitsu-Squad__vunknown__0100A0701949E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2x59.jpg",
+      "description_vi": "Game đối kháng co-op 4 người chơi với đồ họa 2D màu sắc sống động, tập trung vào hành động cực nhanh.",
+      "release_date": "2022-03-29"
+    },
+    {
       "id": "it-takes-two",
       "title_id": "",
       "name": "it takes two",
