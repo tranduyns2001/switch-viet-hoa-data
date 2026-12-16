@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "wallworld",
+      "title_id": "",
+      "name": "wallworld",
+      "genre": "",
+      "description": "Q. What is this game about? A. Palworld is a game about living a slow life with mysterious creatures \"Pal\" or throwing yourself into life-and-death battles with poachers.",
+      "author": "",
+      "version": "unknown__0100E4C01CE9E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/WallWorld/WallWorld__vunknown__0100E4C01CE9E000.rar",
+      "cover": "",
+      "description_vi": "Hỏi: Trò chơi này nói về cái gì? Trả lời: Palworld là một trò chơi về việc sống một cuộc sống chậm rãi với những sinh vật bí ẩn \"Pal\" hoặc lao mình vào những trận chiến sinh tử với những kẻ săn trộm.",
+      "release_date": "2024-01-19"
+    },
+    {
       "id": "trial-of-mana",
       "title_id": "",
       "name": "trial of mana",
@@ -1360,34 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaug7.jpg",
       "description_vi": "Trong Game Dev Tycoon, bạn sẽ tái hiện lịch sử ngành công nghiệp game bằng cách thành lập công ty phát triển trò chơi điện tử của riêng mình vào những năm 80. Hãy tạo ra những tựa game bán chạy nhất.",
       "release_date": "2012-12-10"
-    },
-    {
-      "id": "flynn-son-of-crimson",
-      "title_id": "",
-      "name": "flynn son of crimson",
-      "genre": "Nhập vai",
-      "description": "Traverse a beautifully hand crafted world and unearth the mysteries of a dark past in this fast paced 2D action platformer with metroidvania elements.",
-      "author": "",
-      "version": "unknown__01005F2014B80000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Flynn-son-of-crimson/Flynn-son-of-crimson__vunknown__01005F2014B80000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3tyz.jpg",
-      "description_vi": "Khám phá một thế giới được thiết kế thủ công tuyệt đẹp và hé lộ những bí ẩn của một quá khứ đen tối trong trò chơi hành động platform 2D tốc độ cao với các yếu tố Metroidvania.",
-      "release_date": "2021-09-15"
-    },
-    {
-      "id": "final-fantasy-viii",
-      "title_id": "",
-      "name": "final fantasy viii",
-      "genre": "Nhập vai",
-      "description": "Final Fantasy VIII Remastered features upgraded character models, enhanced Guardian Forces and improved visual effects while preserving the original game’s story and pre-rendered backgrounds.",
-      "author": "",
-      "version": "unknown__01008B900DC0A000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Final-Fantasy-VIII/Final-Fantasy-VIII__vunknown__01008B900DC0A000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobktf.jpg",
-      "description_vi": "Final Fantasy VIII Remastered sở hữu các mô hình nhân vật được nâng cấp, Lực lượng Hộ vệ được tăng cường và hiệu ứng hình ảnh được cải thiện, đồng thời vẫn giữ nguyên cốt truyện và phông nền được dựng sẵn của trò chơi gốc.",
-      "release_date": "2019-09-03"
     }
   ]
 }
