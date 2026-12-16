@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "grand-theft-auto-vice-city",
+      "title_id": "",
+      "name": "grand theft auto vice city",
+      "genre": "Hành động",
+      "description": "Welcome to the 1980s. Experience Tommy Vercetti’s tale of betrayal and revenge in the neon-soaked tropical sprawl of Vice City, a town brimming with excess, ready to be taken over, your way.",
+      "author": "",
+      "version": "unknown__0100182014022000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Grand-Theft-Auto-Vice-City/Grand-Theft-Auto-Vice-City__vunknown__0100182014022000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yz.jpg",
+      "description_vi": "Chào mừng đến với thập niên 1980. Trải nghiệm câu chuyện về sự phản bội và báo thù của Tommy Vercetti tại Vice City rực rỡ sắc màu nhiệt đới, một thành phố tràn ngập sự xa hoa, sẵn sàng bị bạn chiếm lấy theo cách riêng của mình.",
+      "release_date": "2021-11-11"
+    },
+    {
       "id": "grand-theft-auto-san-andreas",
       "title_id": "",
       "name": "grand theft auto san andreas",
@@ -1262,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6nnl.jpg",
       "description_vi": "Super Mario Bros. Wonder là một trò chơi platform màn hình ngang và là phiên bản Super Mario 2D đầu tiên kể từ New Super Mario Bros. U (2012).",
       "release_date": "2023-10-20"
-    },
-    {
-      "id": "shin-chan-shiro-of-coal-town",
-      "title_id": "",
-      "name": "shin chan shiro of coal town",
-      "genre": "Mô phỏng",
-      "description": "Shin chan starts a mysterious daily routine, traveling between two worlds: the Village in Akita and Coal Town.",
-      "author": "",
-      "version": "new",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-chan-shiro-of-coal-town/Shin-chan-shiro-of-coal-town__vnew.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9jco.jpg",
-      "description_vi": "Shin chan bắt đầu một thói quen hàng ngày bí ẩn, di chuyển giữa hai thế giới: ngôi làng ở Akita và thị trấn Than.",
-      "release_date": "2024-02-22"
     }
   ]
 }
