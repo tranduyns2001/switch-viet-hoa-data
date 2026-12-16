@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "faefarm",
+      "title_id": "",
+      "name": "faefarm",
+      "genre": "",
+      "description": "Catfarm: The game where you farm cats. Explore the cat universe, farm cats, visit new heights and dimensions. A small background game with pleasing music made by me.",
+      "author": "",
+      "version": "unknown__010073F0189B6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/FaeFarm/FaeFarm__vunknown__010073F0189B6000.rar",
+      "cover": "",
+      "description_vi": "Catfarm: Trò chơi nơi bạn nuôi mèo. Khám phá thế giới loài mèo, chăm sóc mèo, chinh phục những tầm cao và chiều không gian mới. Một trò chơi nhỏ nền với nhạc nền dễ chịu do tôi sáng tác.",
+      "release_date": "2021-03-31"
+    },
+    {
       "id": "evoland2",
       "title_id": "",
       "name": "evoland2",
