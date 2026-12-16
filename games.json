@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "resident-evil-5-gold-edition",
+      "title_id": "",
+      "name": "resident evil 5 gold edition",
+      "genre": "",
+      "description": "Resident Evil 5 (also known as Biohazard 5 in Japan) is the third-person shooter with elements of a survivor-horror game.",
+      "author": "",
+      "version": "unknown__010018100CD46000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Resident-Evil-5-Gold-Edition/Resident-Evil-5-Gold-Edition__vunknown__010018100CD46000.rar",
+      "cover": "",
+      "description_vi": "Resident Evil 5 (còn được biết đến với tên Biohazard 5 ở Nhật Bản) là game bắn súng góc nhìn thứ ba kết hợp các yếu tố kinh dị sinh tồn.",
+      "release_date": "2009-03-05"
+    },
+    {
       "id": "resident-evil-0",
       "title_id": "",
       "name": "resident evil 0",
@@ -1360,34 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8wc0.jpg",
       "description_vi": "Ba quốc gia tranh giành quyền kiểm soát nguồn tài nguyên muối và sắt đang cạn kiệt trong trò chơi nhập vai chiến thuật phiêu lưu HD-2D này.",
       "release_date": "2022-03-04"
-    },
-    {
-      "id": "bloodstained-ritual-of-the-night",
-      "title_id": "",
-      "name": "bloodstained ritual of the night",
-      "genre": "Nhập vai",
-      "description": "Bloodstained: Ritual of the Night is a gothic horror action side-scrolling RPG set in 19th century England.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Bloodstained-Ritual-of-the-Night/Bloodstained-Ritual-of-the-Night__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc4a.jpg",
-      "description_vi": "Bloodstained: Ritual of the Night là một game nhập vai hành động màn hình ngang theo phong cách kinh dị Gothic, lấy bối cảnh nước Anh thế kỷ 19.",
-      "release_date": "2019-06-18"
-    },
-    {
-      "id": "grand-theft-auto-v",
-      "title_id": "0100B00B51230000",
-      "name": "Grand Theft Auto V",
-      "genre": "Hành động",
-      "description": "Grand Theft Auto V is a vast open world game set in Los Santos, a sprawling sun-soaked metropolis struggling to stay afloat in an era of economic uncertainty and cheap reality TV.",
-      "author": "",
-      "version": "6.9.420",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Grand-Theft-Auto-V/Grand-Theft-Auto-V__v6.9.420.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-      "description_vi": "Grand Theft Auto V là một trò chơi thế giới mở rộng lớn lấy bối cảnh ở Los Santos, một đô thị trải dài ngập tràn ánh nắng đang vật lộn để tồn tại trong thời đại kinh tế bất ổn và truyền hình thực tế rẻ tiền.",
-      "release_date": "2013-09-17"
     }
   ]
 }
