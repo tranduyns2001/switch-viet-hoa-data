@@ -404,7 +404,7 @@
       "author": "",
       "version": "unknown__010063B012DC6000",
       "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-Megami-Tensei-5/Shin-Megami-Tensei-5__vunknown__010063B012DC6000.zip",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-Megami-Tensei-5/SHIN-MEGAMI-TENSEI-5__vunknown__010063B012DC6000.rar",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39zk.jpg",
       "description_vi": "Shin Megami Tensei V, phần game thứ năm trong series Shin Megami Tensei, là một trò chơi điện tử nhập vai lấy bối cảnh Tokyo hiện đại.",
       "release_date": "2021-11-12"
@@ -1360,20 +1360,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobktf.jpg",
       "description_vi": "Final Fantasy VIII Remastered sở hữu các mô hình nhân vật được nâng cấp, Lực lượng Hộ vệ được tăng cường và hiệu ứng hình ảnh được cải thiện, đồng thời vẫn giữ nguyên cốt truyện và phông nền được dựng sẵn của trò chơi gốc.",
       "release_date": "2019-09-03"
-    },
-    {
-      "id": "final-fantasy-ix",
-      "title_id": "",
-      "name": "final fantasy ix",
-      "genre": "Nhập vai",
-      "description": "The console version of Final Fantasy IX brings enhanced character models, updated UI and fully remastered cutscenes.",
-      "author": "",
-      "version": "unknown__0100000000000039__0100000000000811__01007EF00B094000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Final-Fantasy-IX/Final-Fantasy-IX__vunknown__0100000000000039__0100000000000811__01007EF00B094000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwdk.jpg",
-      "description_vi": "Phiên bản console của Final Fantasy IX mang đến những mô hình nhân vật được nâng cấp, giao diện người dùng được cập nhật và các đoạn phim cắt cảnh được làm lại hoàn toàn.",
-      "release_date": "2017-09-19"
     }
   ]
 }
