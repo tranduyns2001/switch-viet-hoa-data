@@ -1306,20 +1306,6 @@
       "release_date": "2022-03-29"
     },
     {
-      "id": "jump-force",
-      "title_id": "",
-      "name": "jump force",
-      "genre": "Hành động",
-      "description": "For the first time ever, the most famous Manga heroes are thrown into a whole new battleground: our world.",
-      "author": "",
-      "version": "unknown__0100183010F12000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/JUMP-FORCE/JUMP-FORCE__vunknown__0100183010F12000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20r7.jpg",
-      "description_vi": "Lần đầu tiên trong lịch sử, những anh hùng Manga nổi tiếng nhất được đưa vào một chiến trường hoàn toàn mới: thế giới của chúng ta.",
-      "release_date": "2019-02-12"
-    },
-    {
       "id": "it-takes-two",
       "title_id": "",
       "name": "it takes two",
