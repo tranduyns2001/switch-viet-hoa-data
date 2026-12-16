@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "cult-of-the-lamb",
+      "title_id": "",
+      "name": "cult of the lamb",
+      "genre": "Nhập vai",
+      "description": "Cult of the Lamb casts players in the role of a possessed lamb saved from annihilation by an ominous stranger, and must repay their debt by building a loyal following in his name.",
+      "author": "",
+      "version": "unknown__01002E7016C46000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Cult-Of-The-Lamb/Cult-Of-The-Lamb__vunknown__01002E7016C46000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbwj.jpg",
+      "description_vi": "Cult of the Lamb đưa người chơi vào vai một con cừu bị ma ám, được một kẻ lạ mặt bí ẩn cứu thoát khỏi sự hủy diệt, và phải trả ơn bằng cách xây dựng một lượng tín đồ trung thành nhân danh hắn.",
+      "release_date": "2022-08-11"
+    },
+    {
       "id": "crysis-remastered",
       "title_id": "",
       "name": "crysis remastered",
@@ -1248,34 +1262,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3b9t.jpg",
       "description_vi": "Trở lại vùng Sinnoh và câu chuyện của trò chơi Pokémon Diamond. Trải nghiệm câu chuyện đầy hoài niệm từ trò chơi Pokémon Diamond trong một cuộc phiêu lưu được tái hiện lại, Pokémon Brilliant Diamond,...",
       "release_date": "2021-11-19"
-    },
-    {
-      "id": "animal-crossing-new-horizons",
-      "title_id": "",
-      "name": "animal crossing new horizons",
-      "genre": "Mô phỏng",
-      "description": "Escape to a deserted island and create your own paradise as you explore, create, and customize in Animal Crossing: New Horizons.",
-      "author": "",
-      "version": "3.0.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Animal-Crossing-New-Horizons/Animal-Crossing-New-Horizons__v3.0.0.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wls.jpg",
-      "description_vi": "Hãy trốn thoát đến một hòn đảo hoang vắng và tạo ra thiên đường của riêng bạn khi bạn khám phá, sáng tạo và tùy chỉnh trong Animal Crossing: New Horizons.",
-      "release_date": "2020-03-20"
-    },
-    {
-      "id": "zelda-echoes-of-wisdom",
-      "title_id": "",
-      "name": "zelda echoes of wisdom",
-      "genre": "Phiêu lưu",
-      "description": "The people of Hyrule are being stolen away by strange rifts that have appeared, and with a certain swordsman among those missing, it’s up to Princess Zelda to save her kingdom.",
-      "author": "",
-      "version": "1.0.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/zelda-echoes-of-wisdom/zelda-echoes-of-wisdom__v1.0.1.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8d9b.jpg",
-      "description_vi": "Người dân Hyrule đang bị những vết nứt kỳ lạ bắt cóc, và với một kiếm sĩ nằm trong số những người mất tích, công chúa Zelda phải là người cứu lấy vương quốc của mình.",
-      "release_date": "2024-09-26"
     }
   ]
 }
