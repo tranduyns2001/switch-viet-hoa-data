@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "crysis-2",
+      "title_id": "",
+      "name": "crysis 2",
+      "genre": "Hành động",
+      "description": "Relive the legendary single-player campaign from the classic first-person shooter, Crysis 2, optimized for today's hardware in Crysis 2 Remastered.",
+      "author": "",
+      "version": "unknown__0100582010AE0000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Crysis-2/Crysis-2__vunknown__0100582010AE0000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co404r.jpg",
+      "description_vi": "Sống lại chiến dịch chơi đơn huyền thoại từ tựa game bắn súng góc nhìn thứ nhất kinh điển Crysis 2, được tối ưu hóa cho phần cứng hiện đại trong Crysis 2 Remastered.",
+      "release_date": "2021-10-15"
+    },
+    {
       "id": "crashlands",
       "title_id": "",
       "name": "crashlands",
@@ -1262,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknx.jpg",
       "description_vi": "Hãy chiến đấu vượt qua Địa ngục bằng ma thuật hắc ám để đối đầu với Titan Thời gian trong phần tiếp theo đầy mê hoặc của tựa game nhập vai phiêu lưu khám phá hầm ngục từng đoạt giải thưởng.",
       "release_date": "2025-09-25"
-    },
-    {
-      "id": "zelda-botw",
-      "title_id": "",
-      "name": "The Legend of Zelda: Breath of the Wild",
-      "genre": "Phiêu lưu",
-      "description": "The Legend of Zelda: Breath of the Wild is the first 3D open-world game in the Zelda series.",
-      "author": "",
-      "version": "1.6.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/zelda-botw/zelda-botw__v1.6.0.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3p2d.jpg",
-      "description_vi": "The Legend of Zelda: Breath of the Wild là trò chơi thế giới mở 3D đầu tiên trong loạt game Zelda.",
-      "release_date": "2017-03-03"
     }
   ]
 }
