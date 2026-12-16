@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "dave-the-diver",
+      "title_id": "",
+      "name": "dave the diver",
+      "genre": "Nhập vai",
+      "description": "Dave the Diver is an action-adventure and management simulation game developed by Mintrocket.",
+      "author": "",
+      "version": "unknown__010097F018538000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Dave-The-Diver/Dave-The-Diver__vunknown__010097F018538000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocdlv.jpg",
+      "description_vi": "Dave the Diver là một trò chơi mô phỏng quản lý và phiêu lưu hành động được phát triển bởi Mintrocket.",
+      "release_date": "2023-06-28"
+    },
+    {
       "id": "darksiders-warmastered-edition",
       "title_id": "",
       "name": "darksiders warmastered edition",
@@ -1248,48 +1262,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1zk2.jpg",
       "description_vi": "Một trò chơi nhập vai theo lượt lấy bối cảnh vùng Galar, một vùng đất hư cấu lấy cảm hứng từ Vương quốc Anh.",
       "release_date": "2019-11-15"
-    },
-    {
-      "id": "pokemon-shield",
-      "title_id": "",
-      "name": "pokemon shield",
-      "genre": "Nhập vai",
-      "description": "Pokémon Shield is a role-playing game set in the Galar region, a fictional land inspired by the United Kingdom.",
-      "author": "",
-      "version": "1.3.2",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Pokemon-Shield/Pokemon-Shield__v1.3.2.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1zk1.jpg",
-      "description_vi": "Pokémon Shield là một trò chơi nhập vai lấy bối cảnh ở vùng Galar, một vùng đất hư cấu được lấy cảm hứng từ Vương quốc Anh.",
-      "release_date": "2019-11-15"
-    },
-    {
-      "id": "pokemon-scarlet",
-      "title_id": "",
-      "name": "pokemon scarlet",
-      "genre": "Nhập vai",
-      "description": "The Pokémon Scarlet and Pokémon Violet games, the newest chapters in the Pokémon series, are coming to Nintendo Switch later this year.",
-      "author": "",
-      "version": "3.0.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Pokemon-Scarlet/Pokemon-Scarlet__v3.0.1.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5sfi.jpg",
-      "description_vi": "Hai tựa game Pokémon Scarlet và Pokémon Violet, những chương mới nhất trong series Pokémon, sẽ ra mắt trên Nintendo Switch vào cuối năm nay.",
-      "release_date": "2022-11-18"
-    },
-    {
-      "id": "pokemon-pikachu",
-      "title_id": "",
-      "name": "pokemon pikachu",
-      "genre": "Nhập vai",
-      "description": "Take your Pokémon journey to the Kanto region with your energetic partner, Pikachu, to become a top Pokémon Trainer as you battle other trainers.",
-      "author": "",
-      "version": "1.0.2",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Pokemon-Pikachu/Pokemon-Pikachu__v1.0.2.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1zjy.jpg",
-      "description_vi": "Hãy bắt đầu cuộc hành trình Pokémon của bạn đến vùng Kanto cùng người bạn đồng hành năng động, Pikachu, để trở thành một Huấn luyện viên Pokémon hàng đầu khi bạn chiến đấu với các huấn luyện viên khác.",
-      "release_date": "2018-11-16"
     }
   ]
 }
