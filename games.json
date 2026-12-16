@@ -858,20 +858,6 @@
       "release_date": "2017-03-17"
     },
     {
-      "id": "nexomon-extinction-vh",
-      "title_id": "",
-      "name": "nexomon extinction vh",
-      "genre": "",
-      "description": "Nexomon: Extinction is a return to classic monster catching games, with a brand new story, eccentric characters and over 300 unique Nexomon to trap, tame and evolve.",
-      "author": "",
-      "version": "unknown__01005A5011A44000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Nexomon-Extinction-VH/Nexomon-Extinction-VH__vunknown__01005A5011A44000.zip",
-      "cover": "",
-      "description_vi": "Nexomon: Extinction là sự trở lại với dòng game bắt quái vật kinh điển, với cốt truyện hoàn toàn mới, các nhân vật độc đáo và hơn 300 Nexomon khác nhau để bắt, thuần hóa và tiến hóa.",
-      "release_date": "2020-08-28"
-    },
-    {
       "id": "nexomon-extinction",
       "title_id": "",
       "name": "nexomon extinction",
@@ -926,6 +912,20 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5yky.jpg",
       "description_vi": "Lần đầu tiên, Mortal Shell: Complete Edition tập hợp tất cả các bản cập nhật nội dung và DLC vào một gói sản phẩm mạnh mẽ.",
       "release_date": "2022-12-19"
+    },
+    {
+      "id": "mortal-kombat-1",
+      "title_id": "",
+      "name": "mortal kombat 1",
+      "genre": "Hành động",
+      "description": "A new era has begun. It's In Our Blood. Discover a reborn Mortal Kombat Universe created by Fire God Liu Kang.",
+      "author": "",
+      "version": "unknown__01006560184E6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mortal-Kombat-1/Mortal-Kombat-1__vunknown__01006560184E6000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9b8f.jpg",
+      "description_vi": "Một kỷ nguyên mới đã bắt đầu. Nó nằm trong máu chúng ta. Khám phá vũ trụ Mortal Kombat tái sinh do Thần Lửa Lưu Khang tạo ra.",
+      "release_date": "2023-09-19"
     },
     {
       "id": "monster-hunter-stories-2-wings-of-ruin",
