@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "time-loader",
+      "title_id": "",
+      "name": "time loader",
+      "genre": "Mô phỏng",
+      "description": "Time Loader is a story-driven, physics-based puzzle platformer with a twist. At the helm of a small robot, you'll travel back to the 90s to prevent a tragic accident.",
+      "author": "",
+      "version": "unknown__0100BE4016674000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Time-Loader/Time-Loader__vunknown__0100BE4016674000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2k6s.jpg",
+      "description_vi": "Time Loader là một game platformer giải đố dựa trên vật lý, có cốt truyện hấp dẫn và một điểm nhấn độc đáo. Vào vai một chú robot nhỏ, bạn sẽ du hành ngược thời gian về những năm 90 để ngăn chặn một tai nạn thương tâm.",
+      "release_date": "2021-11-03"
+    },
+    {
       "id": "this-war-of-mine",
       "title_id": "",
       "name": "this war of mine",
@@ -1360,20 +1374,6 @@
       "cover": "",
       "description_vi": "Catfarm: Trò chơi nơi bạn nuôi mèo. Khám phá thế giới loài mèo, chăm sóc mèo, chinh phục những tầm cao và chiều không gian mới. Một trò chơi nhỏ nền với nhạc nền dễ chịu do tôi sáng tác.",
       "release_date": "2021-03-31"
-    },
-    {
-      "id": "ffr-full",
-      "title_id": "",
-      "name": "ffr full",
-      "genre": "",
-      "description": "32 Players Dedicated Servers 20+ Maps 10 Gametypes Character and Weapon customizations Skills and Unlocks Premise: Splat! Enjoy a first person shooter where you won't have to watch paint dry.",
-      "author": "",
-      "version": "unknown__0100606026F12000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/FFR-full/FFR-full__vunknown__0100606026F12000.7z.001",
-      "cover": "",
-      "description_vi": "32 người chơi Máy chủ chuyên dụng Hơn 20 bản đồ 10 chế độ chơi Tùy chỉnh nhân vật và vũ khí Kỹ năng và mở khóa Ý tưởng: Bắn! Thưởng thức game bắn súng góc nhìn thứ nhất mà bạn không cần phải ngồi nhìn sơn khô.",
-      "release_date": "2017-08-15"
     }
   ]
 }
