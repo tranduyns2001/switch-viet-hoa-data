@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "ravenous-devils",
+      "title_id": "",
+      "name": "ravenous devils",
+      "genre": "Mô phỏng",
+      "description": "An horror cooking simulator where you manage an evil family business. Improve your shops buying new tools and serve your customers.",
+      "author": "",
+      "version": "unknown__010013F017A3E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Ravenous-Devils/Ravenous-Devils__vunknown__010013F017A3E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4orm.jpg",
+      "description_vi": "Một trò chơi mô phỏng nấu ăn kinh dị, nơi bạn quản lý một doanh nghiệp gia đình độc ác. Nâng cấp cửa hàng của bạn bằng cách mua dụng cụ mới và phục vụ khách hàng.",
+      "release_date": "2022-04-29"
+    },
+    {
       "id": "raji",
       "title_id": "",
       "name": "raji",
