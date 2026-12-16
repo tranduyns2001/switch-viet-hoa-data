@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "divinity-original-sin-2",
+      "title_id": "",
+      "name": "divinity original sin 2",
+      "genre": "Nhập vai",
+      "description": "There can only be one God. The Divine is dead. The Void approaches. And the powers lying dormant within you are soon to awaken. The battle for Divinity has begun.",
+      "author": "",
+      "version": "unknown__010027400CDC6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Divinity-Original-Sin-2/Divinity-Original-Sin-2__vunknown__010027400CDC6000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y5o.jpg",
+      "description_vi": "Chỉ có thể có một Thượng Đế. Thần Thánh đã chết. Hư Không đang đến gần. Và những sức mạnh tiềm ẩn bên trong bạn sắp thức tỉnh. Cuộc chiến giành lấy Thần Tính đã bắt đầu.",
+      "release_date": "2018-08-31"
+    },
+    {
       "id": "digimon-story-hacker-memory",
       "title_id": "",
       "name": "digimon story hacker memory",
@@ -128,6 +142,20 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobazz.jpg",
       "description_vi": "Dark Souls Remastered là phiên bản được làm lại của trò chơi gốc Dark Souls.",
       "release_date": "2018-05-23"
+    },
+    {
+      "id": "don-t-starve",
+      "title_id": "",
+      "name": "don t starve",
+      "genre": "Sinh tồn",
+      "description": "Don’t Starve is an uncompromising wilderness survival game full of science and magic. Enter a strange and unexplored world full of strange creatures, dangers, and surprises.",
+      "author": "",
+      "version": "unknown__0100751007ADA000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/DON-T-STARVE/DON-T-STARVE__vunknown__0100751007ADA000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qqw.jpg",
+      "description_vi": "Don't Starve là một trò chơi sinh tồn khắc nghiệt trong vùng hoang dã, kết hợp giữa khoa học và phép thuật. Bước vào một thế giới kỳ lạ và chưa được khám phá, đầy rẫy những sinh vật kỳ dị, hiểm nguy và bất ngờ.",
+      "release_date": "2013-04-23"
     },
     {
       "id": "cuphead",
@@ -1262,34 +1290,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ocq.jpg",
       "description_vi": "Một thế giới rộng lớn đang chờ đón bạn trong Xenoblade Chronicles 3, phần tiếp theo của loạt game nhập vai nổi tiếng từ nhà phát triển Monolithsoft.",
       "release_date": "2022-07-29"
-    },
-    {
-      "id": "xenoblade-chronicles-2",
-      "title_id": "0100E95004038000",
-      "name": "Xenoblade Chronicles 2",
-      "genre": "Nhập vai",
-      "description": "The next adventure is on the Nintendo Switch console set on the backs of colossal, living Titans. Discover each Titan's diverse regions, culture, wildlife, equipment, and hidden secrets.",
-      "author": "",
-      "version": "2.1.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Xenoblade-Chronicles-2/Xenoblade-Chronicles-2__v2.1.0.zip.001",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8r2.jpg",
-      "description_vi": "Cuộc phiêu lưu tiếp theo sẽ diễn ra trên hệ máy Nintendo Switch, trên lưng những người khổng lồ Titan sống động. Khám phá các vùng đất đa dạng, văn hóa, động vật hoang dã, trang bị và những bí mật ẩn giấu của mỗi Titan.",
-      "release_date": "2017-12-01"
-    },
-    {
-      "id": "xenoblade-chronicles-1",
-      "title_id": "0100FF500E34A000",
-      "name": "Xenoblade Chronicles: Definitive Edition",
-      "genre": "Nhập vai",
-      "description": "Discover the origins of Shulk as he and his companions clash against a seemingly-unstoppable mechanical menace.",
-      "author": "",
-      "version": "1.1.2",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Xenoblade-Chronicles-1/Xenoblade-Chronicles-1__v1.1.2.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8r4.jpg",
-      "description_vi": "Khám phá nguồn gốc của Shulk khi anh và những người bạn đồng hành đối đầu với một mối đe dọa máy móc dường như không thể ngăn cản.",
-      "release_date": "2020-05-29"
     }
   ]
 }
