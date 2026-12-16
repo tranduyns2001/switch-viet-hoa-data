@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "the-liar-princess-and-the-blind-prince",
+      "title_id": "",
+      "name": "the liar princess and the blind prince",
+      "genre": "Hành động",
+      "description": "The Liar Princess and the Blind Prince follows the tale of two lonely hearts brought together through a mutal misunderstanding.",
+      "author": "",
+      "version": "unknown__010064B00B95C000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-Liar-Princess-and-the-Blind-Prince/The-Liar-Princess-and-the-Blind-Prince__vunknown__010064B00B95C000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27b3.jpg",
+      "description_vi": "\"Nàng công chúa dối trá và hoàng tử mù\" kể về câu chuyện của hai trái tim cô đơn được gắn kết bởi một sự hiểu lầm lẫn nhau.",
+      "release_date": "2018-05-31"
+    },
+    {
       "id": "the-last-faith",
       "title_id": "",
       "name": "the last faith",
@@ -1374,20 +1388,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y5o.jpg",
       "description_vi": "Chỉ có thể có một Thượng Đế. Thần Thánh đã chết. Hư Không đang đến gần. Và những sức mạnh tiềm ẩn bên trong bạn sắp thức tỉnh. Cuộc chiến giành lấy Thần Tính đã bắt đầu.",
       "release_date": "2018-08-31"
-    },
-    {
-      "id": "digimon-story-hacker-memory",
-      "title_id": "",
-      "name": "digimon story hacker memory",
-      "genre": "Nhập vai",
-      "description": "Digimon Story: Cyber Sleuth – Hacker's Memory is a role-playing game, played from a third-person perspective where the player takes control of Keisuke Amasawa, a Digimon tamer who can command up to...",
-      "author": "",
-      "version": "unknown__010014E00DB56000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Digimon-Story-Hacker-Memory/Digimon-Story-Hacker-Memory__vunknown__010014E00DB56000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9goq.jpg",
-      "description_vi": "Digimon Story: Cyber ​​Sleuth – Hacker's Memory là một trò chơi nhập vai, được chơi từ góc nhìn thứ ba, trong đó người chơi điều khiển Keisuke Amasawa, một người huấn luyện Digimon có thể điều khiển tối đa...",
-      "release_date": "2017-12-14"
     }
   ]
 }
