@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "final-fantasy-ix",
+      "title_id": "",
+      "name": "final fantasy ix",
+      "genre": "Nhập vai",
+      "description": "The console version of Final Fantasy IX brings enhanced character models, updated UI and fully remastered cutscenes.",
+      "author": "",
+      "version": "unknown__0100000000000039__0100000000000811__01007EF00B094000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Final-Fantasy-IX/Final-Fantasy-IX__vunknown__0100000000000039__0100000000000811__01007EF00B094000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwdk.jpg",
+      "description_vi": "Phiên bản console của Final Fantasy IX mang đến những mô hình nhân vật được nâng cấp, giao diện người dùng được cập nhật và các đoạn phim cắt cảnh được làm lại hoàn toàn.",
+      "release_date": "2017-09-19"
+    },
+    {
+      "id": "final-fantasy-ii",
+      "title_id": "",
+      "name": "final fantasy ii",
+      "genre": "Nhập vai",
+      "description": "The original Final Fantasy II comes to life with completely new graphics and audio! A remodeled 2D take on the second game in the world-renowned Final Fantasy series!",
+      "author": "",
+      "version": "unknown__01006B7014156000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Final-Fantasy-II/Final-Fantasy-II__vunknown__01006B7014156000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6pla.jpg",
+      "description_vi": "Tựa game Final Fantasy II kinh điển được tái hiện sống động với đồ họa và âm thanh hoàn toàn mới! Một phiên bản 2D được làm lại của phần thứ hai trong loạt game Final Fantasy nổi tiếng thế giới!",
+      "release_date": "2021-07-28"
+    },
+    {
       "id": "final-fantasy-i-remastered",
       "title_id": "",
       "name": "final fantasy i remastered",
@@ -1262,20 +1290,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8d9a.jpg",
       "description_vi": "Hai anh em trở lại với một cuộc phiêu lưu hoàn toàn mới trên biển cả! Hãy cùng Mario và Luigi ra khơi trên Đảo Shipshape (một phần là tàu, một phần là đảo) và du hành qua thế giới rộng lớn của Concordia.",
       "release_date": "2024-11-07"
-    },
-    {
-      "id": "mario-kart-8-deluxe",
-      "title_id": "",
-      "name": "mario kart 8 deluxe",
-      "genre": "Hành động",
-      "description": "Hit the road with the definitive version of Mario Kart 8 and play anytime, anywhere! Race your friends or battle them in a revised battle mode on new and returning battle courses.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mario-Kart-8-Deluxe/Mario-Kart-8-Deluxe__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co213p.jpg",
-      "description_vi": "Hãy bắt đầu cuộc đua với phiên bản hoàn chỉnh nhất của Mario Kart 8 và chơi mọi lúc, mọi nơi! Đua cùng bạn bè hoặc thách đấu họ trong chế độ chiến đấu được cải tiến trên các đường đua mới và cũ.",
-      "release_date": "2017-04-28"
     }
   ]
 }
