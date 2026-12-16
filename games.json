@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "sherlock-holmes-the-awakened",
+      "title_id": "",
+      "name": "sherlock holmes the awakened",
+      "genre": "Phiêu lưu",
+      "description": "Experience a nerve-racking Lovecraftian adventure, rebuilt from the ground up with modern graphics and gameplay.",
+      "author": "",
+      "version": "unknown__0100CA800F9B2000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Sherlock-Holmes-The-Awakened/Sherlock-Holmes-The-Awakened__vunknown__0100CA800F9B2000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co68l9.jpg",
+      "description_vi": "Trải nghiệm cuộc phiêu lưu đầy kịch tính đậm chất Lovecraft, được tái tạo hoàn toàn với đồ họa và lối chơi hiện đại.",
+      "release_date": "2023-04-11"
+    },
+    {
       "id": "sea-of-stars",
       "title_id": "",
       "name": "sea of stars",
@@ -1360,34 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co544u.jpg",
       "description_vi": "Hãy vung kiếm, vận dụng phép thuật hoặc điều khiển cỗ máy chiến đấu của bạn. Chained Echoes là một game nhập vai 16-bit theo phong cách SNES lấy bối cảnh thế giới giả tưởng, nơi rồng phổ biến như những bộ giáp máy do người điều khiển.",
       "release_date": "2022-12-08"
-    },
-    {
-      "id": "celeste",
-      "title_id": "",
-      "name": "celeste",
-      "genre": "Hành động",
-      "description": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall.",
-      "author": "",
-      "version": "unknown__01002B30028F6000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Celeste/Celeste__vunknown__01002B30028F6000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9dh.jpg",
-      "description_vi": "Hãy giúp Madeline vượt qua những nỗi ám ảnh nội tâm trên hành trình chinh phục đỉnh núi Celeste, trong tựa game platformer cực kỳ hấp dẫn đến từ những nhà phát triển của TowerFall.",
-      "release_date": "2018-01-25"
-    },
-    {
-      "id": "bright-memory-infinite-gold-edition",
-      "title_id": "",
-      "name": "bright memory infinite gold edition",
-      "genre": "Hành động",
-      "description": "Bright Memory: Infinite is an epic fusion of the FPS and action genres brought to you by indie developer FYQD-Studio.",
-      "author": "",
-      "version": "unknown__01001A9018560000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Bright-Memory-Infinite-Gold-Edition/Bright-Memory-Infinite-Gold-Edition__vunknown__01001A9018560000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bqj.jpg",
-      "description_vi": "Bright Memory: Infinite là sự kết hợp tuyệt vời giữa thể loại bắn súng góc nhìn thứ nhất (FPS) và hành động, được phát triển bởi nhà phát triển độc lập FYQD-Studio.",
-      "release_date": "2022-07-21"
     }
   ]
 }
