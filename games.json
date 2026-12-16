@@ -886,20 +886,6 @@
       "release_date": "2022-12-19"
     },
     {
-      "id": "monster-hunter-stories",
-      "title_id": "",
-      "name": "monster hunter stories",
-      "genre": "Nhập vai",
-      "description": "The first installment of the Monster Hunter Stories series is back and coming to Nintendo Switch, PC, and PlayStation 4!",
-      "author": "",
-      "version": "unknown__010069301B1D4000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Monster-Hunter-Stories/Monster-Hunter-Stories__vunknown__010069301B1D4000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1tv.jpg",
-      "description_vi": "Phần đầu tiên của series Monster Hunter Stories đã trở lại và sẽ ra mắt trên Nintendo Switch, PC và PlayStation 4!",
-      "release_date": "2024-06-14"
-    },
-    {
       "id": "monster-hunter-rise",
       "title_id": "",
       "name": "monster hunter rise",
@@ -1360,20 +1346,6 @@
       "cover": "",
       "description_vi": "Một ngày nọ, bạn tỉnh dậy với một giấc mơ. Một hậu cung toàn những cô gái quỷ. Bạn đã mở cánh cổng với hy vọng thực hiện được những ước muốn điên rồ nhất của mình.",
       "release_date": "2020-05-11"
-    },
-    {
-      "id": "hellblade-senua-s-sacrifice",
-      "title_id": "",
-      "name": "hellblade senua s sacrifice",
-      "genre": "Mô phỏng",
-      "description": "Hellblade: Senua's Sacrifice is a single-player action-adventure game set in a dark fantasy world inspired by Norse mythology and Celtic culture.",
-      "author": "",
-      "version": "unknown__010044500CF8E000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Hellblade-Senua-s-Sacrifice/Hellblade-Senua-s-Sacrifice__vunknown__010044500CF8E000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2l7l.jpg",
-      "description_vi": "Hellblade: Senua's Sacrifice là một trò chơi hành động phiêu lưu dành cho người chơi đơn, lấy bối cảnh trong một thế giới giả tưởng đen tối dựa trên thần thoại Bắc Âu và văn hóa Celtic.",
-      "release_date": "2017-08-07"
     }
   ]
 }
