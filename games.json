@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "paper-dolls-original",
+      "title_id": "",
+      "name": "paper dolls original",
+      "genre": "Phiêu lưu",
+      "description": "Paper Dolls Original is a first-person horror adventure game steeped in Eastern culture. You act a man who is separated from his daughter after a car accident.",
+      "author": "",
+      "version": "unknown__010004500DE50000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Paper-Dolls-Original/Paper-Dolls-Original__vunknown__010004500DE50000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod683.jpg",
+      "description_vi": "Paper Dolls Original là một trò chơi phiêu lưu kinh dị góc nhìn thứ nhất lấy bối cảnh văn hóa phương Đông. Bạn vào vai một người đàn ông bị lạc mất con gái sau một tai nạn xe hơi.",
+      "release_date": "2019-04-19"
+    },
+    {
+      "id": "outlast-2",
+      "title_id": "",
+      "name": "outlast 2",
+      "genre": "Sinh tồn",
+      "description": "Outlast 2 is the sequel to the acclaimed survival horror game Outlast.",
+      "author": "",
+      "version": "unknown__0100DE70085E8000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Outlast-2/Outlast-2__vunknown__0100DE70085E8000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20x8.jpg",
+      "description_vi": "Outlast 2 là phần tiếp theo của tựa game kinh dị sinh tồn nổi tiếng Outlast.",
+      "release_date": "2017-04-25"
+    },
+    {
       "id": "outlast",
       "title_id": "",
       "name": "outlast",
