@@ -648,6 +648,20 @@
       "release_date": "2020-11-29"
     },
     {
+      "id": "planet-of-lana",
+      "title_id": "",
+      "name": "planet of lana",
+      "genre": "Hành động",
+      "description": "A young girl and her loyal friend embark on a rescue mission through a colorful world full of cold machines and unfamiliar creatures.",
+      "author": "",
+      "version": "unknown__01003AD01D316000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Planet-of-Lana/Planet-of-Lana__vunknown__01003AD01D316000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3910.jpg",
+      "description_vi": "Một cô bé và người bạn trung thành của mình bắt đầu một nhiệm vụ giải cứu xuyên qua một thế giới đầy màu sắc, với những cỗ máy lạnh lẽo và những sinh vật lạ lẫm.",
+      "release_date": "2023-05-23"
+    },
+    {
       "id": "pikmin-4",
       "title_id": "",
       "name": "pikmin 4",
