@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "outlast",
+      "title_id": "",
+      "name": "outlast",
+      "genre": "Sinh tồn",
+      "description": "Hell is an experiment you can't survive in Outlast, a first-person survival horror game developed by veterans of some of the biggest game franchises in history.",
+      "author": "",
+      "version": "unknown__01008D4007A1E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Outlast/Outlast__vunknown__01008D4007A1E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yat.jpg",
+      "description_vi": "Địa ngục là một cuộc thử nghiệm mà bạn không thể sống sót trong Outlast, một trò chơi kinh dị sinh tồn góc nhìn thứ nhất được phát triển bởi những cựu binh của một số loạt game lớn nhất trong lịch sử.",
+      "release_date": "2013-09-04"
+    },
+    {
       "id": "ori-and-the-will-of-the-wisps",
       "title_id": "",
       "name": "ori and the will of the wisps",
