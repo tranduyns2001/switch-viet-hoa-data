@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "jotun-valhalla-edition",
+      "title_id": "",
+      "name": "jotun valhalla edition",
+      "genre": "Phiêu lưu",
+      "description": "Jotun is a hand-drawn action-exploration game set in Norse mythology. In Jotun, you play Thora, a Norse warrior who has died an inglorious death and must prove herself to the Gods to enter Valhalla.",
+      "author": "",
+      "version": "unknown__0100340009736000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Jotun-Valhalla-Edition/Jotun-Valhalla-Edition__vunknown__0100340009736000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lpe.jpg",
+      "description_vi": "Jotun là một trò chơi hành động khám phá được vẽ tay, lấy bối cảnh thần thoại Bắc Âu. Trong Jotun, bạn vào vai Thora, một nữ chiến binh Bắc Âu đã chết một cách không vẻ vang và phải chứng tỏ bản thân trước các vị thần để được vào Valhalla.",
+      "release_date": "2015-09-29"
+    },
+    {
       "id": "jitsu-squad",
       "title_id": "",
       "name": "jitsu squad",
@@ -1262,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3vlw.jpg",
       "description_vi": "Hãy cùng Kirby tham gia vào một cuộc hành trình khó quên qua một thế giới bí ẩn trong cuộc phiêu lưu platform 3D đầy thú vị.",
       "release_date": "2022-03-25"
-    },
-    {
-      "id": "doraemon-story-of-seasons",
-      "title_id": "",
-      "name": "doraemon story of seasons",
-      "genre": "Nhập vai",
-      "description": "Nobita and friends carefree and heartwarming farm life begin in Natura, the game's original town where a mysterious big tree rises.",
-      "author": "",
-      "version": "new.zip",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/doraemon-story-of-seasons/doraemon-story-of-seasons__vnew.zip.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23jt.jpg",
-      "description_vi": "Cuộc sống nông trại vô tư và ấm áp của Nobita và những người bạn bắt đầu ở Natura, thị trấn đầu tiên trong trò chơi, nơi một cây cổ thụ bí ẩn mọc lên.",
-      "release_date": "2019-06-13"
     }
   ]
 }
