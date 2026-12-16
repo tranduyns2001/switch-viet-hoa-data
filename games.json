@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "everdream-valley",
+      "title_id": "",
+      "name": "everdream valley",
+      "genre": "Nhập vai",
+      "description": "A farming adventure with a dash of magic. By day, restore your quaint homestead into a summer paradise. Raise crops, care for animals and rebuild to your heart's content.",
+      "author": "",
+      "version": "unknown__0100B9801AA3C000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Everdream-Valley/Everdream-Valley__vunknown__0100B9801AA3C000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7vr5.jpg",
+      "description_vi": "Một cuộc phiêu lưu làm nông với chút phép thuật. Ban ngày, hãy biến trang trại nhỏ xinh của bạn thành một thiên đường mùa hè. Trồng trọt, chăm sóc động vật và xây dựng lại theo ý thích của bạn.",
+      "release_date": "2023-05-30"
+    },
+    {
       "id": "ender-lilies-switch",
       "title_id": "",
       "name": "ender lilies switch",
@@ -1276,20 +1290,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nih.jpg",
       "description_vi": "Dragon Ball FighterZ ra đời từ những yếu tố đã làm nên sự yêu thích và nổi tiếng của loạt phim Dragon Ball: những trận chiến ngoạn mục bất tận với các chiến binh toàn năng.",
       "release_date": "2018-01-26"
-    },
-    {
-      "id": "contra-operation-galuga",
-      "title_id": "",
-      "name": "contra operation galuga",
-      "genre": "Hành động",
-      "description": "The legendary Contra series is back! Contra: Operation Galuga is a modern reimagining of the classic run-‘n’-gun action game from the ’80s, featuring modern graphics and sound.",
-      "author": "",
-      "version": "1.0882291_dlc-v131072",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Contra-Operation-Galuga/Contra-Operation-Galuga__v1.0882291_dlc-v131072.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co72z7.jpg",
-      "description_vi": "Loạt game Contra huyền thoại đã trở lại! Contra: Operation Galuga là phiên bản hiện đại hóa của tựa game hành động bắn súng kinh điển từ những năm 80, với đồ họa và âm thanh hiện đại.",
-      "release_date": "2024-03-12"
     }
   ]
 }
