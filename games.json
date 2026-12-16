@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "the-great-ace-attorney-chronicles",
+      "title_id": "",
+      "name": "the great ace attorney chronicles",
+      "genre": "Phiêu lưu",
+      "description": "This bundle is \"The Great Ace Attorney: Adventures\" and \"The Great Ace Attorney 2: Resolve\" in one package.",
+      "author": "",
+      "version": "unknown__010036E00FB20000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-Great-Ace-Attorney-Chronicles/The-Great-Ace-Attorney-Chronicles__vunknown__010036E00FB20000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ylx.jpg",
+      "description_vi": "Gói sản phẩm này bao gồm \"The Great Ace Attorney: Adventures\" và \"The Great Ace Attorney 2: Resolve\" trong cùng một gói.",
+      "release_date": "2021-07-26"
+    },
+    {
       "id": "the-company-man",
       "title_id": "",
       "name": "the company man",
@@ -1371,20 +1385,6 @@
       "version": "unknown__0100A7101B806000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Demon-Slayer-Sweep-the-Board/Demon-Slayer-Sweep-the-Board__vunknown__0100A7101B806000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co72t1.jpg",
-      "description_vi": "Hãy bắt đầu cuộc phiêu lưu qua những bối cảnh mang tính biểu tượng từ bộ anime Demon Slayer: Kimetsu no Yaiba trong trò chơi cờ bàn đầy hành động này.",
-      "release_date": "2024-04-25"
-    },
-    {
-      "id": "demon-slayer-kimetsu-no-yaiba",
-      "title_id": "",
-      "name": "demon slayer kimetsu no yaiba",
-      "genre": "Mô phỏng",
-      "description": "Embark on an adventure through iconic settings from the anime Demon Slayer: Kimetsu no Yaiba in this action-packed board game.",
-      "author": "",
-      "version": "unknown__0100309016E7A000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Demon-Slayer-Kimetsu-no-Yaiba/Demon-Slayer-Kimetsu-no-Yaiba__vunknown__0100309016E7A000.zip",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co72t1.jpg",
       "description_vi": "Hãy bắt đầu cuộc phiêu lưu qua những bối cảnh mang tính biểu tượng từ bộ anime Demon Slayer: Kimetsu no Yaiba trong trò chơi cờ bàn đầy hành động này.",
       "release_date": "2024-04-25"
