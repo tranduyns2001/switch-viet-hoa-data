@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "the-last-faith",
+      "title_id": "",
+      "name": "the last faith",
+      "genre": "Nhập vai",
+      "description": "The Last Faith is an exploration-based Metroidvania, action side-scrolling platformer with dark and gothic horror themes at its core.",
+      "author": "",
+      "version": "unknown__0100C69018E4A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-Last-Faith/The-Last-Faith__vunknown__0100C69018E4A000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co76ub.jpg",
+      "description_vi": "The Last Faith là một game nhập vai hành động màn hình ngang theo phong cách Metroidvania, tập trung vào khám phá, với chủ đề kinh dị đen tối và đậm chất Gothic.",
+      "release_date": "2023-11-15"
+    },
+    {
       "id": "the-great-ace-attorney-chronicles",
       "title_id": "",
       "name": "the great ace attorney chronicles",
@@ -1374,20 +1388,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9goq.jpg",
       "description_vi": "Digimon Story: Cyber ​​Sleuth – Hacker's Memory là một trò chơi nhập vai, được chơi từ góc nhìn thứ ba, trong đó người chơi điều khiển Keisuke Amasawa, một người huấn luyện Digimon có thể điều khiển tối đa...",
       "release_date": "2017-12-14"
-    },
-    {
-      "id": "demon-slayer-sweep-the-board",
-      "title_id": "",
-      "name": "demon slayer sweep the board",
-      "genre": "Mô phỏng",
-      "description": "Embark on an adventure through iconic settings from the anime Demon Slayer: Kimetsu no Yaiba in this action-packed board game.",
-      "author": "",
-      "version": "unknown__0100A7101B806000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Demon-Slayer-Sweep-the-Board/Demon-Slayer-Sweep-the-Board__vunknown__0100A7101B806000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co72t1.jpg",
-      "description_vi": "Hãy bắt đầu cuộc phiêu lưu qua những bối cảnh mang tính biểu tượng từ bộ anime Demon Slayer: Kimetsu no Yaiba trong trò chơi cờ bàn đầy hành động này.",
-      "release_date": "2024-04-25"
     }
   ]
 }
