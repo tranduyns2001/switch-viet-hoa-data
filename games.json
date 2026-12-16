@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "titan-quest",
+      "title_id": "",
+      "name": "titan quest",
+      "genre": "Nhập vai",
+      "description": "\"At long last, Titan Quest continues its epic journey through the world of antiquity.",
+      "author": "",
+      "version": "unknown__0100605008268000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Titan-Quest/Titan-Quest__vunknown__0100605008268000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lau.jpg",
+      "description_vi": "\"Cuối cùng thì Titan Quest cũng tiếp tục cuộc hành trình sử thi của mình qua thế giới cổ đại.\"",
+      "release_date": "2017-11-17"
+    },
+    {
       "id": "time-loader",
       "title_id": "",
       "name": "time loader",
