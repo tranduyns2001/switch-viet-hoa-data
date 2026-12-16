@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "slay-the-spire",
+      "title_id": "",
+      "name": "slay the spire",
+      "genre": "Nhập vai",
+      "description": "Slay the Spire is a single-player roguelike deck-building game.",
+      "author": "",
+      "version": "unknown__010026300BA4A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Slay-the-Spire/Slay-the-Spire__vunknown__010026300BA4A000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1iyf.jpg",
+      "description_vi": "Slay the Spire là một trò chơi xây dựng bộ bài theo phong cách roguelike dành cho người chơi đơn.",
+      "release_date": "2019-01-23"
+    },
+    {
       "id": "skyrim",
       "title_id": "",
       "name": "skyrim",
@@ -1359,20 +1373,6 @@
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Crysis-3-Remastered/Crysis-3-Remastered__vunknown__0100CD3010AE2000.rar",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co404q.jpg",
       "description_vi": "Trải nghiệm chế độ chơi đơn từ tựa game bắn súng góc nhìn thứ nhất huyền thoại Crysis 3, được tối ưu hóa để tận dụng tối đa sức mạnh phần cứng hiện đại trong Crysis 3 Remastered.",
-      "release_date": "2021-10-15"
-    },
-    {
-      "id": "crysis-2",
-      "title_id": "",
-      "name": "crysis 2",
-      "genre": "Hành động",
-      "description": "Relive the legendary single-player campaign from the classic first-person shooter, Crysis 2, optimized for today's hardware in Crysis 2 Remastered.",
-      "author": "",
-      "version": "unknown__0100582010AE0000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Crysis-2/Crysis-2__vunknown__0100582010AE0000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co404r.jpg",
-      "description_vi": "Sống lại chiến dịch chơi đơn huyền thoại từ tựa game bắn súng góc nhìn thứ nhất kinh điển Crysis 2, được tối ưu hóa cho phần cứng hiện đại trong Crysis 2 Remastered.",
       "release_date": "2021-10-15"
     }
   ]
