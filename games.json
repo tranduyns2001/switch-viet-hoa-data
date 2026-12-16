@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "bloodstained",
+      "title_id": "",
+      "name": "bloodstained",
+      "genre": "Hành động",
+      "description": "“Bloodstained: Curse of the Moon” is packed with the retro charm that made the legendary 2D action games of the 80s so enjoyable.",
+      "author": "",
+      "version": "Chưa xác định",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/BloodStained/BloodStained__vunknown.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockca.jpg",
+      "description_vi": "“Bloodstained: Curse of the Moon” sở hữu đầy đủ nét quyến rũ cổ điển đã làm nên sự hấp dẫn của những tựa game hành động 2D huyền thoại thập niên 80.",
+      "release_date": "2018-05-23"
+    },
+    {
       "id": "valiant-hearts-the-great-war",
       "title_id": "",
       "name": "valiant hearts the great war",
