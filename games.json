@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "gamedec-definitive-edition",
+      "title_id": "",
+      "name": "gamedec definitive edition",
+      "genre": "Nhập vai",
+      "description": "Gamedec is a single-player cyberpunk isometric RPG. You are a game detective, who solves crimes inside virtual worlds.",
+      "author": "",
+      "version": "unknown__01002A501869E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Gamedec-Definitive-Edition/Gamedec-Definitive-Edition__vunknown__01002A501869E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaw8r.jpg",
+      "description_vi": "Gamedec là một game nhập vai góc nhìn từ trên xuống theo phong cách cyberpunk dành cho người chơi đơn. Bạn vào vai một thám tử trong game, chuyên giải quyết các vụ án diễn ra trong thế giới ảo.",
+      "release_date": "2022-09-29"
+    },
+    {
+      "id": "game-dev-tycoon",
+      "title_id": "",
+      "name": "game dev tycoon",
+      "genre": "Mô phỏng",
+      "description": "In Game Dev Tycoon you replay the history of the gaming industry by starting your own video game development company in the 80s. Create best selling games.",
+      "author": "",
+      "version": "unknown__0100E95010F6A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Game-Dev-Tycoon/Game-Dev-Tycoon__vunknown__0100E95010F6A000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaug7.jpg",
+      "description_vi": "Trong Game Dev Tycoon, bạn sẽ tái hiện lịch sử ngành công nghiệp game bằng cách thành lập công ty phát triển trò chơi điện tử của riêng mình vào những năm 80. Hãy tạo ra những tựa game bán chạy nhất.",
+      "release_date": "2012-12-10"
+    },
+    {
       "id": "flynn-son-of-crimson",
       "title_id": "",
       "name": "flynn son of crimson",
@@ -1248,34 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8eak.jpg",
       "description_vi": "Đây là phiên bản làm lại của trò chơi đầu tiên trong loạt game Mario vs. Donkey Kong, ban đầu được phát hành cho hệ máy Game Boy Advance.",
       "release_date": "2024-02-16"
-    },
-    {
-      "id": "mario-rpg",
-      "title_id": "",
-      "name": "mario rpg",
-      "genre": "Nhập vai",
-      "description": "Mario, Bowser, and Peach partner up to repair the wish-granting Star Road in this approachable role-playing adventure.",
-      "author": "",
-      "version": "1.0.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mario-RPG/Mario-RPG__v1.0.1.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba9n.jpg",
-      "description_vi": "Mario, Bowser và Peach hợp tác để sửa chữa Con đường Sao ban điều ước trong cuộc phiêu lưu nhập vai dễ tiếp cận này.",
-      "release_date": "2023-11-17"
-    },
-    {
-      "id": "mario-party-superstars",
-      "title_id": "",
-      "name": "mario party superstars",
-      "genre": "Khác",
-      "description": "Calling all Superstars! Mario Party is back with 5 classic boards from the Nintendo 64 Mario Party games.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mario-Party-Superstars/Mario-Party-Superstars__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9yl.jpg",
-      "description_vi": "Kêu gọi tất cả các Siêu sao! Mario Party đã trở lại với 5 bàn chơi kinh điển từ loạt game Mario Party trên Nintendo 64.",
-      "release_date": "2021-10-28"
     }
   ]
 }
