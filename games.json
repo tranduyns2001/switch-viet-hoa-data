@@ -662,6 +662,20 @@
       "release_date": "2023-05-23"
     },
     {
+      "id": "pikmin-4",
+      "title_id": "",
+      "name": "pikmin 4",
+      "genre": "Phiêu lưu",
+      "description": "Meet Pikmin, small, plantlike creatures you can grow, pluck, command, and overpower your enemies with!",
+      "author": "",
+      "version": "unknown__0100B7C00933A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Pikmin-4/Pikmin-4__vunknown__0100B7C00933A000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba9h.jpg",
+      "description_vi": "Hãy gặp gỡ Pikmin, những sinh vật nhỏ bé giống thực vật mà bạn có thể nuôi dưỡng, nhổ rễ, điều khiển và đánh bại kẻ thù!",
+      "release_date": "2023-07-21"
+    },
+    {
       "id": "phoenix-wright-ace-attorney-trilogy",
       "title_id": "",
       "name": "phoenix wright ace attorney trilogy",
