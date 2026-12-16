@@ -1262,20 +1262,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3d03.jpg",
       "description_vi": "Trò chơi Pokémon Legends: Arceus tôn vinh lối chơi cốt lõi của các trò chơi Pokémon trước đây đồng thời bổ sung thêm các yếu tố hành động và nhập vai mới.",
       "release_date": "2022-01-28"
-    },
-    {
-      "id": "pokemon-eevee",
-      "title_id": "",
-      "name": "pokemon eevee",
-      "genre": "Nhập vai",
-      "description": "Take your Pokémon journey to the Kanto region with your energetic partner, Pikachu, to become a top Pokémon Trainer as you battle other trainers.",
-      "author": "",
-      "version": "1.0.2",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Pokemon-Eevee/Pokemon-Eevee__v1.0.2.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1zjz.jpg",
-      "description_vi": "Hãy bắt đầu cuộc hành trình Pokémon của bạn đến vùng Kanto cùng người bạn đồng hành năng động, Pikachu, để trở thành một Huấn luyện viên Pokémon hàng đầu khi bạn chiến đấu với các huấn luyện viên khác.",
-      "release_date": "2018-11-16"
     }
   ]
 }
