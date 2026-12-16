@@ -466,6 +466,20 @@
       "release_date": "2022-07-07"
     },
     {
+      "id": "sw-digimon-story-hackers-memory",
+      "title_id": "",
+      "name": "sw digimon story hackers memory",
+      "genre": "",
+      "description": "HACK YOUR WAY TO THE TRUTH Get ready to dive back into the digital world in Digimon Story Cyber Sleuth: Hacker’s Memory.",
+      "author": "",
+      "version": "unknown__010014E00DB56000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/SW-Digimon-Story-Hackers-Memory/SW-Digimon-Story-Hackers-Memory__vunknown__010014E00DB56000.rar",
+      "cover": "",
+      "description_vi": "HACK THEO CÁCH BẠN TÌM RA SỰ THẬT! Hãy sẵn sàng quay trở lại thế giới kỹ thuật số trong Digimon Story Cyber ​​Sleuth: Hacker’s Memory.",
+      "release_date": "2018-03-31"
+    },
+    {
       "id": "rune-factory-4-special-eng",
       "title_id": "",
       "name": "rune factory 4 special eng",
@@ -688,6 +702,20 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjl7.jpg",
       "description_vi": "Ori and the Will of the Wisps là một trò chơi phiêu lưu platform kết hợp khám phá, di chuyển và chiến đấu trong một thế giới liên kết chặt chẽ.",
       "release_date": "2020-03-10"
+    },
+    {
+      "id": "octopath-traveller-ii",
+      "title_id": "",
+      "name": "octopath traveller ii",
+      "genre": "Nhập vai",
+      "description": "This game is a brand-new entry in the Octopath Traveler series. It takes the series’ HD-2D graphics, a fusion of retro pixel art and 3DCG, to even greater heights.",
+      "author": "",
+      "version": "unknown__0100A3501946E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Octopath-Traveller-II/Octopath-Traveller-II__vunknown__0100A3501946E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ds7.jpg",
+      "description_vi": "Trò chơi này là một phiên bản hoàn toàn mới trong loạt game Octopath Traveler. Nó nâng đồ họa HD-2D của series, sự kết hợp giữa nghệ thuật pixel cổ điển và đồ họa 3D, lên một tầm cao mới.",
+      "release_date": "2023-02-24"
     },
     {
       "id": "octopath-traveler",
