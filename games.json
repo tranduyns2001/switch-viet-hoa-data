@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "the-company-man",
+      "title_id": "",
+      "name": "the company man",
+      "genre": "Hành động",
+      "description": "A 2D action-adventure where you can hit your crazy co-workers with a keyboard and shoot your evil bosses with emails. Survive the struggles of working life and fulfill your lifelong quest to be CEO!",
+      "author": "",
+      "version": "unknown__010060E015FF2000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-Company-Man/The-Company-Man__vunknown__010060E015FF2000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co31gw.jpg",
+      "description_vi": "Một trò chơi phiêu lưu hành động 2D, nơi bạn có thể dùng bàn phím đánh những đồng nghiệp điên rồ và bắn hạ những ông chủ độc ác bằng email. Vượt qua những khó khăn của cuộc sống công sở và hoàn thành ước mơ cả đời trở thành CEO!",
+      "release_date": "2021-05-28"
+    },
+    {
       "id": "the-coma-recut",
       "title_id": "",
       "name": "the coma recut",
