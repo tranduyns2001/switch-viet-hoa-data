@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "resident-evil-revelations",
+      "title_id": "",
+      "name": "resident evil revelations",
+      "genre": "Sinh tồn",
+      "description": "Resident Evil: Revelations is a remaster of the 3DS game with high quality HD visuals, enhanced lighting effects and an immersive sound experience.",
+      "author": "",
+      "version": "unknown__0100643002136000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Resident-Evil-Revelations/Resident-Evil-Revelations__vunknown__0100643002136000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zvu.jpg",
+      "description_vi": "Resident Evil: Revelations là phiên bản làm lại của trò chơi trên 3DS với đồ họa HD chất lượng cao, hiệu ứng ánh sáng được cải tiến và trải nghiệm âm thanh sống động.",
+      "release_date": "2013-05-20"
+    },
+    {
       "id": "resident-evil-6",
       "title_id": "",
       "name": "resident evil 6",
