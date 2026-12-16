@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "sakuna-of-rice-and-ruin",
+      "title_id": "",
+      "name": "sakuna of rice and ruin",
+      "genre": "Nhập vai",
+      "description": "In Sakuna: Of Rice and Ruin, players take on the role of Sakuna, a proud yet lonely harvest goddess who is banished to a dangerous island with a group of outcast humans.",
+      "author": "",
+      "version": "unknown__0100B1400E8FE000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Sakuna-Of-Rice-and-ruin/Sakuna-Of-Rice-and-ruin__vunknown__0100B1400E8FE000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1u5.jpg",
+      "description_vi": "Trong Sakuna: Of Rice and Ruin, người chơi sẽ vào vai Sakuna, một nữ thần mùa màng kiêu hãnh nhưng cô đơn, bị đày đến một hòn đảo nguy hiểm cùng với một nhóm người bị ruồng bỏ.",
+      "release_date": "2020-11-10"
+    },
+    {
       "id": "rune-factory-4-special-eng",
       "title_id": "",
       "name": "rune factory 4 special eng",
@@ -1360,20 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bqj.jpg",
       "description_vi": "Bright Memory: Infinite là sự kết hợp tuyệt vời giữa thể loại bắn súng góc nhìn thứ nhất (FPS) và hành động, được phát triển bởi nhà phát triển độc lập FYQD-Studio.",
       "release_date": "2022-07-21"
-    },
-    {
-      "id": "bloodstained",
-      "title_id": "",
-      "name": "bloodstained",
-      "genre": "Hành động",
-      "description": "“Bloodstained: Curse of the Moon” is packed with the retro charm that made the legendary 2D action games of the 80s so enjoyable.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/BloodStained/BloodStained__vunknown.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockca.jpg",
-      "description_vi": "“Bloodstained: Curse of the Moon” sở hữu đầy đủ nét quyến rũ cổ điển đã làm nên sự hấp dẫn của những tựa game hành động 2D huyền thoại thập niên 80.",
-      "release_date": "2018-05-23"
     }
   ]
 }
