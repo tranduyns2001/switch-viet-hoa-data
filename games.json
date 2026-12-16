@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "souldiers",
+      "title_id": "",
+      "name": "souldiers",
+      "genre": "Nhập vai",
+      "description": "Fight for your freedom in a sprawling fantasy world caught between the living and the fallen.",
+      "author": "",
+      "version": "unknown__0100439016FF6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Souldiers/Souldiers__vunknown__0100439016FF6000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co41t1.jpg",
+      "description_vi": "Hãy chiến đấu giành lấy tự do của bạn trong một thế giới giả tưởng rộng lớn, nằm giữa sự sống và cái chết.",
+      "release_date": "2022-06-02"
+    },
+    {
       "id": "solar-ash",
       "title_id": "",
       "name": "solar ash",
@@ -1360,34 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbwj.jpg",
       "description_vi": "Cult of the Lamb đưa người chơi vào vai một con cừu bị ma ám, được một kẻ lạ mặt bí ẩn cứu thoát khỏi sự hủy diệt, và phải trả ơn bằng cách xây dựng một lượng tín đồ trung thành nhân danh hắn.",
       "release_date": "2022-08-11"
-    },
-    {
-      "id": "crysis-remastered",
-      "title_id": "",
-      "name": "crysis remastered",
-      "genre": "Hành động",
-      "description": "With its 2007 release, Crysis set the industry standard for first person shooters with stunning visuals, highly evolved gameplay, and an enormous sandbox world.",
-      "author": "",
-      "version": "unknown__0100E66010ADE000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Crysis-Remastered/Crysis-Remastered__vunknown__0100E66010ADE000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2on5.jpg",
-      "description_vi": "Ra mắt năm 2007, Crysis đã thiết lập tiêu chuẩn cho ngành công nghiệp game bắn súng góc nhìn thứ nhất với đồ họa tuyệt đẹp, lối chơi được phát triển vượt bậc và một thế giới mở rộng lớn.",
-      "release_date": "2020-07-23"
-    },
-    {
-      "id": "crysis-3-remastered",
-      "title_id": "",
-      "name": "crysis 3 remastered",
-      "genre": "Hành động",
-      "description": "Experience the single-player experience from the iconic first-person shooter, Crysis 3, optimized to take advantage of today's hardware in Crysis 3 Remastered.",
-      "author": "",
-      "version": "unknown__0100CD3010AE2000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Crysis-3-Remastered/Crysis-3-Remastered__vunknown__0100CD3010AE2000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co404q.jpg",
-      "description_vi": "Trải nghiệm chế độ chơi đơn từ tựa game bắn súng góc nhìn thứ nhất huyền thoại Crysis 3, được tối ưu hóa để tận dụng tối đa sức mạnh phần cứng hiện đại trong Crysis 3 Remastered.",
-      "release_date": "2021-10-15"
     }
   ]
 }
