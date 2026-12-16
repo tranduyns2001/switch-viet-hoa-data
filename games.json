@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "subnautica",
+      "title_id": "",
+      "name": "subnautica",
+      "genre": "Sinh tồn",
+      "description": "Descend into the depths of an alien underwater world filled with wonder and peril.",
+      "author": "",
+      "version": "unknown__0100429011144000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Subnautica/Subnautica__vunknown__0100429011144000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa938.jpg",
+      "description_vi": "Hãy lặn xuống độ sâu của một thế giới dưới nước kỳ lạ, đầy rẫy điều kỳ diệu và hiểm nguy.",
+      "release_date": "2018-01-23"
+    },
+    {
+      "id": "storyteller",
+      "title_id": "",
+      "name": "storyteller",
+      "genre": "Mô phỏng",
+      "description": "With Storyteller you are the one writing the stories! Start with a title, characters and settings and create your own twist on stories familiar and new.",
+      "author": "",
+      "version": "unknown__010052A015FB4000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Storyteller/Storyteller__vunknown__010052A015FB4000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hem.jpg",
+      "description_vi": "Với Storyteller, chính bạn là người viết nên những câu chuyện! Bắt đầu với tiêu đề, nhân vật và bối cảnh, rồi tạo nên phong cách riêng của bạn cho những câu chuyện quen thuộc và cả những câu chuyện mới lạ.",
+      "release_date": "2023-03-23"
+    },
+    {
       "id": "stardew-valley",
       "title_id": "",
       "name": "stardew valley",
@@ -1360,34 +1388,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobazz.jpg",
       "description_vi": "Dark Souls Remastered là phiên bản được làm lại của trò chơi gốc Dark Souls.",
       "release_date": "2018-05-23"
-    },
-    {
-      "id": "don-t-starve",
-      "title_id": "",
-      "name": "don t starve",
-      "genre": "Sinh tồn",
-      "description": "Don’t Starve is an uncompromising wilderness survival game full of science and magic. Enter a strange and unexplored world full of strange creatures, dangers, and surprises.",
-      "author": "",
-      "version": "unknown__0100751007ADA000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/DON-T-STARVE/DON-T-STARVE__vunknown__0100751007ADA000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qqw.jpg",
-      "description_vi": "Don't Starve là một trò chơi sinh tồn khắc nghiệt trong vùng hoang dã, kết hợp giữa khoa học và phép thuật. Bước vào một thế giới kỳ lạ và chưa được khám phá, đầy rẫy những sinh vật kỳ dị, hiểm nguy và bất ngờ.",
-      "release_date": "2013-04-23"
-    },
-    {
-      "id": "cuphead",
-      "title_id": "",
-      "name": "cuphead",
-      "genre": "Hành động",
-      "description": "Cuphead is a run-and-gun action game focused primarily on boss battles.",
-      "author": "",
-      "version": "unknown__0100A5C00D162000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Cuphead/Cuphead__vunknown__0100A5C00D162000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62ao.jpg",
-      "description_vi": "Cuphead là một trò chơi hành động bắn súng tập trung chủ yếu vào các trận đấu trùm.",
-      "release_date": "2017-09-29"
     }
   ]
 }
