@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "resident-evil-0",
+      "title_id": "",
+      "name": "resident evil 0",
+      "genre": "Sinh tồn",
+      "description": "Be prepared to relive the first nightmare in Resident Evil 0, a remastered version of the popular prequel to the original Resident Evil game.",
+      "author": "",
+      "version": "unknown__010097000BC10000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Resident-Evil-0/Resident-Evil-0__vunknown__010097000BC10000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1z3p.jpg",
+      "description_vi": "Hãy chuẩn bị tinh thần để sống lại cơn ác mộng đầu tiên trong Resident Evil 0, phiên bản được làm lại của phần tiền truyện nổi tiếng của trò chơi Resident Evil gốc.",
+      "release_date": "2016-01-19"
+    },
+    {
       "id": "remnant-from-the-ashes",
       "title_id": "",
       "name": "remnant from the ashes",
