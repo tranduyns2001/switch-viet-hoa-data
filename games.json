@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "trial-of-mana",
+      "title_id": "",
+      "name": "trial of mana",
+      "genre": "Nhập vai",
+      "description": "Trials of Mana is a full high definition remake of the third entry in the Mana series, previously exclusively released in Japan in 1995 as Seiken Densetsu 3.",
+      "author": "",
+      "version": "unknown__0100D7800E9E0000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Trial-of-Mana/Trial-of-Mana__vunknown__0100D7800E9E0000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lzw.jpg",
+      "description_vi": "Trials of Mana là phiên bản làm lại hoàn toàn ở độ phân giải cao của phần thứ ba trong loạt game Mana, trước đây chỉ được phát hành độc quyền tại Nhật Bản vào năm 1995 với tên gọi Seiken Densetsu 3.",
+      "release_date": "2020-04-24"
+    },
+    {
+      "id": "torchlight-2",
+      "title_id": "",
+      "name": "torchlight 2",
+      "genre": "Nhập vai",
+      "description": "Torchlight II features randomly generated dungeons and numerous types of monsters to fight for loot.",
+      "author": "",
+      "version": "unknown__010090400D366000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Torchlight-2/Torchlight-2__vunknown__010090400D366000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25z8.jpg",
+      "description_vi": "Torchlight II có các hầm ngục được tạo ngẫu nhiên và vô số loại quái vật để chiến đấu và thu thập chiến lợi phẩm.",
+      "release_date": "2012-09-20"
+    },
+    {
       "id": "titan-quest",
       "title_id": "",
       "name": "titan quest",
@@ -1360,34 +1388,6 @@
       "cover": "",
       "description_vi": "Ra mắt vào năm 2019, FINAL FANTASY VIII Remastered đánh dấu kỷ niệm 20 năm ngày phát hành phiên bản gốc với đồ họa được làm mới và mang câu chuyện được yêu thích của trò chơi lên PS4.",
       "release_date": "2019-09-02"
-    },
-    {
-      "id": "fatal-frame-maiden-of-black-water",
-      "title_id": "",
-      "name": "fatal frame maiden of black water",
-      "genre": "Sinh tồn",
-      "description": "Experience all of the horror from the original FATAL FRAME: Maiden of Black Water with new remastered visuals, new costumes and photo mode features.",
-      "author": "",
-      "version": "unknown__0100BEB015604000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Fatal-Frame-Maiden-of-Black-Water/Fatal-Frame-Maiden-of-Black-Water__vunknown__0100BEB015604000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3zdo.jpg",
-      "description_vi": "Trải nghiệm trọn vẹn sự kinh dị từ phiên bản gốc FATAL FRAME: Maiden of Black Water với đồ họa được làm lại, trang phục mới và các tính năng chế độ chụp ảnh.",
-      "release_date": "2021-10-27"
-    },
-    {
-      "id": "faefarm",
-      "title_id": "",
-      "name": "faefarm",
-      "genre": "",
-      "description": "Catfarm: The game where you farm cats. Explore the cat universe, farm cats, visit new heights and dimensions. A small background game with pleasing music made by me.",
-      "author": "",
-      "version": "unknown__010073F0189B6000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/FaeFarm/FaeFarm__vunknown__010073F0189B6000.rar",
-      "cover": "",
-      "description_vi": "Catfarm: Trò chơi nơi bạn nuôi mèo. Khám phá thế giới loài mèo, chăm sóc mèo, chinh phục những tầm cao và chiều không gian mới. Một trò chơi nhỏ nền với nhạc nền dễ chịu do tôi sáng tác.",
-      "release_date": "2021-03-31"
     }
   ]
 }
