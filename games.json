@@ -4,20 +4,6 @@
   "updated_at": "2026-12-16",
   "games": [
     {
-      "id": "minecraft",
-      "title_id": "",
-      "name": "minecraft",
-      "genre": "Sinh tồn",
-      "description": "Minecraft focuses on allowing the player to explore, interact with, and modify a dynamically-generated map made of one-cubic-meter-sized blocks.",
-      "author": "",
-      "version": "unknown__0100D71004694000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Minecraft/Minecraft__vunknown__0100D71004694000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fu7.jpg",
-      "description_vi": "Minecraft tập trung vào việc cho phép người chơi khám phá, tương tác và chỉnh sửa một bản đồ được tạo ra một cách năng động, bao gồm các khối có kích thước một mét khối.",
-      "release_date": "2016-12-19"
-    },
-    {
       "id": "wallworld",
       "title_id": "",
       "name": "wallworld",
@@ -912,6 +898,20 @@
       "cover": "",
       "description_vi": "Chưa có mô tả.",
       "release_date": ""
+    },
+    {
+      "id": "minecraft",
+      "title_id": "",
+      "name": "minecraft",
+      "genre": "Sinh tồn",
+      "description": "Minecraft focuses on allowing the player to explore, interact with, and modify a dynamically-generated map made of one-cubic-meter-sized blocks.",
+      "author": "",
+      "version": "unknown__0100D71004694000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Minecraft/Minecraft__vunknown__0100D71004694000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fu7.jpg",
+      "description_vi": "Minecraft tập trung vào việc cho phép người chơi khám phá, tương tác và chỉnh sửa một bản đồ được tạo ra một cách năng động, bao gồm các khối có kích thước một mét khối.",
+      "release_date": "2016-12-19"
     },
     {
       "id": "metallic-child",
