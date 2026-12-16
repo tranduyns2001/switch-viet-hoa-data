@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "life-is-strange-before-the-storm-remastered",
+      "title_id": "",
+      "name": "life is strange before the storm remastered",
+      "genre": "Phiêu lưu",
+      "description": "Life Is Strange: Before the Storm returns with remastered visuals across characters & environments.",
+      "author": "",
+      "version": "unknown__010008501186E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Life-is-Strange-Before-The-Storm-Remastered/Life-is-Strange-Before-The-Storm-Remastered__vunknown__010008501186E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vfx.jpg",
+      "description_vi": "Life Is Strange: Before the Storm trở lại với đồ họa được nâng cấp toàn diện cho nhân vật và môi trường.",
+      "release_date": "2022-02-01"
+    },
+    {
       "id": "layers-of-fear-legacy",
       "title_id": "",
       "name": "layers of fear legacy",
