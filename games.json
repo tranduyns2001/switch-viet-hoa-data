@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "dying-light",
+      "title_id": "",
+      "name": "dying light",
+      "genre": "Sinh tồn",
+      "description": "You are a wanderer with the power to change the fate of The City. But your exceptional abilities come at a price.",
+      "author": "",
+      "version": "unknown__01008C8012920000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Dying-Light/Dying-Light__vunknown__01008C8012920000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3vnu.jpg",
+      "description_vi": "Bạn là một kẻ lang thang với sức mạnh có thể thay đổi vận mệnh của Thành phố. Nhưng khả năng phi thường của bạn đi kèm với một cái giá phải trả.",
+      "release_date": "2022-02-04"
+    },
+    {
       "id": "divinity-original-sin-2",
       "title_id": "",
       "name": "divinity original sin 2",
@@ -1262,34 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co55rx.jpg",
       "description_vi": "Coffee Talk là một trò chơi mô phỏng pha cà phê và trò chuyện tâm sự, lắng nghe những vấn đề của những người hiện đại lấy cảm hứng từ thế giới tưởng tượng, và giúp đỡ họ bằng cách pha cho họ một hoặc hai ly đồ uống ấm áp.",
       "release_date": "2020-01-29"
-    },
-    {
-      "id": "xenoblade-chronicles-x",
-      "title_id": "",
-      "name": "xenoblade chronicles x",
-      "genre": "Nhập vai",
-      "description": "Xenoblade Chronicles X: Definitive Edition is an expanded version of Monolith Soft’s open-world science fiction role-playing game.",
-      "author": "",
-      "version": "1.0.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Xenoblade-Chronicles-X/Xenoblade-Chronicles-X__v1.0.1.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8r3.jpg",
-      "description_vi": "Xenoblade Chronicles X: Definitive Edition là phiên bản mở rộng của trò chơi nhập vai khoa học viễn tưởng thế giới mở do Monolith Soft phát triển.",
-      "release_date": "2025-03-20"
-    },
-    {
-      "id": "xenoblade-chronicles-3",
-      "title_id": "010074F013262000",
-      "name": "Xenoblade Chronicles 3",
-      "genre": "Nhập vai",
-      "description": "A vast world awaits in Xenoblade Chronicles 3, the next game in the acclaimed RPG series from developer Monolithsoft.",
-      "author": "",
-      "version": "2.2.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Xenoblade-Chronicles-3/Xenoblade-Chronicles-3__v2.2.0.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ocq.jpg",
-      "description_vi": "Một thế giới rộng lớn đang chờ đón bạn trong Xenoblade Chronicles 3, phần tiếp theo của loạt game nhập vai nổi tiếng từ nhà phát triển Monolithsoft.",
-      "release_date": "2022-07-29"
     }
   ]
 }
