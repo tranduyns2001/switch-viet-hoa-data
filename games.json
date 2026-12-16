@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "kholat",
+      "title_id": "",
+      "name": "kholat",
+      "genre": "Sinh tồn",
+      "description": "Kholat is a game developed by independent studio IMGN.PRO, inspired by true events known as the \"Dyatlov Pass Incident\".",
+      "author": "",
+      "version": "unknown__0100F680116A2000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Kholat/Kholat__vunknown__0100F680116A2000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2irc.jpg",
+      "description_vi": "Kholat là một trò chơi được phát triển bởi studio độc lập IMGN.PRO, lấy cảm hứng từ sự kiện có thật được gọi là \"Sự kiện đèo Dyatlov\".",
+      "release_date": "2015-06-09"
+    },
+    {
+      "id": "kamen-rider-memory-of-heroez",
+      "title_id": "",
+      "name": "kamen rider memory of heroez",
+      "genre": "Nhập vai",
+      "description": "Kamen Rider: Memory of Heroez is a much more evolved Kamen Rider experience than previous console titles.",
+      "author": "",
+      "version": "unknown__0100A9801180E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/KAMEN-RIDER-Memory-of-Heroez/KAMEN-RIDER-Memory-of-Heroez__vunknown__0100A9801180E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ta1.jpg",
+      "description_vi": "Kamen Rider: Memory of Heroez mang đến trải nghiệm Kamen Rider tiến bộ hơn nhiều so với các tựa game Kamen Rider trước đây trên hệ máy console.",
+      "release_date": "2020-10-29"
+    },
+    {
       "id": "jurassic-world-evulotion",
       "title_id": "",
       "name": "jurassic world evulotion",
