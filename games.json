@@ -214,6 +214,20 @@
       "release_date": "2017-09-19"
     },
     {
+      "id": "the-bridge-curse-road-to-salvation",
+      "title_id": "",
+      "name": "the bridge curse road to salvation",
+      "genre": "Sinh tồn",
+      "description": "Fear, anxiety, and laughter are the symbol of youth. Experience the true paranormal haunting with your friends from the first-person perspective and stay alive.",
+      "author": "",
+      "version": "Chưa xác định",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-Bridge-Curse-Road-to-Salvation/The-Bridge-Curse-Road-to-Salvation__vunknown.rar.001",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jn4.jpg",
+      "description_vi": "Nỗi sợ hãi, lo lắng và tiếng cười là biểu tượng của tuổi trẻ. Trải nghiệm hiện tượng ma ám siêu nhiên có thật cùng bạn bè từ góc nhìn người thứ nhất và tìm cách sống sót.",
+      "release_date": "2022-08-25"
+    },
+    {
       "id": "sword-art-online-fatal-bullet",
       "title_id": "01005DF00DC26000",
       "name": "sword art online fatal bullet",
@@ -418,7 +432,7 @@
       "author": "",
       "version": "unknown__010063B012DC6000",
       "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-Megami-Tensei-5/Shin-Megami-Tensei-5__vunknown__010063B012DC6000.zip",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-Megami-Tensei-5/SHIN-MEGAMI-TENSEI-5__vunknown__010063B012DC6000.rar",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39zk.jpg",
       "description_vi": "Shin Megami Tensei V, phần game thứ năm trong series Shin Megami Tensei, là một trò chơi điện tử nhập vai lấy bối cảnh Tokyo hiện đại.",
       "release_date": "2021-11-12"
