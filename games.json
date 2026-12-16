@@ -4,20 +4,6 @@
   "updated_at": "2026-12-16",
   "games": [
     {
-      "id": "little-nightmares-1",
-      "title_id": "",
-      "name": "little nightmares 1",
-      "genre": "Sinh tồn",
-      "description": "This collection of two Little Nightmares games will introduce you to a lovely, frightening and iconic puzzle-platformer series, starting with the original from 2017.",
-      "author": "",
-      "version": "unknown__01002FC00412C000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Little-Nightmares-1/Little-Nightmares-1__vunknown__01002FC00412C000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co439o.jpg",
-      "description_vi": "Bộ sưu tập hai tựa game Little Nightmares này sẽ giới thiệu đến bạn loạt game giải đố platformer đáng yêu, rùng rợn và kinh điển, bắt đầu với phiên bản gốc năm 2017.",
-      "release_date": "2021-11-05"
-    },
-    {
       "id": "wallworld",
       "title_id": "",
       "name": "wallworld",
@@ -998,6 +984,20 @@
       "release_date": "2016-02-25"
     },
     {
+      "id": "little-nightmares-1",
+      "title_id": "",
+      "name": "little nightmares 1",
+      "genre": "Sinh tồn",
+      "description": "This collection of two Little Nightmares games will introduce you to a lovely, frightening and iconic puzzle-platformer series, starting with the original from 2017.",
+      "author": "",
+      "version": "unknown__01002FC00412C000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Little-Nightmares-1/Little-Nightmares-1__vunknown__01002FC00412C000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co439o.jpg",
+      "description_vi": "Bộ sưu tập hai tựa game Little Nightmares này sẽ giới thiệu đến bạn loạt game giải đố platformer đáng yêu, rùng rợn và kinh điển, bắt đầu với phiên bản gốc năm 2017.",
+      "release_date": "2021-11-05"
+    },
+    {
       "id": "life-is-strange-true-colors",
       "title_id": "",
       "name": "life is strange true colors",
@@ -1345,34 +1345,6 @@
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Grand-Theft-Auto-Vice-City/Grand-Theft-Auto-Vice-City__vunknown__0100182014022000.rar",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yz.jpg",
       "description_vi": "Chào mừng đến với thập niên 1980. Trải nghiệm câu chuyện về sự phản bội và báo thù của Tommy Vercetti tại Vice City rực rỡ sắc màu nhiệt đới, một thành phố tràn ngập sự xa hoa, sẵn sàng bị bạn chiếm lấy theo cách riêng của mình.",
-      "release_date": "2021-11-11"
-    },
-    {
-      "id": "grand-theft-auto-san-andreas",
-      "title_id": "",
-      "name": "grand theft auto san andreas",
-      "genre": "Hành động",
-      "description": "It's the early '90s. After a couple of cops frame him for homicide, Carl \"CJ\" Johnson is forced on a journey that takes him across the entire state of San Andreas, to save his family and to take...",
-      "author": "",
-      "version": "unknown__010065A014024000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Grand-Theft-Auto-San-Andreas/Grand-Theft-Auto-San-Andreas__vunknown__010065A014024000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65z0.jpg",
-      "description_vi": "Đầu những năm 90. Sau khi bị một vài cảnh sát gài bẫy tội giết người, Carl \"CJ\" Johnson buộc phải dấn thân vào một cuộc hành trình xuyên suốt tiểu bang San Andreas để cứu gia đình mình và...",
-      "release_date": "2021-11-11"
-    },
-    {
-      "id": "grand-theft-auto-3",
-      "title_id": "",
-      "name": "grand theft auto 3",
-      "genre": "Hành động",
-      "description": "It all starts in Liberty City. With revolutionary freedom to go anywhere and jack anyone, Grand Theft Auto III puts the center of the criminal underworld at your fingertips, if you have enough guts...",
-      "author": "",
-      "version": "unknown__0100C3C012718000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Grand-Theft-Auto-3/Grand-Theft-Auto-3__vunknown__0100C3C012718000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yy.jpg",
-      "description_vi": "Tất cả bắt đầu ở Liberty City. Với quyền tự do cách mạng cho phép bạn đi đến bất cứ đâu và cướp bóc bất cứ ai, Grand Theft Auto III đặt trung tâm của thế giới ngầm tội phạm vào tầm tay bạn, nếu bạn đủ can đảm...",
       "release_date": "2021-11-11"
     }
   ]
