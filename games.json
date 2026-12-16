@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "phoenix-wright-ace-attorney-trilogy",
+      "title_id": "",
+      "name": "phoenix wright ace attorney trilogy",
+      "genre": "Mô phỏng",
+      "description": "Defend the innocent and save the day! Courtroom hero Phoenix Wright lays down the law this Winter in the digital release of Phoenix Wright: Ace Attorney Trilogy.",
+      "author": "",
+      "version": "unknown__0100CB000A142000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Phoenix-Wright-Ace-Attorney-Trilogy/Phoenix-Wright-Ace-Attorney-Trilogy__vunknown__0100CB000A142000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7iv.jpg",
+      "description_vi": "Bảo vệ người vô tội và giải cứu tình thế! Anh hùng phòng xử án Phoenix Wright sẽ ra tay trừng trị tội phạm mùa đông này trong phiên bản kỹ thuật số của Phoenix Wright: Ace Attorney Trilogy.",
+      "release_date": "2014-04-17"
+    },
+    {
       "id": "paper-dolls-original",
       "title_id": "",
       "name": "paper dolls original",
@@ -1332,34 +1346,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaqr.jpg",
       "description_vi": "Civilization VI là một trò chơi chiến lược theo lượt 4X, trong đó người chơi dẫn dắt một nền văn minh từ khi thành lập như một khu định cư nhỏ qua nhiều kỷ nguyên phát triển.",
       "release_date": "2016-10-20"
-    },
-    {
-      "id": "blasphemous-2",
-      "title_id": "",
-      "name": "blasphemous 2",
-      "genre": "Nhập vai",
-      "description": "The Penitent One awakens as Blasphemous 2 joins him once again in an endless struggle against The Miracle.",
-      "author": "",
-      "version": "1.0.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Blasphemous-2/Blasphemous-2__v1.0.0.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6ej3.jpg",
-      "description_vi": "Kẻ Ăn Năn tỉnh dậy khi Kẻ Báng Bổ 2 một lần nữa tham gia cùng hắn trong cuộc chiến bất tận chống lại Phép Màu.",
-      "release_date": "2023-08-24"
-    },
-    {
-      "id": "blasphemous",
-      "title_id": "",
-      "name": "blasphemous",
-      "genre": "Nhập vai",
-      "description": "Blasphemous is a punishing action-platformer that combines the fast-paced, skilled combat of a hack-n-slash game with a deep and evocative narrative core.",
-      "author": "",
-      "version": "1.0.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Blasphemous/Blasphemous__v1.0.0.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc10.jpg",
-      "description_vi": "Blasphemous là một game hành động platformer đầy thử thách, kết hợp lối chiến đấu nhanh, đòi hỏi kỹ năng cao của game chặt chém với cốt truyện sâu sắc và giàu cảm xúc.",
-      "release_date": "2019-09-10"
     }
   ]
 }
