@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "crysis-remastered",
+      "title_id": "",
+      "name": "crysis remastered",
+      "genre": "Hành động",
+      "description": "With its 2007 release, Crysis set the industry standard for first person shooters with stunning visuals, highly evolved gameplay, and an enormous sandbox world.",
+      "author": "",
+      "version": "unknown__0100E66010ADE000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Crysis-Remastered/Crysis-Remastered__vunknown__0100E66010ADE000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2on5.jpg",
+      "description_vi": "Ra mắt năm 2007, Crysis đã thiết lập tiêu chuẩn cho ngành công nghiệp game bắn súng góc nhìn thứ nhất với đồ họa tuyệt đẹp, lối chơi được phát triển vượt bậc và một thế giới mở rộng lớn.",
+      "release_date": "2020-07-23"
+    },
+    {
       "id": "crysis-3-remastered",
       "title_id": "",
       "name": "crysis 3 remastered",
@@ -1262,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8d9b.jpg",
       "description_vi": "Người dân Hyrule đang bị những vết nứt kỳ lạ bắt cóc, và với một kiếm sĩ nằm trong số những người mất tích, công chúa Zelda phải là người cứu lấy vương quốc của mình.",
       "release_date": "2024-09-26"
-    },
-    {
-      "id": "prince-of-persia-the-lost-crown",
-      "title_id": "",
-      "name": "prince of persia the lost crown",
-      "genre": "Hành động",
-      "description": "Dash into a stylish and thrilling action-adventure platformer set in a mythological Persian world where the boundaries of time and space are yours to manipulate.",
-      "author": "",
-      "version": "1.3.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Prince-of-Persia-The-Lost-Crown/Prince-of-Persia-The-Lost-Crown__v1.3.1.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lli.jpg",
-      "description_vi": "Bước vào thế giới phiêu lưu hành động platformer đầy phong cách và kịch tính, lấy bối cảnh thế giới thần thoại Ba Tư, nơi bạn có thể thao túng ranh giới của thời gian và không gian.",
-      "release_date": "2024-01-18"
     }
   ]
 }
