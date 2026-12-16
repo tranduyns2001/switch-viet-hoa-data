@@ -1138,6 +1138,20 @@
       "release_date": "2022-03-29"
     },
     {
+      "id": "jump-force",
+      "title_id": "",
+      "name": "jump force",
+      "genre": "Hành động",
+      "description": "For the first time ever, the most famous Manga heroes are thrown into a whole new battleground: our world.",
+      "author": "",
+      "version": "unknown__0100183010F12000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/JUMP-FORCE/JUMP-FORCE__vunknown__0100183010F12000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20r7.jpg",
+      "description_vi": "Lần đầu tiên trong lịch sử, những anh hùng Manga nổi tiếng nhất được đưa vào một chiến trường hoàn toàn mới: thế giới của chúng ta.",
+      "release_date": "2019-02-12"
+    },
+    {
       "id": "it-takes-two",
       "title_id": "",
       "name": "it takes two",
@@ -1346,20 +1360,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2xvj.jpg",
       "description_vi": "GetsuFumaDen: Undying Moon kết hợp lối chơi hành động chặt chém roguelite gay cấn với một thế giới giả tưởng đen tối tuyệt đẹp, được tái hiện sống động qua nét vẽ của nghệ thuật truyền thống Nhật Bản.",
       "release_date": "2021-05-13"
-    },
-    {
-      "id": "gamedec-definitive-edition",
-      "title_id": "",
-      "name": "gamedec definitive edition",
-      "genre": "Nhập vai",
-      "description": "Gamedec is a single-player cyberpunk isometric RPG. You are a game detective, who solves crimes inside virtual worlds.",
-      "author": "",
-      "version": "unknown__01002A501869E000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Gamedec-Definitive-Edition/Gamedec-Definitive-Edition__vunknown__01002A501869E000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaw8r.jpg",
-      "description_vi": "Gamedec là một game nhập vai góc nhìn từ trên xuống theo phong cách cyberpunk dành cho người chơi đơn. Bạn vào vai một thám tử trong game, chuyên giải quyết các vụ án diễn ra trong thế giới ảo.",
-      "release_date": "2022-09-29"
     }
   ]
 }
