@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "super-mario-3d-world-bowsers-fury",
+      "title_id": "",
+      "name": "super mario 3d world bowsers fury",
+      "genre": "Hành động",
+      "description": "The Super Mario 3D World + Bowser’s Fury game features the same lively co-op gameplay, creative levels and power-ups as the original game, but with added improvements.",
+      "author": "",
+      "version": "unknown__010028600EBDA000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Super-Mario-3D-World-Bowsers-Fury/Super-Mario-3D-World-Bowsers-Fury__vunknown__010028600EBDA000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobb2d.jpg",
+      "description_vi": "Trò chơi Super Mario 3D World + Bowser’s Fury sở hữu lối chơi hợp tác sôi động, các màn chơi sáng tạo và vật phẩm tăng sức mạnh tương tự như phiên bản gốc, nhưng được bổ sung thêm nhiều cải tiến.",
+      "release_date": "2021-02-12"
+    },
+    {
       "id": "subnautica-below-zero",
       "title_id": "",
       "name": "subnautica below zero",
