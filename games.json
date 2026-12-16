@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "sword-art-online-fatal-bullet",
+      "title_id": "",
+      "name": "sword art online fatal bullet",
+      "genre": "Nhập vai",
+      "description": "Sword Art Online: Fatal Bullet is a Third Person Shooter Role-Playing Game (TPSRPG), scheduled to be released on February 8, 2018 on the PlayStation 4, XBox One, as well as Personal Computers (PCs)...",
+      "author": "",
+      "version": "unknown__01005DF00DC26000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Sword-Art-Online-Fatal-Bullet/Sword-Art-Online-Fatal-Bullet__vunknown__01005DF00DC26000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co276v.jpg",
+      "description_vi": "Sword Art Online: Fatal Bullet là một trò chơi nhập vai bắn súng góc nhìn thứ ba (TPSRPG), dự kiến ​​phát hành vào ngày 8 tháng 2 năm 2018 trên PlayStation 4, Xbox One, cũng như máy tính cá nhân (PC)...",
+      "release_date": "2018-02-08"
+    },
+    {
       "id": "super-mario-3d-world-bowsers-fury",
       "title_id": "",
       "name": "super mario 3d world bowsers fury",
@@ -240,6 +254,20 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1u5.jpg",
       "description_vi": "Trong Sakuna: Of Rice and Ruin, người chơi sẽ vào vai Sakuna, một nữ thần mùa màng kiêu hãnh nhưng cô đơn, bị đày đến một hòn đảo nguy hiểm cùng với một nhóm người bị ruồng bỏ.",
       "release_date": "2020-11-10"
+    },
+    {
+      "id": "sw-sword-and-fairy-inn-2",
+      "title_id": "",
+      "name": "sw sword and fairy inn 2",
+      "genre": "",
+      "description": "“Swords and Fairy Inn2 ” is a game developed by Softstar Entertainment. It includes the type of RPG, casual, simulation in it.",
+      "author": "",
+      "version": "unknown__0100B62019A82000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/SW-Sword-and-Fairy-Inn-2/SW-Sword-and-Fairy-Inn-2__vunknown__0100B62019A82000.rar",
+      "cover": "",
+      "description_vi": "“Swords and Fairy Inn 2” là một trò chơi được phát triển bởi Softstar Entertainment. Trò chơi thuộc thể loại nhập vai (RPG), giải trí nhẹ nhàng và mô phỏng.",
+      "release_date": "2022-07-07"
     },
     {
       "id": "rune-factory-4-special-eng",
@@ -1360,20 +1388,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocdlv.jpg",
       "description_vi": "Dave the Diver là một trò chơi mô phỏng quản lý và phiêu lưu hành động được phát triển bởi Mintrocket.",
       "release_date": "2023-06-28"
-    },
-    {
-      "id": "darksiders-warmastered-edition",
-      "title_id": "",
-      "name": "darksiders warmastered edition",
-      "genre": "Nhập vai",
-      "description": "Deceived by the forces of evil into prematurely bringing about the end of the world, War – the first Horseman of the Apocalypse – stands accused of breaking the sacred law by inciting a war between...",
-      "author": "",
-      "version": "unknown__0100E1400BA96000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Darksiders-Warmastered-Edition/Darksiders-Warmastered-Edition__vunknown__0100E1400BA96000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24hi.jpg",
-      "description_vi": "Bị các thế lực tà ác lừa gạt khiến ngày tận thế đến sớm hơn dự kiến, Chiến tranh – Kỵ sĩ Khải huyền đầu tiên – bị buộc tội vi phạm luật thiêng liêng bằng cách kích động chiến tranh giữa…",
-      "release_date": "2016-11-22"
     }
   ]
 }
