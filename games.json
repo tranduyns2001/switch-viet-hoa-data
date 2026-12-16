@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "lost-ember",
+      "title_id": "",
+      "name": "lost ember",
+      "genre": "Phiêu lưu",
+      "description": "Explore the remains of a fallen world from fascinating perspectives! Slip into the role of different animals to uncover the fate of an ancient world.",
+      "author": "",
+      "version": "unknown__0100E3400F242000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Lost-ember/Lost-ember__vunknown__0100E3400F242000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2g2a.jpg",
+      "description_vi": "Khám phá tàn tích của một thế giới đã sụp đổ từ những góc nhìn đầy thú vị! Hóa thân vào vai các loài động vật khác nhau để khám phá số phận của một thế giới cổ đại.",
+      "release_date": "2019-11-22"
+    },
+    {
       "id": "livealive",
       "title_id": "",
       "name": "livealive",
@@ -1304,20 +1318,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jto.jpg",
       "description_vi": "Phần tiếp theo đầy hấp dẫn trong series STORM, kỷ niệm 20 năm ngày ra mắt anime Naruto, sẽ được phát hành vào năm 2023!",
       "release_date": "2023-11-16"
-    },
-    {
-      "id": "balatro",
-      "title_id": "",
-      "name": "balatro",
-      "genre": "Khác",
-      "description": "Balatro is a deck-building roguelite in which players construct poker hands to earn chips and overcome enemy blinds.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Balatro/Balatro__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9f4g.jpg",
-      "description_vi": "Balatro là một trò chơi roguelite xây dựng bộ bài, trong đó người chơi tạo ra các bộ bài poker để kiếm chip và vượt qua các lượt đặt cược của đối thủ.",
-      "release_date": "2024-02-20"
     }
   ]
 }
