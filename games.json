@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "life-is-strange-true-colors",
+      "title_id": "",
+      "name": "life is strange true colors",
+      "genre": "Phiêu lưu",
+      "description": "Life Is Strange is a series of award-winning and critically-acclaimed narrative adventure games.",
+      "author": "",
+      "version": "unknown__0100500012AB4000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Life-is-Strange-True-Colors/Life-is-Strange-True-Colors__vunknown__0100500012AB4000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vpp.jpg",
+      "description_vi": "Life Is Strange là một loạt trò chơi phiêu lưu kể chuyện từng đoạt giải thưởng và được giới phê bình đánh giá cao.",
+      "release_date": "2021-09-10"
+    },
+    {
       "id": "life-is-strange-before-the-storm-remastered",
       "title_id": "",
       "name": "life is strange before the storm remastered",
@@ -1290,20 +1304,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9f4g.jpg",
       "description_vi": "Balatro là một trò chơi roguelite xây dựng bộ bài, trong đó người chơi tạo ra các bộ bài poker để kiếm chip và vượt qua các lượt đặt cược của đối thủ.",
       "release_date": "2024-02-20"
-    },
-    {
-      "id": "assassins-creed-iii-remastered",
-      "title_id": "",
-      "name": "assassins creed iii remastered",
-      "genre": "Nhập vai",
-      "description": "Relive the American Revolution or experience it for the first time in Assassin's Creed III Remastered, with enhanced graphics and improved gameplay mechanics.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Assassins-Creed-III-Remastered/Assassins-Creed-III-Remastered__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gjw.jpg",
-      "description_vi": "Sống lại cuộc Cách mạng Mỹ hoặc trải nghiệm nó lần đầu tiên trong Assassin's Creed III Remastered, với đồ họa được nâng cấp và cơ chế gameplay được cải tiến.",
-      "release_date": "2019-03-29"
     }
   ]
 }
