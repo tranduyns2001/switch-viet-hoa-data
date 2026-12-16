@@ -886,6 +886,34 @@
       "release_date": "2022-12-19"
     },
     {
+      "id": "monster-hunter-stories-2-wings-of-ruin",
+      "title_id": "",
+      "name": "monster hunter stories 2 wings of ruin",
+      "genre": "Nhập vai",
+      "description": "Monster Hunter Stories 2: Wings of Ruin offers both RPG and Monster Hunter fans a unique new experience with a rich storyline featuring charming characters, challenging quests and friendly encounters...",
+      "author": "",
+      "version": "unknown__0100E21011446000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Monster-Hunter-Stories-2-Wings-of-Ruin/Monster-Hunter-Stories-2-Wings-of-Ruin__vunknown__0100E21011446000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobksk.jpg",
+      "description_vi": "Monster Hunter Stories 2: Wings of Ruin mang đến cho cả người hâm mộ game nhập vai và series Monster Hunter một trải nghiệm hoàn toàn mới lạ với cốt truyện phong phú, các nhân vật cuốn hút, nhiệm vụ đầy thử thách và những cuộc gặp gỡ thân...",
+      "release_date": "2021-07-09"
+    },
+    {
+      "id": "monster-hunter-stories",
+      "title_id": "",
+      "name": "monster hunter stories",
+      "genre": "Nhập vai",
+      "description": "The first installment of the Monster Hunter Stories series is back and coming to Nintendo Switch, PC, and PlayStation 4!",
+      "author": "",
+      "version": "unknown__010069301B1D4000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Monster-Hunter-Stories/Monster-Hunter-Stories__vunknown__010069301B1D4000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1tv.jpg",
+      "description_vi": "Phần đầu tiên của series Monster Hunter Stories đã trở lại và sẽ ra mắt trên Nintendo Switch, PC và PlayStation 4!",
+      "release_date": "2024-06-14"
+    },
+    {
       "id": "monster-hunter-rise",
       "title_id": "",
       "name": "monster hunter rise",
@@ -1332,20 +1360,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob6e1.jpg",
       "description_vi": "Đôi khi chỉ cần tiêu diệt zombie và quỷ dữ là đủ, nhưng thêm chút gia vị \"hư hỏng\" để tăng thêm phần hấp dẫn chắc chắn cũng không hại gì, phải không? Trong Hentai vs.",
       "release_date": "2021-05-27"
-    },
-    {
-      "id": "helltaker",
-      "title_id": "",
-      "name": "helltaker",
-      "genre": "",
-      "description": "You woke up one day with a dream. Harem full of demon girls. You've opened the portal in hopes of fulfilling your wildest desires.",
-      "author": "",
-      "version": "unknown__010048454C4C1000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Helltaker/Helltaker__vunknown__010048454C4C1000.rar",
-      "cover": "",
-      "description_vi": "Một ngày nọ, bạn tỉnh dậy với một giấc mơ. Một hậu cung toàn những cô gái quỷ. Bạn đã mở cánh cổng với hy vọng thực hiện được những ước muốn điên rồ nhất của mình.",
-      "release_date": "2020-05-11"
     }
   ]
 }
