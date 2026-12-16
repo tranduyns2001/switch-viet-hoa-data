@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "hellblade-senua-s-sacrifice",
+      "title_id": "",
+      "name": "hellblade senua s sacrifice",
+      "genre": "Mô phỏng",
+      "description": "Hellblade: Senua's Sacrifice is a single-player action-adventure game set in a dark fantasy world inspired by Norse mythology and Celtic culture.",
+      "author": "",
+      "version": "unknown__010044500CF8E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Hellblade-Senua-s-Sacrifice/Hellblade-Senua-s-Sacrifice__vunknown__010044500CF8E000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2l7l.jpg",
+      "description_vi": "Hellblade: Senua's Sacrifice là một trò chơi hành động phiêu lưu dành cho người chơi đơn, lấy bối cảnh trong một thế giới giả tưởng đen tối dựa trên thần thoại Bắc Âu và văn hóa Celtic.",
+      "release_date": "2017-08-07"
+    },
+    {
       "id": "green-hell",
       "title_id": "",
       "name": "green hell",
