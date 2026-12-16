@@ -4,62 +4,6 @@
   "updated_at": "2026-12-16",
   "games": [
     {
-      "id": "jotun-valhalla-edition",
-      "title_id": "",
-      "name": "jotun valhalla edition",
-      "genre": "Phiêu lưu",
-      "description": "Jotun is a hand-drawn action-exploration game set in Norse mythology. In Jotun, you play Thora, a Norse warrior who has died an inglorious death and must prove herself to the Gods to enter Valhalla.",
-      "author": "",
-      "version": "unknown__0100340009736000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Jotun-Valhalla-Edition/Jotun-Valhalla-Edition__vunknown__0100340009736000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lpe.jpg",
-      "description_vi": "Jotun là một trò chơi hành động khám phá được vẽ tay, lấy bối cảnh thần thoại Bắc Âu. Trong Jotun, bạn vào vai Thora, một nữ chiến binh Bắc Âu đã chết một cách không vẻ vang và phải chứng tỏ bản thân trước các vị thần để được vào Valhalla.",
-      "release_date": "2015-09-29"
-    },
-    {
-      "id": "jitsu-squad",
-      "title_id": "",
-      "name": "jitsu squad",
-      "genre": "Hành động",
-      "description": "4 Player Co-op Beat 'Em Up that's all about insanly fast paced action with colour 2D graphics.",
-      "author": "",
-      "version": "unknown__0100A0701949E000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Jitsu-Squad/Jitsu-Squad__vunknown__0100A0701949E000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2x59.jpg",
-      "description_vi": "Game đối kháng co-op 4 người chơi với đồ họa 2D màu sắc sống động, tập trung vào hành động cực nhanh.",
-      "release_date": "2022-03-29"
-    },
-    {
-      "id": "it-takes-two",
-      "title_id": "",
-      "name": "it takes two",
-      "genre": "Hành động",
-      "description": "It Takes Two is a cooperative action-adventure game designed exclusively for two players, playable in local split-screen or online.",
-      "author": "",
-      "version": "unknown__010092A0172E4000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/It-Takes-Two/It-Takes-Two__vunknown__010092A0172E4000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
-      "description_vi": "It Takes Two là một trò chơi hành động phiêu lưu hợp tác được thiết kế dành riêng cho hai người chơi, có thể chơi trên cùng một màn hình hoặc trực tuyến.",
-      "release_date": "2021-03-25"
-    },
-    {
-      "id": "insomnis",
-      "title_id": "",
-      "name": "insomnis",
-      "genre": "Sinh tồn",
-      "description": "Insomnis is a first-person horror game focused on story, exploration and solving puzzles to advance through a terrifying atmosphere.",
-      "author": "",
-      "version": "unknown__01001CF0190C2000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Insomnis/Insomnis__vunknown__01001CF0190C2000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ejs.jpg",
-      "description_vi": "Insomnis là một trò chơi kinh dị góc nhìn thứ nhất tập trung vào cốt truyện, khám phá và giải câu đố để vượt qua một bầu không khí kinh hoàng.",
-      "release_date": "2021-10-29"
-    },
-    {
       "id": "infinity-strash-dragon-quest-the-adventure-of-dai",
       "title_id": "",
       "name": "infinity strash dragon quest the adventure of dai",
@@ -1262,20 +1206,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob88s.jpg",
       "description_vi": "Cadence of Hyrule: Crypt of the NecroDancer Featuring The Legend of Zelda là một trò chơi phiêu lưu hành động theo nhịp điệu, nơi bạn có thể tận hưởng lối chơi của Crypt of the NecroDancer trong bối cảnh của The Legend of Zelda...",
       "release_date": "2019-06-13"
-    },
-    {
-      "id": "kirby-and-the-forgotten-land",
-      "title_id": "",
-      "name": "kirby and the forgotten land",
-      "genre": "Hành động",
-      "description": "Join Kirby in an unforgettable journey through a mysterious world in a delightful 3D platforming adventure.",
-      "author": "",
-      "version": "new",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/kirby-and-the-forgotten-land/kirby-and-the-forgotten-land__vnew.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3vlw.jpg",
-      "description_vi": "Hãy cùng Kirby tham gia vào một cuộc hành trình khó quên qua một thế giới bí ẩn trong cuộc phiêu lưu platform 3D đầy thú vị.",
-      "release_date": "2022-03-25"
     }
   ]
 }
