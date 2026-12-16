@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "mark-of-the-ninja-remaster",
+      "title_id": "",
+      "name": "mark of the ninja remaster",
+      "genre": "Hành động",
+      "description": "In Mark of the Ninja, you'll know what it is to truly be a ninja. You must be silent, agile and clever to outwit your opponents in a world of gorgeous scenery and flowing animation.",
+      "author": "",
+      "version": "unknown__01009A700A538000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mark-of-the-ninja-Remaster/Mark-of-the-ninja-Remaster__vunknown__01009A700A538000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob89e.jpg",
+      "description_vi": "Trong Mark of the Ninja, bạn sẽ hiểu thế nào là một ninja thực thụ. Bạn phải im lặng, nhanh nhẹn và khéo léo để đánh bại đối thủ trong một thế giới với phong cảnh tuyệt đẹp và hoạt hình mượt mà.",
+      "release_date": "2018-10-09"
+    },
+    {
       "id": "lovechoice",
       "title_id": "",
       "name": "lovechoice",
