@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "nexomon-extinction-vh",
+      "title_id": "",
+      "name": "nexomon extinction vh",
+      "genre": "",
+      "description": "Nexomon: Extinction is a return to classic monster catching games, with a brand new story, eccentric characters and over 300 unique Nexomon to trap, tame and evolve.",
+      "author": "",
+      "version": "unknown__01005A5011A44000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Nexomon-Extinction-VH/Nexomon-Extinction-VH__vunknown__01005A5011A44000.zip",
+      "cover": "",
+      "description_vi": "Nexomon: Extinction là sự trở lại với dòng game bắt quái vật kinh điển, với cốt truyện hoàn toàn mới, các nhân vật độc đáo và hơn 300 Nexomon khác nhau để bắt, thuần hóa và tiến hóa.",
+      "release_date": "2020-08-28"
+    },
+    {
       "id": "wallworld",
       "title_id": "",
       "name": "wallworld",
@@ -1346,20 +1360,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co46ew.jpg",
       "description_vi": "Nỗi sợ hãi và lo lắng bao trùm khi những câu chuyện đen tối nhất từ ​​văn hóa dân gian Nhật Bản trở thành hiện thực trong trò chơi kinh dị tâm lý góc nhìn thứ nhất này.",
       "release_date": "2022-03-29"
-    },
-    {
-      "id": "i-am-the-hero",
-      "title_id": "",
-      "name": "i am the hero",
-      "genre": "Nhập vai",
-      "description": "I Am The Hero is a pixel art, beat 'em up, fighting game that tells the story of a \"Hero\" with a glorious but mysterious past.",
-      "author": "",
-      "version": "unknown__0100019006F4E000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/I-Am-The-Hero/I-Am-The-Hero__vunknown__0100019006F4E000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1mo8.jpg",
-      "description_vi": "I Am The Hero là một trò chơi đối kháng theo phong cách đồ họa pixel, kể về câu chuyện của một \"Anh hùng\" với quá khứ huy hoàng nhưng đầy bí ẩn.",
-      "release_date": "2017-01-16"
     }
   ]
 }
