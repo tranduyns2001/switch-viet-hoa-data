@@ -1360,20 +1360,6 @@
       "cover": "",
       "description_vi": "Câu chuyện: Ngày xửa ngày xưa, tại Vương quốc Tận cùng, cơn mưa Tử thần bất chợt ập xuống, biến tất cả sinh vật mà nó chạm vào thành những xác chết khát máu. Chỉ trong chớp mắt, cả vương quốc chìm vào hỗn loạn.",
       "release_date": "2021-06-22"
-    },
-    {
-      "id": "empire-of-angels-iv",
-      "title_id": "",
-      "name": "empire of angels iv",
-      "genre": "Nhập vai",
-      "description": "Sequel of Empire of Angels III, released on Windows, steam iOS, and Android devices. The game is all in 3D and full voiced.",
-      "author": "",
-      "version": "unknown__0100D1A01460A000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Empire-of-Angels-IV/Empire-of-Angels-IV__vunknown__0100D1A01460A000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co214j.jpg",
-      "description_vi": "Phần tiếp theo của Empire of Angels III, phát hành trên Windows, Steam, iOS và Android. Trò chơi hoàn toàn ở dạng 3D và có lồng tiếng đầy đủ.",
-      "release_date": "2016-12-14"
     }
   ]
 }
