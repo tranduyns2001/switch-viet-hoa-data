@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "subnautica-below-zero",
+      "title_id": "",
+      "name": "subnautica below zero",
+      "genre": "Sinh tồn",
+      "description": "Dive into a freezing underwater adventure on an alien planet. Below Zero is set two years after the original Subnautica. Return to Planet 4546B to uncover the truth behind a deadly cover-up.",
+      "author": "",
+      "version": "unknown__010014C011146000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Subnautica-Below-Zero/Subnautica-Below-Zero__vunknown__010014C011146000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39ve.jpg",
+      "description_vi": "Hãy lao mình vào cuộc phiêu lưu dưới nước lạnh giá trên một hành tinh xa lạ. Below Zero lấy bối cảnh hai năm sau Subnautica phiên bản gốc. Quay trở lại Hành tinh 4546B để khám phá sự thật đằng sau một vụ che đậy chết người.",
+      "release_date": "2021-05-13"
+    },
+    {
       "id": "subnautica",
       "title_id": "",
       "name": "subnautica",
@@ -1360,34 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qqk.jpg",
       "description_vi": "Trở lại hành tinh Trái Đất hậu tận thế trong Darksiders III, một cuộc phiêu lưu hành động chặt chém nơi người chơi vào vai FURY trong nhiệm vụ truy lùng và tiêu diệt Bảy Đại Tội.",
       "release_date": "2018-11-27"
-    },
-    {
-      "id": "darkest-dungeon",
-      "title_id": "",
-      "name": "darkest dungeon",
-      "genre": "Nhập vai",
-      "description": "Darkest Dungeon is a challenging gothic roguelike turn-based RPG about the psychological stresses of adventuring.",
-      "author": "",
-      "version": "unknown__01008F1008DA6000__01008F1008DA7001__01008F1008DA7002__01008F1008DA7004",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Darkest-Dungeon/Darkest-Dungeon__vunknown__01008F1008DA6000__01008F1008DA7001__01008F1008DA7002__01008F1008DA7004.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaw2.jpg",
-      "description_vi": "Darkest Dungeon là một game nhập vai chiến thuật theo lượt theo phong cách Gothic đầy thử thách, xoay quanh những áp lực tâm lý khi phiêu lưu.",
-      "release_date": "2016-01-19"
-    },
-    {
-      "id": "dark-souls-remastered",
-      "title_id": "",
-      "name": "dark souls remastered",
-      "genre": "Nhập vai",
-      "description": "Dark Souls Remastered is a remastered version of the original game Dark Souls.",
-      "author": "",
-      "version": "unknown__01004AB00A260000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Dark-Souls-Remastered/Dark-Souls-Remastered__vunknown__01004AB00A260000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobazz.jpg",
-      "description_vi": "Dark Souls Remastered là phiên bản được làm lại của trò chơi gốc Dark Souls.",
-      "release_date": "2018-05-23"
     }
   ]
 }
