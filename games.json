@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "ori-and-the-will-of-the-wisps",
+      "title_id": "",
+      "name": "ori and the will of the wisps",
+      "genre": "Hành động",
+      "description": "Ori and the Will of the Wisps is a platform-adventure game that combines exploration, traversal, and combat within an interconnected world.",
+      "author": "",
+      "version": "unknown__01008DD013200000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Ori-and-the-Will-of-the-Wisps/Ori-and-the-Will-of-the-Wisps__vunknown__01008DD013200000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjl7.jpg",
+      "description_vi": "Ori and the Will of the Wisps là một trò chơi phiêu lưu platform kết hợp khám phá, di chuyển và chiến đấu trong một thế giới liên kết chặt chẽ.",
+      "release_date": "2020-03-10"
+    },
+    {
       "id": "octopath-traveler",
       "title_id": "",
       "name": "octopath traveler",
@@ -1304,34 +1318,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc10.jpg",
       "description_vi": "Blasphemous là một game hành động platformer đầy thử thách, kết hợp lối chiến đấu nhanh, đòi hỏi kỹ năng cao của game chặt chém với cốt truyện sâu sắc và giàu cảm xúc.",
       "release_date": "2019-09-10"
-    },
-    {
-      "id": "anno-mutationem",
-      "title_id": "",
-      "name": "anno mutationem",
-      "genre": "Nhập vai",
-      "description": "Anno: Mutationem set up a near future Metropolis after the catastrophy.",
-      "author": "",
-      "version": "1.05.05",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/ANNO-Mutationem/ANNO-Mutationem__v1.05.05.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6vn1.jpg",
-      "description_vi": "Anno: Mutationem đã thành lập một Metropolis trong tương lai gần sau thảm họa.",
-      "release_date": "2022-03-17"
-    },
-    {
-      "id": "a-memoir-blue",
-      "title_id": "",
-      "name": "a memoir blue",
-      "genre": "Phiêu lưu",
-      "description": "A Memoir Blue is an atmospheric journey through the memories of Miriam: a champion swimmer, who on the day of her greatest success dwells on her childhood memories of her mother and a special trip...",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/A-Memoir-Blue/A-Memoir-Blue__vunknown.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hep.jpg",
-      "description_vi": "Hồi ức xanh thẳm là một hành trình đầy cảm xúc qua những ký ức của Miriam: một vận động viên bơi lội vô địch, người vào ngày đạt được thành công lớn nhất của mình đã hồi tưởng về những kỷ niệm thời thơ ấu với mẹ và một chuyến đi đặc biệt...",
-      "release_date": "2022-03-24"
     }
   ]
 }
