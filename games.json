@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "i-am-the-hero",
+      "title_id": "",
+      "name": "i am the hero",
+      "genre": "Nhập vai",
+      "description": "I Am The Hero is a pixel art, beat 'em up, fighting game that tells the story of a \"Hero\" with a glorious but mysterious past.",
+      "author": "",
+      "version": "unknown__0100019006F4E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/I-Am-The-Hero/I-Am-The-Hero__vunknown__0100019006F4E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1mo8.jpg",
+      "description_vi": "I Am The Hero là một trò chơi đối kháng theo phong cách đồ họa pixel, kể về câu chuyện của một \"Anh hùng\" với quá khứ huy hoàng nhưng đầy bí ẩn.",
+      "release_date": "2017-01-16"
+    },
+    {
       "id": "hogwarts-legacy",
       "title_id": "",
       "name": "hogwarts legacy",
@@ -1262,34 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n8t.jpg",
       "description_vi": "Fire Emblem: Three Houses là một trò chơi nhập vai chiến thuật được phát triển bởi Intelligent Systems và Koei Tecmo dành cho hệ máy Nintendo Switch.",
       "release_date": "2019-07-26"
-    },
-    {
-      "id": "fire-emblem-engage",
-      "title_id": "",
-      "name": "fire emblem engage",
-      "genre": "Nhập vai",
-      "description": "Become the Divine Dragon and save the continent of Elyos! Summon valiant heroes like Marth & Celica alongside a new cast of characters and engage in turn-based, tactical combat against a great evil...",
-      "author": "",
-      "version": "2.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Fire-Emblem-Engage/Fire-Emblem-Engage__v2.0.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5d3.jpg",
-      "description_vi": "Trở thành Rồng Thần và cứu lấy lục địa Elyos! Triệu hồi những anh hùng dũng mãnh như Marth & Celica cùng dàn nhân vật mới và tham gia vào những trận chiến theo lượt, chiến thuật chống lại một thế lực tà ác hùng mạnh...",
-      "release_date": "2023-01-20"
-    },
-    {
-      "id": "dragon-quest-xi",
-      "title_id": "",
-      "name": "dragon quest xi",
-      "genre": "Nhập vai",
-      "description": "The Definitive Edition includes all the content from the original release of the acclaimed DRAGON QUEST XI, and adds extra character-specific scenarios, the choice of playing with the original...",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Dragon-Quest-XI/Dragon-Quest-XI__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x9f.jpg",
-      "description_vi": "Phiên bản Definitive Edition bao gồm tất cả nội dung từ phiên bản gốc của tựa game DRAGON QUEST XI nổi tiếng, đồng thời bổ sung thêm các kịch bản dành riêng cho từng nhân vật, cũng như tùy chọn chơi với đội hình gốc...",
-      "release_date": "2019-09-27"
     }
   ]
 }
