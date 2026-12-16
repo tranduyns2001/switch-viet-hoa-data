@@ -886,6 +886,20 @@
       "release_date": "2022-12-19"
     },
     {
+      "id": "mortal-kombat-1",
+      "title_id": "",
+      "name": "mortal kombat 1",
+      "genre": "Hành động",
+      "description": "A new era has begun. It's In Our Blood. Discover a reborn Mortal Kombat Universe created by Fire God Liu Kang.",
+      "author": "",
+      "version": "unknown__01006560184E6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mortal-Kombat-1/Mortal-Kombat-1__vunknown__01006560184E6000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9b8f.jpg",
+      "description_vi": "Một kỷ nguyên mới đã bắt đầu. Nó nằm trong máu chúng ta. Khám phá vũ trụ Mortal Kombat tái sinh do Thần Lửa Lưu Khang tạo ra.",
+      "release_date": "2023-09-19"
+    },
+    {
       "id": "monster-hunter-stories-2-wings-of-ruin",
       "title_id": "",
       "name": "monster hunter stories 2 wings of ruin",
