@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "the-mageseeker",
+      "title_id": "",
+      "name": "the mageseeker",
+      "genre": "Nhập vai",
+      "description": "Developed by Digital Sun, creators of Moonlighter, The Mageseeker: A League of Legends Story is an action RPG that takes place in the League of Legends universe.",
+      "author": "",
+      "version": "unknown__0100375019B2E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-Mageseeker/The-Mageseeker__vunknown__0100375019B2E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co670x.jpg",
+      "description_vi": "Được phát triển bởi Digital Sun, nhà sáng tạo của Moonlighter, The Mageseeker: A League of Legends Story là một game nhập vai hành động lấy bối cảnh trong vũ trụ Liên Minh Huyền Thoại.",
+      "release_date": "2023-04-18"
+    },
+    {
       "id": "the-liar-princess-and-the-blind-prince",
       "title_id": "",
       "name": "the liar princess and the blind prince",
@@ -1360,34 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co214j.jpg",
       "description_vi": "Phần tiếp theo của Empire of Angels III, phát hành trên Windows, Steam, iOS và Android. Trò chơi hoàn toàn ở dạng 3D và có lồng tiếng đầy đủ.",
       "release_date": "2016-12-14"
-    },
-    {
-      "id": "dying-light",
-      "title_id": "",
-      "name": "dying light",
-      "genre": "Sinh tồn",
-      "description": "You are a wanderer with the power to change the fate of The City. But your exceptional abilities come at a price.",
-      "author": "",
-      "version": "unknown__01008C8012920000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Dying-Light/Dying-Light__vunknown__01008C8012920000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3vnu.jpg",
-      "description_vi": "Bạn là một kẻ lang thang với sức mạnh có thể thay đổi vận mệnh của Thành phố. Nhưng khả năng phi thường của bạn đi kèm với một cái giá phải trả.",
-      "release_date": "2022-02-04"
-    },
-    {
-      "id": "divinity-original-sin-2",
-      "title_id": "",
-      "name": "divinity original sin 2",
-      "genre": "Nhập vai",
-      "description": "There can only be one God. The Divine is dead. The Void approaches. And the powers lying dormant within you are soon to awaken. The battle for Divinity has begun.",
-      "author": "",
-      "version": "unknown__010027400CDC6000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Divinity-Original-Sin-2/Divinity-Original-Sin-2__vunknown__010027400CDC6000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y5o.jpg",
-      "description_vi": "Chỉ có thể có một Thượng Đế. Thần Thánh đã chết. Hư Không đang đến gần. Và những sức mạnh tiềm ẩn bên trong bạn sắp thức tỉnh. Cuộc chiến giành lấy Thần Tính đã bắt đầu.",
-      "release_date": "2018-08-31"
     }
   ]
 }
