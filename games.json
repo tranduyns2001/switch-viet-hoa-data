@@ -4,20 +4,6 @@
   "updated_at": "2026-12-16",
   "games": [
     {
-      "id": "ea-sports-fc-25",
-      "title_id": "",
-      "name": "ea sports fc 25",
-      "genre": "Mô phỏng",
-      "description": "EA SPORTS FC 25 gives you more ways to win for the club. Team up with friends in your favourite modes with the new 5v5 Rush, and manage your club to victory as FC IQ delivers more tactical control...",
-      "author": "",
-      "version": "unknown__010054E01D878000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/EA-Sports-FC-25/EA-Sports-FC-25__vunknown__010054E01D878000.zip.001",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa755.jpg",
-      "description_vi": "EA SPORTS FC 25 mang đến cho bạn nhiều cách hơn để giành chiến thắng cho câu lạc bộ.",
-      "release_date": "2024-09-27"
-    },
-    {
       "id": "wallworld",
       "title_id": "0100E4C01CE9E000",
       "name": "Wall World",
@@ -622,7 +608,7 @@
     {
       "id": "quy-coc-bat-hoang-1-05",
       "title_id": "0100FB701C48C000",
-      "name": "quy coc bat hoang 1 05",
+      "name": "Tale of Immortal",
       "genre": "Nhập vai",
       "description": "Tale of Immortal is an open-world sandbox based on Chinese mythology and cultivation.",
       "author": "",
@@ -631,7 +617,7 @@
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Quy-coc-bat-hoang-1-05/Quy-coc-bat-hoang-1-05__vunknown__0100FB701C48C000.zip",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6amk.jpg",
       "description_vi": "Tale of Immortal là một trò chơi thế giới mở dựa trên thần thoại và tu luyện Trung Quốc.",
-      "release_date": "2015-08-20"
+      "release_date": "2021-01-27"
     },
     {
       "id": "ponpu",
@@ -834,14 +820,14 @@
       "title_id": "010056B015FE8000",
       "name": "NieR:Automata",
       "genre": "Nhập vai",
-      "description": "NieR: Automata is an action RPG, a sequel to Nier and a spin-off to the Drakenguard series.",
+      "description": "NieR: Automata tells the story of androids 2B, 9S and A2 and their battle to reclaim the machine-driven dystopia overrun by powerful machines.",
       "author": "",
       "version": "unknown__010056B015FE8000__0100B8E016F76000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/NierAutomata/NierAutomata__vunknown__010056B015FE8000__0100B8E016F76000.rar",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5jbj.jpg",
-      "description_vi": "NieR: Automata là một game nhập vai hành động, phần tiếp theo của Nier và là một game ngoại truyện của series Drakenguard.",
-      "release_date": "2017-03-17"
+      "description_vi": "NieR: Automata kể câu chuyện về các người máy 2B, 9S và A2 cùng cuộc chiến giành lại thế giới loạn lạc do máy móc thống trị, bị xâm chiếm bởi những cỗ máy hùng mạnh.",
+      "release_date": "2022-10-06"
     },
     {
       "id": "nexomon-extinction",
@@ -1390,6 +1376,20 @@
       "release_date": "2021-05-27"
     },
     {
+      "id": "helltaker",
+      "title_id": "010048454C4C1000",
+      "name": "Helltaker",
+      "genre": "Phiêu lưu",
+      "description": "Helltaker is a short game about sharply dressed demon girls.",
+      "author": "",
+      "version": "unknown__010048454C4C1000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Helltaker/Helltaker__vunknown__010048454C4C1000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co279z.jpg",
+      "description_vi": "Helltaker là một trò chơi ngắn về những cô gái quỷ ăn mặc sành điệu.",
+      "release_date": "2020-05-11"
+    },
+    {
       "id": "hellblade-senua-s-sacrifice",
       "title_id": "010044500CF8E000",
       "name": "hellblade senua s sacrifice",
@@ -1574,16 +1574,16 @@
     {
       "id": "final-fantasy-i-remastered",
       "title_id": "01000EA014150000",
-      "name": "Final Fantasy Pixel Remaster",
+      "name": "final fantasy i remastered",
       "genre": "Nhập vai",
-      "description": "The Final Fantasy: Pixel Remaster series will comprise FINAL FANTASY I through FINAL FANTASY VI, with each game releasing individually.",
+      "description": "Coming in 2019, FINAL FANTASY VIII Remastered marks the 20th Anniversary of its original release with a new visual refresh and brings the game’s beloved story to PS4.",
       "author": "",
       "version": "unknown__01000EA014150000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Final-Fantasy-I-Remastered/Final-Fantasy-I-Remastered__vunknown__01000EA014150000.rar",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6nzk.jpg",
-      "description_vi": "Loạt game Final Fantasy: Pixel Remaster sẽ bao gồm các phần từ FINAL FANTASY I đến FINAL FANTASY VI, mỗi phần sẽ được phát hành riêng lẻ.",
-      "release_date": "2021-07-28"
+      "description_vi": "Ra mắt vào năm 2019, FINAL FANTASY VIII Remastered đánh dấu kỷ niệm 20 năm ngày phát hành phiên bản gốc với đồ họa được làm mới và mang câu chuyện được yêu thích của trò chơi lên PS4.",
+      "release_date": "2019-09-02"
     },
     {
       "id": "fatal-frame-maiden-of-black-water",
@@ -1602,16 +1602,16 @@
     {
       "id": "faefarm",
       "title_id": "010073F0189B6000",
-      "name": "FaeFarm",
+      "name": "Fae Farm",
       "genre": "Nhập vai",
-      "description": "Catfarm: The game where you farm cats. Explore the cat universe, farm cats, visit new heights and dimensions. A small background game with pleasing music made by me.",
+      "description": "Escape to the fairytale life of your dreams in Fae Farm, a cozy farm-sim RPG for 1-4 players.",
       "author": "",
       "version": "unknown__010073F0189B6000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/FaeFarm/FaeFarm__vunknown__010073F0189B6000.rar",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6qig.jpg",
-      "description_vi": "Catfarm: Trò chơi nơi bạn nuôi mèo. Khám phá thế giới loài mèo, chăm sóc mèo, chinh phục những tầm cao và chiều không gian mới. Một trò chơi nhỏ nền với nhạc nền dễ chịu do tôi sáng tác.",
-      "release_date": "2021-03-31"
+      "description_vi": "Hãy đắm mình vào cuộc sống cổ tích trong mơ của bạn với Fae Farm, một game nhập vai mô phỏng nông trại ấm cúng dành cho 1-4 người chơi.",
+      "release_date": "2023-09-08"
     },
     {
       "id": "ffr-full",
@@ -1630,16 +1630,16 @@
     {
       "id": "ff-xii",
       "title_id": "0100EB100AB42000",
-      "name": "Final Fantasy XII: The Zodiac Age",
+      "name": "ff xii",
       "genre": "Nhập vai",
-      "description": "\"FINAL FANTASY XII THE ZODIAC AGE improves upon the 2006 classic FINAL FANTASY XII, now more beautiful and easier to play than ever.",
+      "description": "Try out state-of-the-art robot technology you'll never be able to afford in real life!",
       "author": "",
       "version": "unknown__0100EB100AB42000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/FF-XII/FF-XII__vunknown__0100EB100AB42000.zip",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2g6o.jpg",
-      "description_vi": "\"FINAL FANTASY XII THE ZODIAC AGE là phiên bản nâng cấp của FINAL FANTASY XII kinh điển năm 2006, nay đẹp mắt hơn và dễ chơi hơn bao giờ hết.\"",
-      "release_date": "2017-07-11"
+      "description_vi": "Hãy trải nghiệm công nghệ robot hiện đại mà bạn sẽ không bao giờ có đủ khả năng mua được ngoài đời thực!",
+      "release_date": "2016-01-23"
     },
     {
       "id": "evoland2",
@@ -1738,6 +1738,20 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co72zh.jpg",
       "description_vi": "Eiyuden Chronicles: Hundred Heroes được thiết kế để mang đến cho người chơi một phiên bản hiện đại của dòng game nhập vai Nhật Bản kinh điển.",
       "release_date": "2024-04-23"
+    },
+    {
+      "id": "ea-sports-fc-25",
+      "title_id": "010054E01D878000",
+      "name": "ea sports fc 25",
+      "genre": "Mô phỏng",
+      "description": "EA SPORTS FC 25 gives you more ways to win for the club. Team up with friends in your favourite modes with the new 5v5 Rush, and manage your club to victory as FC IQ delivers more tactical control...",
+      "author": "",
+      "version": "unknown__010054E01D878000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/EA-Sports-FC-25/EA-Sports-FC-25__vunknown__010054E01D878000.zip.001",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa755.jpg",
+      "description_vi": "EA SPORTS FC 25 mang đến cho bạn nhiều cách hơn để giành chiến thắng cho câu lạc bộ.",
+      "release_date": "2024-09-27"
     },
     {
       "id": "dying-light",
@@ -3160,9 +3174,9 @@
       "genre": "Nhập vai",
       "description": "Xenoblade Chronicles X: Definitive Edition is an expanded version of Monolith Soft’s open-world science fiction role-playing game.",
       "author": "",
-      "version": "1.0.1",
+      "version": "1.1.2",
       "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Xenoblade-Chronicles-X/Xenoblade-Chronicles-X__v1.0.1.rar",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Xenoblade-Chronicles-X/Xenoblade-Chronicles-X__v1.1.2.rar",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8r3.jpg",
       "description_vi": "Xenoblade Chronicles X: Definitive Edition là phiên bản mở rộng của trò chơi nhập vai khoa học viễn tưởng thế giới mở do Monolith Soft phát triển.",
       "release_date": "2025-03-20"
