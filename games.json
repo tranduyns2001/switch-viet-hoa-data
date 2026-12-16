@@ -4,20 +4,6 @@
   "updated_at": "2026-12-16",
   "games": [
     {
-      "id": "hentai-vs-evil",
-      "title_id": "",
-      "name": "hentai vs evil",
-      "genre": "Sinh tồn",
-      "description": "Sometimes a little zombie killing and demon slaying is all you need, but a dash of naughty flavor to spice things up certainly can’t hurt, right? In Hentai vs.",
-      "author": "",
-      "version": "unknown__0100267013F04000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Hentai-vs-Evil/Hentai-vs-Evil__vunknown__0100267013F04000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob6e1.jpg",
-      "description_vi": "Đôi khi chỉ cần tiêu diệt zombie và quỷ dữ là đủ, nhưng thêm chút gia vị \"hư hỏng\" để tăng thêm phần hấp dẫn chắc chắn cũng không hại gì, phải không? Trong Hentai vs.",
-      "release_date": "2021-05-27"
-    },
-    {
       "id": "helltaker",
       "title_id": "",
       "name": "helltaker",
@@ -1276,20 +1262,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x9f.jpg",
       "description_vi": "Phiên bản Definitive Edition bao gồm tất cả nội dung từ phiên bản gốc của tựa game DRAGON QUEST XI nổi tiếng, đồng thời bổ sung thêm các kịch bản dành riêng cho từng nhân vật, cũng như tùy chọn chơi với đội hình gốc...",
       "release_date": "2019-09-27"
-    },
-    {
-      "id": "dragon-quest-iii-2d-hd-remake",
-      "title_id": "",
-      "name": "dragon quest iii 2d hd remake",
-      "genre": "Nhập vai",
-      "description": "The Dragon Quest III HD-2D Remake is a modernized turn-based JRPG that follows a hero’s quest to defeat the archfiend Baramos.",
-      "author": "",
-      "version": "1.0.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Dragon-Quest-III-2D-HD-Remake/Dragon-Quest-III-2D-HD-Remake__v1.0.1.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8d90.jpg",
-      "description_vi": "Dragon Quest III HD-2D Remake là một tựa game nhập vai Nhật Bản (JRPG) theo lượt được hiện đại hóa, kể về hành trình của một người anh hùng nhằm đánh bại ác quỷ Baramos.",
-      "release_date": "2024-11-14"
     }
   ]
 }
