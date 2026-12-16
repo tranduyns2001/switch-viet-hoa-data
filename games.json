@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "my-friend-pedro",
+      "title_id": "",
+      "name": "my friend pedro",
+      "genre": "Hành động",
+      "description": "My Friend Pedro is a violent ballet about friendship, imagination, and one man’s struggle to obliterate anyone in his path at the behest of a sentient banana.",
+      "author": "",
+      "version": "unknown__010031200B94C000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/My-Friend-Pedro/My-Friend-Pedro__vunknown__010031200B94C000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa4j0.jpg",
+      "description_vi": "\"Người bạn Pedro của tôi\" là một vở ba lê bạo lực về tình bạn, trí tưởng tượng và cuộc đấu tranh của một người đàn ông nhằm xóa sổ bất cứ ai cản đường mình theo lệnh của một quả chuối biết suy nghĩ.",
+      "release_date": "2019-06-20"
+    },
+    {
       "id": "mortal-shell",
       "title_id": "",
       "name": "mortal shell",
@@ -1304,20 +1318,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bzz.jpg",
       "description_vi": "Zengeon là một game nhập vai hành động kết hợp yếu tố Roguelite lấy cảm hứng từ anime, với nhiều nhân vật độc đáo và lối chơi đa dạng.",
       "release_date": "2019-06-24"
-    },
-    {
-      "id": "youtubers-life-omg",
-      "title_id": "",
-      "name": "youtubers life omg",
-      "genre": "Mô phỏng",
-      "description": "The OMG Edition of Youtubers Life is the console version of the earlier PC release. The game features three \"channels\" for players to explore: Gaming, Music and cooking.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Youtubers-Life-OMG/Youtubers-Life-OMG__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27gq.jpg",
-      "description_vi": "Phiên bản OMG của Youtubers Life là phiên bản dành cho máy chơi game console của phiên bản PC trước đó. Trò chơi có ba \"kênh\" để người chơi khám phá: Chơi game, Âm nhạc và Nấu ăn.",
-      "release_date": "2018-11-20"
     }
   ]
 }
