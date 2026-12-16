@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "sea-of-stars",
+      "title_id": "",
+      "name": "sea of stars",
+      "genre": "Nhập vai",
+      "description": "Sea of Stars is a turn-based RPG inspired by the classics. Promising the Sabotage touch in every system, Sea of Stars aims to modernize the classic RPG in terms of turn-based combat, storytelling,...",
+      "author": "",
+      "version": "unknown__01008C0016544000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Sea-of-Stars/Sea-of-Stars__vunknown__01008C0016544000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co215b.jpg",
+      "description_vi": "Sea of ​​Stars là một game nhập vai theo lượt lấy cảm hứng từ những tựa game kinh điển.",
+      "release_date": "2023-08-28"
+    },
+    {
       "id": "sakuna-of-rice-and-ruin",
       "title_id": "",
       "name": "sakuna of rice and ruin",
