@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "coffee-talk-2",
+      "title_id": "",
+      "name": "coffee talk 2",
+      "genre": "Mô phỏng",
+      "description": "Dust off your coffee machine and prepare your warmest smile to meet your customers again in the second episode of the much loved coffee brewing and heart-to-heart talking simulator; Coffee Talk...",
+      "author": "",
+      "version": "unknown__01004670193D6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Coffee-Talk-2/Coffee-Talk-2__vunknown__01004670193D6000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4p7r.jpg",
+      "description_vi": "Hãy phủi bụi chiếc máy pha cà phê và chuẩn bị nụ cười ấm áp nhất để gặp lại khách hàng trong phần thứ hai của trò chơi mô phỏng pha cà phê và trò chuyện tâm sự được yêu thích; Coffee Talk...",
+      "release_date": "2023-04-20"
+    },
+    {
       "id": "child-of-light",
       "title_id": "",
       "name": "child of light",
@@ -1248,20 +1262,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsi3.jpg",
       "description_vi": "Sống lại câu chuyện của Goku trong Dragon Ball Z: Kakarot! Bên cạnh những trận chiến hoành tráng, hãy trải nghiệm cuộc sống trong thế giới Dragon Ball Z khi bạn chiến đấu, câu cá, ăn uống và luyện tập cùng Goku.",
       "release_date": "2020-01-17"
-    },
-    {
-      "id": "zelda-totk",
-      "title_id": "",
-      "name": "zelda totk",
-      "genre": "Phiêu lưu",
-      "description": "An epic adventure across the land and skies of Hyrule awaits in The Legend of Zelda: Tears of the Kingdom for Nintendo Switch. The adventure is yours to create in a world fueled by your imagination.",
-      "author": "",
-      "version": "1.1.0__v1.1.1__v1.1.2",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/zelda-totk/zelda-totk__v1.1.0__v1.1.1__v1.1.2.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vmg.jpg",
-      "description_vi": "Một cuộc phiêu lưu sử thi xuyên suốt vùng đất và bầu trời Hyrule đang chờ đón bạn trong The Legend of Zelda: Tears of the Kingdom dành cho Nintendo Switch.",
-      "release_date": "2023-05-12"
     }
   ]
 }
