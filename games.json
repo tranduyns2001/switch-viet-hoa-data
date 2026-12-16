@@ -1852,6 +1852,20 @@
       "release_date": "2022-05-19"
     },
     {
+      "id": "dead-cells",
+      "title_id": "",
+      "name": "dead cells",
+      "genre": "Hành động",
+      "description": "Dead Cells is a 2D side-scrolling action platformer combining roguelike and Metroidvania design.",
+      "author": "",
+      "version": "unknown__0100646009FBE000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Dead-Cells/Dead-Cells__vunknown__0100646009FBE000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jfv.jpg",
+      "description_vi": "Dead Cells là một game hành động đi cảnh 2D màn hình ngang, kết hợp giữa phong cách roguelike và Metroidvania.",
+      "release_date": "2018-08-06"
+    },
+    {
       "id": "dave-the-diver",
       "title_id": "",
       "name": "dave the diver",
@@ -1920,6 +1934,20 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobazz.jpg",
       "description_vi": "Dark Souls Remastered là phiên bản được làm lại của trò chơi gốc Dark Souls.",
       "release_date": "2018-05-23"
+    },
+    {
+      "id": "dredge",
+      "title_id": "",
+      "name": "dredge",
+      "genre": "Nhập vai",
+      "description": "Dredge is a fishing adventure with a sinister undercurrent. Sell your catch, upgrade your vessel and dredge the depths for long-buried relics.",
+      "author": "",
+      "version": "1.3.0__01008CD0172D6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/DREDGE/DREDGE__v1.3.0__01008CD0172D6000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9kyk.jpg",
+      "description_vi": "Dredge là một cuộc phiêu lưu câu cá với một dòng chảy ngầm đầy hiểm nguy. Bán chiến lợi phẩm, nâng cấp tàu và lặn xuống đáy biển để tìm kiếm những di vật bị chôn vùi từ lâu.",
+      "release_date": "2023-03-30"
     },
     {
       "id": "don-t-starve",
