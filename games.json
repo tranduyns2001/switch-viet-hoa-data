@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "resident-evil-6",
+      "title_id": "",
+      "name": "resident evil 6",
+      "genre": "Sinh tồn",
+      "description": "Resident Evil 6 Remastered brings the original experience in high definition.",
+      "author": "",
+      "version": "unknown__01002A000CD48000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Resident-Evil-6/Resident-Evil-6__vunknown__01002A000CD48000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co89lz.jpg",
+      "description_vi": "Resident Evil 6 Remastered mang đến trải nghiệm nguyên bản với chất lượng hình ảnh sắc nét.",
+      "release_date": "2016-03-29"
+    },
+    {
       "id": "resident-evil-5-gold-edition",
       "title_id": "",
       "name": "resident evil 5 gold edition",
@@ -1360,20 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2t7e.jpg",
       "description_vi": "Ultra Age kể về câu chuyện của một chiến binh trẻ tên Age, người bắt đầu một nhiệm vụ giải cứu nhân loại khỏi nguy cơ tuyệt chủng.",
       "release_date": "2021-09-09"
-    },
-    {
-      "id": "triangle-strategy",
-      "title_id": "",
-      "name": "triangle strategy",
-      "genre": "Nhập vai",
-      "description": "Three nations battle for control of the dwindling resources of salt and iron in this HD-2D adventure tactical RPG.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Triangle-Strategy/Triangle-Strategy__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8wc0.jpg",
-      "description_vi": "Ba quốc gia tranh giành quyền kiểm soát nguồn tài nguyên muối và sắt đang cạn kiệt trong trò chơi nhập vai chiến thuật phiêu lưu HD-2D này.",
-      "release_date": "2022-03-04"
     }
   ]
 }
