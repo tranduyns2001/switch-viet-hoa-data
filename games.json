@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "nun-massacre",
+      "title_id": "",
+      "name": "nun massacre",
+      "genre": "Sinh tồn",
+      "description": "A letter has arrived at your house under mysterious circumstances... your daughter has fallen ill at her boarding school. As you make a trip to pick her up, a storm blows in and the road is blocked.",
+      "author": "",
+      "version": "unknown__010091E0170E2000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Nun-Massacre/Nun-Massacre__vunknown__010091E0170E2000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzt0.jpg",
+      "description_vi": "Một lá thư bất ngờ được gửi đến nhà bạn trong hoàn cảnh khó hiểu… con gái bạn bị ốm ở trường nội trú. Khi bạn đang trên đường đến đón con, một cơn bão ập đến và đường bị chặn.",
+      "release_date": "2018-09-29"
+    },
+    {
       "id": "northgard",
       "title_id": "",
       "name": "northgard",
