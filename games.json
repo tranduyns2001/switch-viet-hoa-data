@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "little-nightmares-1",
+      "title_id": "",
+      "name": "little nightmares 1",
+      "genre": "Sinh tồn",
+      "description": "This collection of two Little Nightmares games will introduce you to a lovely, frightening and iconic puzzle-platformer series, starting with the original from 2017.",
+      "author": "",
+      "version": "unknown__01002FC00412C000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Little-Nightmares-1/Little-Nightmares-1__vunknown__01002FC00412C000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co439o.jpg",
+      "description_vi": "Bộ sưu tập hai tựa game Little Nightmares này sẽ giới thiệu đến bạn loạt game giải đố platformer đáng yêu, rùng rợn và kinh điển, bắt đầu với phiên bản gốc năm 2017.",
+      "release_date": "2021-11-05"
+    },
+    {
       "id": "wallworld",
       "title_id": "",
       "name": "wallworld",
@@ -1360,20 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yy.jpg",
       "description_vi": "Tất cả bắt đầu ở Liberty City. Với quyền tự do cách mạng cho phép bạn đi đến bất cứ đâu và cướp bóc bất cứ ai, Grand Theft Auto III đặt trung tâm của thế giới ngầm tội phạm vào tầm tay bạn, nếu bạn đủ can đảm...",
       "release_date": "2021-11-11"
-    },
-    {
-      "id": "ghostrunner",
-      "title_id": "",
-      "name": "ghostrunner",
-      "genre": "Hành động",
-      "description": "Ascend humanity’s last remaining shelter, a great tower-city. The tower is torn by violence, poverty and chaos.",
-      "author": "",
-      "version": "unknown__010090F012916000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Ghostrunner/Ghostrunner__vunknown__010090F012916000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2nbk.jpg",
-      "description_vi": "Hãy leo lên nơi trú ẩn cuối cùng còn sót lại của nhân loại, một thành phố tháp vĩ đại. Tòa tháp đang bị tàn phá bởi bạo lực, nghèo đói và hỗn loạn.",
-      "release_date": "2020-10-27"
     }
   ]
 }
