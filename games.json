@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "the-survivalists",
+      "title_id": "",
+      "name": "the survivalists",
+      "genre": "Sinh tồn",
+      "description": "A living world full of surprises, secrets and danger awaits in The Survivalists, an adventure-filled survival sandbox set in The Escapists universe.",
+      "author": "",
+      "version": "unknown__0100EF200DA60000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-Survivalists/The-Survivalists__vunknown__0100EF200DA60000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1usq.jpg",
+      "description_vi": "Một thế giới sống động đầy bất ngờ, bí mật và nguy hiểm đang chờ đón bạn trong The Survivalists, một trò chơi sinh tồn phiêu lưu lấy bối cảnh trong vũ trụ The Escapists.",
+      "release_date": "2020-10-08"
+    },
+    {
       "id": "the-mageseeker",
       "title_id": "",
       "name": "the mageseeker",
@@ -1346,20 +1360,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7vr5.jpg",
       "description_vi": "Một cuộc phiêu lưu làm nông với chút phép thuật. Ban ngày, hãy biến trang trại nhỏ xinh của bạn thành một thiên đường mùa hè. Trồng trọt, chăm sóc động vật và xây dựng lại theo ý thích của bạn.",
       "release_date": "2023-05-30"
-    },
-    {
-      "id": "ender-lilies-switch",
-      "title_id": "",
-      "name": "ender lilies switch",
-      "genre": "",
-      "description": "Story Once upon a time, in the Kingdom of End,the Deathly Rain suddenly started to fall, transforming all living things it touched into bloodthirsty corpses. In an instant, the realm fell into chaos.",
-      "author": "",
-      "version": "unknown__0100CCF012E9A000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Ender-Lilies-Switch/Ender-Lilies-Switch__vunknown__0100CCF012E9A000.zip",
-      "cover": "",
-      "description_vi": "Câu chuyện: Ngày xửa ngày xưa, tại Vương quốc Tận cùng, cơn mưa Tử thần bất chợt ập xuống, biến tất cả sinh vật mà nó chạm vào thành những xác chết khát máu. Chỉ trong chớp mắt, cả vương quốc chìm vào hỗn loạn.",
-      "release_date": "2021-06-22"
     }
   ]
 }
