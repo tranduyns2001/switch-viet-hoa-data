@@ -886,6 +886,34 @@
       "release_date": "2022-12-19"
     },
     {
+      "id": "monster-hunter-stories",
+      "title_id": "",
+      "name": "monster hunter stories",
+      "genre": "Nhập vai",
+      "description": "The first installment of the Monster Hunter Stories series is back and coming to Nintendo Switch, PC, and PlayStation 4!",
+      "author": "",
+      "version": "unknown__010069301B1D4000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Monster-Hunter-Stories/Monster-Hunter-Stories__vunknown__010069301B1D4000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1tv.jpg",
+      "description_vi": "Phần đầu tiên của series Monster Hunter Stories đã trở lại và sẽ ra mắt trên Nintendo Switch, PC và PlayStation 4!",
+      "release_date": "2024-06-14"
+    },
+    {
+      "id": "monster-hunter-rise",
+      "title_id": "",
+      "name": "monster hunter rise",
+      "genre": "Sinh tồn",
+      "description": "Rise to the challenge and join the hunt! In Monster Hunter Rise, the latest installment in the award-winning and top-selling Monster Hunter series, you’ll become a hunter, explore brand new maps and...",
+      "author": "",
+      "version": "unknown__0100B04011742000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Monster-Hunter-Rise/Monster-Hunter-Rise__vunknown__0100B04011742000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3uzk.jpg",
+      "description_vi": "Hãy đón nhận thử thách và tham gia cuộc săn! Trong Monster Hunter Rise, phiên bản mới nhất của loạt game Monster Hunter từng đoạt giải thưởng và bán chạy nhất, bạn sẽ trở thành một thợ săn, khám phá những bản đồ hoàn toàn mới và...",
+      "release_date": "2021-03-26"
+    },
+    {
       "id": "modgraphicsgtatrilogy",
       "title_id": "",
       "name": "modgraphicsgtatrilogy",
@@ -1346,34 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2l7l.jpg",
       "description_vi": "Hellblade: Senua's Sacrifice là một trò chơi hành động phiêu lưu dành cho người chơi đơn, lấy bối cảnh trong một thế giới giả tưởng đen tối dựa trên thần thoại Bắc Âu và văn hóa Celtic.",
       "release_date": "2017-08-07"
-    },
-    {
-      "id": "green-hell",
-      "title_id": "",
-      "name": "green hell",
-      "genre": "Sinh tồn",
-      "description": "Green Hell is a sweltering struggle for survival in the Amazonian rainforest.",
-      "author": "",
-      "version": "unknown__0100453012FEA000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Green-Hell/Green-Hell__vunknown__0100453012FEA000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9d3h.jpg",
-      "description_vi": "\"Địa ngục xanh\" là cuộc chiến sinh tồn đầy khắc nghiệt trong rừng mưa Amazon.",
-      "release_date": "2019-09-05"
-    },
-    {
-      "id": "grand-theft-auto-vice-city",
-      "title_id": "",
-      "name": "grand theft auto vice city",
-      "genre": "Hành động",
-      "description": "Welcome to the 1980s. Experience Tommy Vercetti’s tale of betrayal and revenge in the neon-soaked tropical sprawl of Vice City, a town brimming with excess, ready to be taken over, your way.",
-      "author": "",
-      "version": "unknown__0100182014022000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Grand-Theft-Auto-Vice-City/Grand-Theft-Auto-Vice-City__vunknown__0100182014022000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yz.jpg",
-      "description_vi": "Chào mừng đến với thập niên 1980. Trải nghiệm câu chuyện về sự phản bội và báo thù của Tommy Vercetti tại Vice City rực rỡ sắc màu nhiệt đới, một thành phố tràn ngập sự xa hoa, sẵn sàng bị bạn chiếm lấy theo cách riêng của mình.",
-      "release_date": "2021-11-11"
     }
   ]
 }
