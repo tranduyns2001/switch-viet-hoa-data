@@ -4,20 +4,6 @@
   "updated_at": "2026-12-16",
   "games": [
     {
-      "id": "nexomon-extinction-vh",
-      "title_id": "",
-      "name": "nexomon extinction vh",
-      "genre": "",
-      "description": "Nexomon: Extinction is a return to classic monster catching games, with a brand new story, eccentric characters and over 300 unique Nexomon to trap, tame and evolve.",
-      "author": "",
-      "version": "unknown__01005A5011A44000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Nexomon-Extinction-VH/Nexomon-Extinction-VH__vunknown__01005A5011A44000.zip",
-      "cover": "",
-      "description_vi": "Nexomon: Extinction là sự trở lại với dòng game bắt quái vật kinh điển, với cốt truyện hoàn toàn mới, các nhân vật độc đáo và hơn 300 Nexomon khác nhau để bắt, thuần hóa và tiến hóa.",
-      "release_date": "2020-08-28"
-    },
-    {
       "id": "wallworld",
       "title_id": "",
       "name": "wallworld",
@@ -662,6 +648,20 @@
       "release_date": "2020-11-29"
     },
     {
+      "id": "pikmin-4",
+      "title_id": "",
+      "name": "pikmin 4",
+      "genre": "Phiêu lưu",
+      "description": "Meet Pikmin, small, plantlike creatures you can grow, pluck, command, and overpower your enemies with!",
+      "author": "",
+      "version": "unknown__0100B7C00933A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Pikmin-4/Pikmin-4__vunknown__0100B7C00933A000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba9h.jpg",
+      "description_vi": "Hãy gặp gỡ Pikmin, những sinh vật nhỏ bé giống thực vật mà bạn có thể nuôi dưỡng, nhổ rễ, điều khiển và đánh bại kẻ thù!",
+      "release_date": "2023-07-21"
+    },
+    {
       "id": "phoenix-wright-ace-attorney-trilogy",
       "title_id": "",
       "name": "phoenix wright ace attorney trilogy",
@@ -842,6 +842,20 @@
       "cover": "",
       "description_vi": "NieR: Automata là một game nhập vai hành động, phần tiếp theo của Nier và là một game ngoại truyện của series Drakenguard.",
       "release_date": "2017-03-17"
+    },
+    {
+      "id": "nexomon-extinction-vh",
+      "title_id": "",
+      "name": "nexomon extinction vh",
+      "genre": "",
+      "description": "Nexomon: Extinction is a return to classic monster catching games, with a brand new story, eccentric characters and over 300 unique Nexomon to trap, tame and evolve.",
+      "author": "",
+      "version": "unknown__01005A5011A44000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Nexomon-Extinction-VH/Nexomon-Extinction-VH__vunknown__01005A5011A44000.zip",
+      "cover": "",
+      "description_vi": "Nexomon: Extinction là sự trở lại với dòng game bắt quái vật kinh điển, với cốt truyện hoàn toàn mới, các nhân vật độc đáo và hơn 300 Nexomon khác nhau để bắt, thuần hóa và tiến hóa.",
+      "release_date": "2020-08-28"
     },
     {
       "id": "nexomon-extinction",
