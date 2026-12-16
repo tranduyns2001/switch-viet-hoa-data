@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "octopath-traveler",
+      "title_id": "",
+      "name": "octopath traveler",
+      "genre": "Nhập vai",
+      "description": "A role-playing game from the Bravely Default team is being developed exclusively for the Nintendo Switch. They have brought a new world to life through a mix of CG, pixel art, and \"HD-2D\" visuals.",
+      "author": "",
+      "version": "unknown__010057D006492000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Octopath-Traveler/Octopath-Traveler__vunknown__010057D006492000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocj93.jpg",
+      "description_vi": "Một tựa game nhập vai từ nhóm phát triển Bravely Default đang được phát triển độc quyền cho Nintendo Switch. Họ đã tạo ra một thế giới mới thông qua sự kết hợp giữa đồ họa máy tính (CG), nghệ thuật pixel và hình ảnh \"HD-2D\".",
+      "release_date": "2018-07-13"
+    },
+    {
       "id": "octopath-ii",
       "title_id": "",
       "name": "octopath ii",
