@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "ikai",
+      "title_id": "",
+      "name": "ikai",
+      "genre": "Khác",
+      "description": "Fear and anxiety prevail after the darkest tales from Japanese folklore come to life in this first-person psychological horror game.",
+      "author": "",
+      "version": "unknown__0100D070158D4000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/IKai/IKai__vunknown__0100D070158D4000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co46ew.jpg",
+      "description_vi": "Nỗi sợ hãi và lo lắng bao trùm khi những câu chuyện đen tối nhất từ ​​văn hóa dân gian Nhật Bản trở thành hiện thực trong trò chơi kinh dị tâm lý góc nhìn thứ nhất này.",
+      "release_date": "2022-03-29"
+    },
+    {
       "id": "i-am-the-hero",
       "title_id": "",
       "name": "i am the hero",
@@ -1248,34 +1262,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar0z.jpg",
       "description_vi": "Metro 2033 Redux là phiên bản hoàn chỉnh nhất của tựa game kinh điển Metro 2033, được xây dựng lại trên phiên bản mới nhất và tốt nhất của công nghệ 4A Engine dành cho thế hệ máy chơi game tiếp theo.",
       "release_date": "2014-08-26"
-    },
-    {
-      "id": "hollow-knight",
-      "title_id": "",
-      "name": "hollow knight",
-      "genre": "Hành động",
-      "description": "A 2D metroidvania with an emphasis on close combat and exploration in which the player enters the once-prosperous now-bleak insect kingdom of Hallownest, travels through its various districts, meets...",
-      "author": "",
-      "version": "new",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Hollow-Knight/Hollow-Knight__vnew.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobfzp.jpg",
-      "description_vi": "Một trò chơi Metroidvania 2D tập trung vào cận chiến và khám phá, trong đó người chơi bước vào vương quốc côn trùng Hallownest từng thịnh vượng nay đã trở nên ảm đạm, du hành qua các khu vực khác nhau, gặp gỡ...",
-      "release_date": "2017-02-24"
-    },
-    {
-      "id": "fire-emblem-three-houses",
-      "title_id": "",
-      "name": "fire emblem three houses",
-      "genre": "Nhập vai",
-      "description": "Fire Emblem: Three Houses is a tactical role-playing game developed by Intelligent Systems and Koei Tecmo for the Nintendo Switch.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Fire-Emblem-Three-Houses/Fire-Emblem-Three-Houses__vunknown.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n8t.jpg",
-      "description_vi": "Fire Emblem: Three Houses là một trò chơi nhập vai chiến thuật được phát triển bởi Intelligent Systems và Koei Tecmo dành cho hệ máy Nintendo Switch.",
-      "release_date": "2019-07-26"
     }
   ]
 }
