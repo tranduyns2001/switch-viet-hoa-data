@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "octopath-ii",
+      "title_id": "",
+      "name": "octopath ii",
+      "genre": "Nhập vai",
+      "description": "This game is a brand-new entry in the Octopath Traveler series. It takes the series’ HD-2D graphics, a fusion of retro pixel art and 3DCG, to even greater heights.",
+      "author": "",
+      "version": "unknown__0100A3501946E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Octopath-II/Octopath-II__vunknown__0100A3501946E000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ds7.jpg",
+      "description_vi": "Trò chơi này là một phiên bản hoàn toàn mới trong loạt game Octopath Traveler. Nó nâng đồ họa HD-2D của series, sự kết hợp giữa nghệ thuật pixel cổ điển và đồ họa 3D, lên một tầm cao mới.",
+      "release_date": "2023-02-24"
+    },
+    {
       "id": "oceanhorn-2",
       "title_id": "",
       "name": "oceanhorn 2",
@@ -1304,34 +1318,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hep.jpg",
       "description_vi": "Hồi ức xanh thẳm là một hành trình đầy cảm xúc qua những ký ức của Miriam: một vận động viên bơi lội vô địch, người vào ngày đạt được thành công lớn nhất của mình đã hồi tưởng về những kỷ niệm thời thơ ấu với mẹ và một chuyến đi đặc biệt...",
       "release_date": "2022-03-24"
-    },
-    {
-      "id": "9-monkeys-of-shaolin",
-      "title_id": "",
-      "name": "9 monkeys of shaolin",
-      "genre": "Nhập vai",
-      "description": "9 Monkeys of Shaolin marks a true rebirth of the iconic brawler genre in vein of old-school video games.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/9-Monkeys-of-Shaolin/9-Monkeys-of-Shaolin__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xlo.jpg",
-      "description_vi": "9 Monkeys of Shaolin đánh dấu sự hồi sinh thực sự của thể loại game đối kháng kinh điển theo phong cách của các trò chơi điện tử cổ điển.",
-      "release_date": "2020-10-16"
-    },
-    {
-      "id": "world-of-horror",
-      "title_id": "",
-      "name": "world of horror",
-      "genre": "Sinh tồn",
-      "description": "Experience the quiet terror of this 1-bit love letter to Junji Ito and H.P. Lovecraft. Navigate a hellish roguelite reality with turn-based combat and unforgiving choices.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/World-Of-Horror/World-Of-Horror__vunknown.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xh7.jpg",
-      "description_vi": "Trải nghiệm nỗi kinh hoàng thầm lặng trong bức thư tình 1-bit gửi đến Junji Ito và H.P. Lovecraft. Điều hướng trong một thực tại roguelite địa ngục với lối chơi chiến đấu theo lượt và những lựa chọn khắc nghiệt.",
-      "release_date": "2023-10-19"
     }
   ]
 }
