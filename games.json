@@ -1276,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23jt.jpg",
       "description_vi": "Cuộc sống nông trại vô tư và ấm áp của Nobita và những người bạn bắt đầu ở Natura, thị trấn đầu tiên trong trò chơi, nơi một cây cổ thụ bí ẩn mọc lên.",
       "release_date": "2019-06-13"
-    },
-    {
-      "id": "metroid-dread",
-      "title_id": "",
-      "name": "metroid dread",
-      "genre": "Hành động",
-      "description": "Join intergalactic bounty hunter Samus Aran in her first new 2D Metroid story in 19 years.",
-      "author": "",
-      "version": "1.0.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Metroid-Dread/Metroid-Dread__v1.0.1.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba9g.jpg",
-      "description_vi": "Hãy cùng nữ thợ săn tiền thưởng liên ngân hà Samus Aran tham gia vào câu chuyện Metroid 2D mới đầu tiên của cô ấy sau 19 năm.",
-      "release_date": "2021-10-07"
     }
   ]
 }
