@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "ghostrunner",
+      "title_id": "",
+      "name": "ghostrunner",
+      "genre": "Hành động",
+      "description": "Ascend humanity’s last remaining shelter, a great tower-city. The tower is torn by violence, poverty and chaos.",
+      "author": "",
+      "version": "unknown__010090F012916000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Ghostrunner/Ghostrunner__vunknown__010090F012916000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2nbk.jpg",
+      "description_vi": "Hãy leo lên nơi trú ẩn cuối cùng còn sót lại của nhân loại, một thành phố tháp vĩ đại. Tòa tháp đang bị tàn phá bởi bạo lực, nghèo đói và hỗn loạn.",
+      "release_date": "2020-10-27"
+    },
+    {
       "id": "getsufumaden-undying-moon",
       "title_id": "",
       "name": "getsufumaden undying moon",
@@ -1262,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob89j.jpg",
       "description_vi": "Hãy cùng Mario và người bạn đồng hành mới Olivia tham gia vào một cuộc phiêu lưu hài hước đưa bạn đến những góc xa xôi nhất của thế giới giấy trong Paper Mario: The Origami King trên Nintendo Switch!",
       "release_date": "2020-07-17"
-    },
-    {
-      "id": "one-piece-odyssey-deluxe",
-      "title_id": "",
-      "name": "one piece odyssey deluxe",
-      "genre": "Nhập vai",
-      "description": "A brand new RPG set in the world of the popular anime, ONE PIECE! Play as members of the Straw Hat Crew in a fantastic adventure set in the ONE PIECE world!",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/ONE-PIECE-ODYSSEY-Deluxe/ONE-PIECE-ODYSSEY-Deluxe__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co616p.jpg",
-      "description_vi": "Một game nhập vai hoàn toàn mới lấy bối cảnh thế giới của bộ anime nổi tiếng ONE PIECE! Vào vai các thành viên của băng hải tặc Mũ Rơm trong một cuộc phiêu lưu kỳ thú tại thế giới ONE PIECE!",
-      "release_date": "2023-01-13"
     }
   ]
 }
