@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "evoland2",
+      "title_id": "",
+      "name": "evoland2",
+      "genre": "",
+      "description": "Evoland is a role-playing video game. It is the debut project by French development company Shiro Games.",
+      "author": "",
+      "version": "unknown__0100ED100B160000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Evoland2/Evoland2__vunknown__0100ED100B160000.rar",
+      "cover": "",
+      "description_vi": "Evoland là một trò chơi điện tử nhập vai. Đây là dự án đầu tay của công ty phát triển game Shiro Games đến từ Pháp.",
+      "release_date": "2013-04-04"
+    },
+    {
       "id": "everdream-valley",
       "title_id": "",
       "name": "everdream valley",
@@ -1262,34 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4rzd.jpg",
       "description_vi": "HunterX là một trò chơi hành động phiêu lưu đầy những trận chiến gay cấn. Sử dụng nhiều loại vũ khí và phép thuật khác nhau để trải nghiệm phong cách chiến đấu của riêng bạn và khám phá một thế giới rộng lớn.",
       "release_date": "2022-04-28"
-    },
-    {
-      "id": "football-manager-2024",
-      "title_id": "",
-      "name": "football manager 2024",
-      "genre": "Mô phỏng",
-      "description": "Progress never stops when you're pursuing footballing greatness. Gameplay upgrades empower you to develop a blueprint for success on and off the pitch. Pre-order for 10% off and Early Access*.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Football-Manager-2024/Football-Manager-2024__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co73z1.jpg",
-      "description_vi": "Sự tiến bộ không bao giờ dừng lại khi bạn theo đuổi sự vĩ đại trong bóng đá. Những nâng cấp lối chơi cho phép bạn xây dựng kế hoạch thành công trong và ngoài sân cỏ. Đặt trước để được giảm giá 10% và truy cập sớm*.",
-      "release_date": "2023-11-06"
-    },
-    {
-      "id": "dragon-ball-fighterz",
-      "title_id": "",
-      "name": "dragon ball fighterz",
-      "genre": "Hành động",
-      "description": "Dragon Ball FighterZ is born from what makes the Dragon Ball series so loved and famous: endless spectacular fights with its all-powerful fighters.",
-      "author": "",
-      "version": "1.33",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/DRAGON-BALL-FIGHTERZ/DRAGON-BALL-FIGHTERZ__v1.33.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nih.jpg",
-      "description_vi": "Dragon Ball FighterZ ra đời từ những yếu tố đã làm nên sự yêu thích và nổi tiếng của loạt phim Dragon Ball: những trận chiến ngoạn mục bất tận với các chiến binh toàn năng.",
-      "release_date": "2018-01-26"
     }
   ]
 }
