@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "raji",
+      "title_id": "",
+      "name": "raji",
+      "genre": "Hành động",
+      "description": "Raji: An Ancient Epic is an action-adventure game set in ancient India. A young girl named Raji has been chosen by the gods to stand against the demonic invasion of the human realm. Her destiny?",
+      "author": "",
+      "version": "unknown__010010B00DDA2000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Raji/Raji__vunknown__010010B00DDA2000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xhp.jpg",
+      "description_vi": "Raji: An Ancient Epic là một trò chơi phiêu lưu hành động lấy bối cảnh Ấn Độ cổ đại. Một cô gái trẻ tên Raji được các vị thần chọn để chống lại cuộc xâm lược của quỷ dữ vào thế giới loài người. Số phận của cô là gì?",
+      "release_date": "2020-08-18"
+    },
+    {
+      "id": "quy-coc-bat-hoang-1-05",
+      "title_id": "",
+      "name": "quy coc bat hoang 1 05",
+      "genre": "",
+      "description": "Chưa có mô tả.",
+      "author": "",
+      "version": "unknown__0100FB701C48C000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Quy-coc-bat-hoang-1-05/Quy-coc-bat-hoang-1-05__vunknown__0100FB701C48C000.zip",
+      "cover": "",
+      "description_vi": "Chưa có mô tả.",
+      "release_date": "2015-08-20"
+    },
+    {
       "id": "ponpu",
       "title_id": "",
       "name": "ponpu",
@@ -1332,34 +1360,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ekb.jpg",
       "description_vi": "Hãy bắt đầu một hành trình đầy cảm xúc qua cuộc sống ngọt ngào xen lẫn cay đắng của hai con người, nơi những ký ức sống dậy và thời gian như uốn cong theo ý muốn của bạn.",
       "release_date": "2019-12-03"
-    },
-    {
-      "id": "beat-souls",
-      "title_id": "",
-      "name": "beat souls",
-      "genre": "Hành động",
-      "description": "Dive into the world of cyber and pop rhythms! Avoid noises and keep dancing in this high-speed avoidance action-game.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Beat-Souls/Beat-Souls__vunknown.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3m26.jpg",
-      "description_vi": "Hòa mình vào thế giới của âm nhạc điện tử và nhịp điệu pop! Tránh tiếng ồn và tiếp tục nhảy múa trong trò chơi hành động né tránh tốc độ cao này.",
-      "release_date": "2021-07-29"
-    },
-    {
-      "id": "civilization-vi",
-      "title_id": "",
-      "name": "civilization vi",
-      "genre": "Mô phỏng",
-      "description": "Civilization VI is a 4X turn-based strategy game in which players guide a civilization from its founding as a small settlement through multiple eras of development.",
-      "author": "",
-      "version": "1.0.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Civilization-VI/Civilization-VI__v1.0.0.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaqr.jpg",
-      "description_vi": "Civilization VI là một trò chơi chiến lược theo lượt 4X, trong đó người chơi dẫn dắt một nền văn minh từ khi thành lập như một khu định cư nhỏ qua nhiều kỷ nguyên phát triển.",
-      "release_date": "2016-10-20"
     }
   ]
 }
