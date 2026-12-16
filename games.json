@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "crysis-3-remastered",
+      "title_id": "",
+      "name": "crysis 3 remastered",
+      "genre": "Hành động",
+      "description": "Experience the single-player experience from the iconic first-person shooter, Crysis 3, optimized to take advantage of today's hardware in Crysis 3 Remastered.",
+      "author": "",
+      "version": "unknown__0100CD3010AE2000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Crysis-3-Remastered/Crysis-3-Remastered__vunknown__0100CD3010AE2000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co404q.jpg",
+      "description_vi": "Trải nghiệm chế độ chơi đơn từ tựa game bắn súng góc nhìn thứ nhất huyền thoại Crysis 3, được tối ưu hóa để tận dụng tối đa sức mạnh phần cứng hiện đại trong Crysis 3 Remastered.",
+      "release_date": "2021-10-15"
+    },
+    {
       "id": "crysis-2",
       "title_id": "",
       "name": "crysis 2",
@@ -1262,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lli.jpg",
       "description_vi": "Bước vào thế giới phiêu lưu hành động platformer đầy phong cách và kịch tính, lấy bối cảnh thế giới thần thoại Ba Tư, nơi bạn có thể thao túng ranh giới của thời gian và không gian.",
       "release_date": "2024-01-18"
-    },
-    {
-      "id": "hades-2",
-      "title_id": "",
-      "name": "hades 2",
-      "genre": "Nhập vai",
-      "description": "Battle beyond the Underworld using dark sorcery to take on the Titan of Time in this bewitching sequel to the award-winning rogue-like dungeon crawler.",
-      "author": "",
-      "version": "1.0.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Hades-2/Hades-2__v1.0.1.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknx.jpg",
-      "description_vi": "Hãy chiến đấu vượt qua Địa ngục bằng ma thuật hắc ám để đối đầu với Titan Thời gian trong phần tiếp theo đầy mê hoặc của tựa game nhập vai phiêu lưu khám phá hầm ngục từng đoạt giải thưởng.",
-      "release_date": "2025-09-25"
     }
   ]
 }
