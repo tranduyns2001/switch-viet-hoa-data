@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "grand-theft-auto-san-andreas",
+      "title_id": "",
+      "name": "grand theft auto san andreas",
+      "genre": "Hành động",
+      "description": "It's the early '90s. After a couple of cops frame him for homicide, Carl \"CJ\" Johnson is forced on a journey that takes him across the entire state of San Andreas, to save his family and to take...",
+      "author": "",
+      "version": "unknown__010065A014024000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Grand-Theft-Auto-San-Andreas/Grand-Theft-Auto-San-Andreas__vunknown__010065A014024000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65z0.jpg",
+      "description_vi": "Đầu những năm 90. Sau khi bị một vài cảnh sát gài bẫy tội giết người, Carl \"CJ\" Johnson buộc phải dấn thân vào một cuộc hành trình xuyên suốt tiểu bang San Andreas để cứu gia đình mình và...",
+      "release_date": "2021-11-11"
+    },
+    {
       "id": "grand-theft-auto-3",
       "title_id": "",
       "name": "grand theft auto 3",
@@ -1262,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9jco.jpg",
       "description_vi": "Shin chan bắt đầu một thói quen hàng ngày bí ẩn, di chuyển giữa hai thế giới: ngôi làng ở Akita và thị trấn Than.",
       "release_date": "2024-02-22"
-    },
-    {
-      "id": "shin-chan-summer-vacation",
-      "title_id": "",
-      "name": "shin chan summer vacation",
-      "genre": "Mô phỏng",
-      "description": "The Nohara family has decided to spend their summer vacation in Kumamoto. A week of life begins in the small town of Asso.",
-      "author": "",
-      "version": "1.1.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-chan-Summer-Vacation/Shin-chan-Summer-Vacation__v1.1.1.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4x6z.jpg",
-      "description_vi": "Gia đình Nohara quyết định dành kỳ nghỉ hè của họ ở Kumamoto. Một tuần sinh hoạt bắt đầu ở thị trấn nhỏ Asso.",
-      "release_date": "2021-07-15"
     }
   ]
 }
