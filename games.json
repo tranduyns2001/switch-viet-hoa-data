@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "grand-theft-auto-3",
+      "title_id": "",
+      "name": "grand theft auto 3",
+      "genre": "Hành động",
+      "description": "It all starts in Liberty City. With revolutionary freedom to go anywhere and jack anyone, Grand Theft Auto III puts the center of the criminal underworld at your fingertips, if you have enough guts...",
+      "author": "",
+      "version": "unknown__0100C3C012718000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Grand-Theft-Auto-3/Grand-Theft-Auto-3__vunknown__0100C3C012718000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yy.jpg",
+      "description_vi": "Tất cả bắt đầu ở Liberty City. Với quyền tự do cách mạng cho phép bạn đi đến bất cứ đâu và cướp bóc bất cứ ai, Grand Theft Auto III đặt trung tâm của thế giới ngầm tội phạm vào tầm tay bạn, nếu bạn đủ can đảm...",
+      "release_date": "2021-11-11"
+    },
+    {
       "id": "ghostrunner",
       "title_id": "",
       "name": "ghostrunner",
@@ -1262,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4x6z.jpg",
       "description_vi": "Gia đình Nohara quyết định dành kỳ nghỉ hè của họ ở Kumamoto. Một tuần sinh hoạt bắt đầu ở thị trấn nhỏ Asso.",
       "release_date": "2021-07-15"
-    },
-    {
-      "id": "paper-mario",
-      "title_id": "",
-      "name": "paper mario",
-      "genre": "Nhập vai",
-      "description": "Join Mario and his new companion Olivia on a comedic adventure that will take you to the far corners of a papercraft world in Paper Mario: The Origami King on Nintendo Switch!",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Paper-Mario/Paper-Mario__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob89j.jpg",
-      "description_vi": "Hãy cùng Mario và người bạn đồng hành mới Olivia tham gia vào một cuộc phiêu lưu hài hước đưa bạn đến những góc xa xôi nhất của thế giới giấy trong Paper Mario: The Origami King trên Nintendo Switch!",
-      "release_date": "2020-07-17"
     }
   ]
 }
