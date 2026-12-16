@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "oceanhorn-2",
+      "title_id": "",
+      "name": "oceanhorn 2",
+      "genre": "Nhập vai",
+      "description": "Oceanhorn 2: Knights of the Lost Realm, set a thousand years before the events of the first chapter, takes the player on a magical journey across the vast world of Gaia, brimming with mythology and...",
+      "author": "",
+      "version": "unknown__01006CB010840000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Oceanhorn-2/Oceanhorn-2__vunknown__01006CB010840000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa67x.jpg",
+      "description_vi": "Oceanhorn 2: Knights of the Lost Realm, lấy bối cảnh một nghìn năm trước các sự kiện của chương đầu tiên, đưa người chơi vào một cuộc hành trình kỳ diệu xuyên suốt thế giới rộng lớn của Gaia, tràn ngập thần thoại và...",
+      "release_date": "2019-09-19"
+    },
+    {
       "id": "oceanhorn",
       "title_id": "",
       "name": "oceanhorn",
