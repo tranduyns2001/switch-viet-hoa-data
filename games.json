@@ -844,6 +844,20 @@
       "release_date": "2020-08-27"
     },
     {
+      "id": "natsumon-summer-vacation-in-the-20th-century",
+      "title_id": "",
+      "name": "natsumon summer vacation in the 20th century",
+      "genre": "",
+      "description": "Chưa có mô tả.",
+      "author": "",
+      "version": "unknown__0100A8401A0A8000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Natsumon-summer-vacation-in-the-20th-century/Natsumon-summer-vacation-in-the-20th-century__vunknown__0100A8401A0A8000.zip",
+      "cover": "",
+      "description_vi": "Chưa có mô tả.",
+      "release_date": "1995-01-01"
+    },
+    {
       "id": "my-hero-one-s-justice-2",
       "title_id": "",
       "name": "my hero one s justice 2",
@@ -1346,34 +1360,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1mo8.jpg",
       "description_vi": "I Am The Hero là một trò chơi đối kháng theo phong cách đồ họa pixel, kể về câu chuyện của một \"Anh hùng\" với quá khứ huy hoàng nhưng đầy bí ẩn.",
       "release_date": "2017-01-16"
-    },
-    {
-      "id": "hogwarts-legacy",
-      "title_id": "",
-      "name": "hogwarts legacy",
-      "genre": "Nhập vai",
-      "description": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books.",
-      "author": "",
-      "version": "unknown__0100F7E00C70E000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Hogwarts-Legacy/Hogwarts-Legacy__vunknown__0100F7E00C70E000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaav6.jpg",
-      "description_vi": "Hogwarts Legacy là một game nhập vai hành động thế giới mở, hấp dẫn, lấy bối cảnh thế giới lần đầu tiên được giới thiệu trong loạt sách Harry Potter.",
-      "release_date": "2023-02-10"
-    },
-    {
-      "id": "hentai-vs-evil",
-      "title_id": "",
-      "name": "hentai vs evil",
-      "genre": "Sinh tồn",
-      "description": "Sometimes a little zombie killing and demon slaying is all you need, but a dash of naughty flavor to spice things up certainly can’t hurt, right? In Hentai vs.",
-      "author": "",
-      "version": "unknown__0100267013F04000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Hentai-vs-Evil/Hentai-vs-Evil__vunknown__0100267013F04000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob6e1.jpg",
-      "description_vi": "Đôi khi chỉ cần tiêu diệt zombie và quỷ dữ là đủ, nhưng thêm chút gia vị \"hư hỏng\" để tăng thêm phần hấp dẫn chắc chắn cũng không hại gì, phải không? Trong Hentai vs.",
-      "release_date": "2021-05-27"
     }
   ]
 }
