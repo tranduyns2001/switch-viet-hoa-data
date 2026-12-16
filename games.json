@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "green-hell",
+      "title_id": "",
+      "name": "green hell",
+      "genre": "Sinh tồn",
+      "description": "Green Hell is a sweltering struggle for survival in the Amazonian rainforest.",
+      "author": "",
+      "version": "unknown__0100453012FEA000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Green-Hell/Green-Hell__vunknown__0100453012FEA000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9d3h.jpg",
+      "description_vi": "\"Địa ngục xanh\" là cuộc chiến sinh tồn đầy khắc nghiệt trong rừng mưa Amazon.",
+      "release_date": "2019-09-05"
+    },
+    {
       "id": "grand-theft-auto-vice-city",
       "title_id": "",
       "name": "grand theft auto vice city",
@@ -1262,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2255.jpg",
       "description_vi": "Super Smash Bros. Ultimate là một trò chơi đối kháng kết hợp nhiều nhân vật dành cho Nintendo Switch và là phần chính thứ năm trong loạt game này.",
       "release_date": "2018-12-07"
-    },
-    {
-      "id": "super-mario-bros-wonder",
-      "title_id": "",
-      "name": "super mario bros wonder",
-      "genre": "Hành động",
-      "description": "Super Mario Bros. Wonder is a side-scrolling platform game and the first 2D Super Mario entry since New Super Mario Bros. U (2012).",
-      "author": "",
-      "version": "1.0.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Super-Mario-Bros-Wonder/Super-Mario-Bros-Wonder__v1.0.1.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6nnl.jpg",
-      "description_vi": "Super Mario Bros. Wonder là một trò chơi platform màn hình ngang và là phiên bản Super Mario 2D đầu tiên kể từ New Super Mario Bros. U (2012).",
-      "release_date": "2023-10-20"
     }
   ]
 }
