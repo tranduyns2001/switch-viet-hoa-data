@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "the-war-of-genesis-remnants-of-gray",
+      "title_id": "",
+      "name": "the war of genesis remnants of gray",
+      "genre": "Nhập vai",
+      "description": "The War of Genesis: Remnants of Gray is a remake of the first and second games in the War of Genesis series.",
+      "author": "",
+      "version": "unknown__0100276019E96000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-War-of-Genesis-Remnants-of-Gray/The-War-of-Genesis-Remnants-of-Gray__vunknown__0100276019E96000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2yz2.jpg",
+      "description_vi": "War of Genesis: Remnants of Gray là phiên bản làm lại của hai phần game đầu tiên trong series War of Genesis.",
+      "release_date": "2023-12-22"
+    },
+    {
+      "id": "the-vanishing-of-ethan-carter",
+      "title_id": "",
+      "name": "the vanishing of ethan carter",
+      "genre": "Phiêu lưu",
+      "description": "In The Vanishing of Ethan Carter, you play as Paul Prospero, an occult detective who receives a disturbing letter from Ethan Carter and realizes that the boy is in grave danger.",
+      "author": "",
+      "version": "unknown__0100BCF00E970000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-Vanishing-of-Ethan-Carter/The-Vanishing-of-Ethan-Carter__vunknown__0100BCF00E970000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7q.jpg",
+      "description_vi": "Trong The Vanishing of Ethan Carter, bạn vào vai Paul Prospero, một thám tử chuyên điều tra các hiện tượng huyền bí, người nhận được một lá thư đáng lo ngại từ Ethan Carter và nhận ra rằng cậu bé đang gặp nguy hiểm nghiêm trọng.",
+      "release_date": "2014-09-25"
+    },
+    {
       "id": "the-survivalists",
       "title_id": "",
       "name": "the survivalists",
@@ -1346,20 +1374,6 @@
       "cover": "",
       "description_vi": "Evoland là một trò chơi điện tử nhập vai. Đây là dự án đầu tay của công ty phát triển game Shiro Games đến từ Pháp.",
       "release_date": "2013-04-04"
-    },
-    {
-      "id": "everdream-valley",
-      "title_id": "",
-      "name": "everdream valley",
-      "genre": "Nhập vai",
-      "description": "A farming adventure with a dash of magic. By day, restore your quaint homestead into a summer paradise. Raise crops, care for animals and rebuild to your heart's content.",
-      "author": "",
-      "version": "unknown__0100B9801AA3C000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Everdream-Valley/Everdream-Valley__vunknown__0100B9801AA3C000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7vr5.jpg",
-      "description_vi": "Một cuộc phiêu lưu làm nông với chút phép thuật. Ban ngày, hãy biến trang trại nhỏ xinh của bạn thành một thiên đường mùa hè. Trồng trọt, chăm sóc động vật và xây dựng lại theo ý thích của bạn.",
-      "release_date": "2023-05-30"
     }
   ]
 }
