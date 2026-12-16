@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "livealive",
+      "title_id": "",
+      "name": "livealive",
+      "genre": "",
+      "description": "Efina is a very special young girl. She's curious. She's optimistic. She has the power to make lies manifest themselves as physical beings, which then become her own sustenance. She's also a dragon.",
+      "author": "",
+      "version": "unknown__0100CF801776C000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/LiveAlive/LiveAlive__vunknown__0100CF801776C000.rar",
+      "cover": "",
+      "description_vi": "Efina là một cô bé rất đặc biệt. Cô bé tò mò. Cô bé lạc quan. Cô bé có khả năng biến những lời nói dối thành hiện thực, và những hiện thực đó trở thành nguồn sống của cô bé. Cô bé cũng là một con rồng.",
+      "release_date": "2016-02-25"
+    },
+    {
       "id": "life-is-strange-true-colors",
       "title_id": "",
       "name": "life is strange true colors",
