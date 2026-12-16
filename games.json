@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "ea-sports-fc-25",
+      "title_id": "",
+      "name": "ea sports fc 25",
+      "genre": "Mô phỏng",
+      "description": "EA SPORTS FC 25 gives you more ways to win for the club. Team up with friends in your favourite modes with the new 5v5 Rush, and manage your club to victory as FC IQ delivers more tactical control...",
+      "author": "",
+      "version": "unknown__010054E01D878000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/EA-Sports-FC-25/EA-Sports-FC-25__vunknown__010054E01D878000.zip.001",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa755.jpg",
+      "description_vi": "EA SPORTS FC 25 mang đến cho bạn nhiều cách hơn để giành chiến thắng cho câu lạc bộ.",
+      "release_date": "2024-09-27"
+    },
+    {
       "id": "wallworld",
       "title_id": "0100E4C01CE9E000",
       "name": "Wall World",
@@ -418,7 +432,7 @@
       "author": "",
       "version": "unknown__010063B012DC6000",
       "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-Megami-Tensei-5/Shin-Megami-Tensei-5__vunknown__010063B012DC6000.zip",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-Megami-Tensei-5/SHIN-MEGAMI-TENSEI-5__vunknown__010063B012DC6000.rar",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39zk.jpg",
       "description_vi": "Shin Megami Tensei V, phần game thứ năm trong series Shin Megami Tensei, là một trò chơi điện tử nhập vai lấy bối cảnh Tokyo hiện đại.",
       "release_date": "2021-11-12"
@@ -1374,20 +1388,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob6e1.jpg",
       "description_vi": "Đôi khi chỉ cần tiêu diệt zombie và quỷ dữ là đủ, nhưng thêm chút gia vị \"hư hỏng\" để tăng thêm phần hấp dẫn chắc chắn cũng không hại gì, phải không? Trong Hentai vs.",
       "release_date": "2021-05-27"
-    },
-    {
-      "id": "helltaker",
-      "title_id": "010048454C4C1000",
-      "name": "Helltaker",
-      "genre": "Phiêu lưu",
-      "description": "You woke up one day with a dream. Harem full of demon girls. You've opened the portal in hopes of fulfilling your wildest desires.",
-      "author": "",
-      "version": "unknown__010048454C4C1000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Helltaker/Helltaker__vunknown__010048454C4C1000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co279z.jpg",
-      "description_vi": "Một ngày nọ, bạn tỉnh dậy với một giấc mơ. Một hậu cung toàn những cô gái quỷ. Bạn đã mở cánh cổng với hy vọng thực hiện được những ước muốn điên rồ nhất của mình.",
-      "release_date": "2020-05-11"
     },
     {
       "id": "hellblade-senua-s-sacrifice",
