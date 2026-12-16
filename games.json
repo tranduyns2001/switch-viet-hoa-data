@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "crashlands",
+      "title_id": "",
+      "name": "crashlands",
+      "genre": "Nhập vai",
+      "description": "Crashlands is an outlandish story-driven-action-adventure set in a world of hidden magic and high technology.",
+      "author": "",
+      "version": "unknown__010027100BD16000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Crashlands/Crashlands__vunknown__010027100BD16000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co22xx.jpg",
+      "description_vi": "Crashlands là một trò chơi phiêu lưu hành động kỳ lạ, đậm chất kể chuyện, lấy bối cảnh trong một thế giới đầy phép thuật bí ẩn và công nghệ cao.",
+      "release_date": "2016-01-20"
+    },
+    {
       "id": "crash-bandicoot-4-it-s-about-time",
       "title_id": "",
       "name": "crash bandicoot 4 it s about time",
