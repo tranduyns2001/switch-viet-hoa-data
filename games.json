@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "darksiders-warmastered-edition",
+      "title_id": "",
+      "name": "darksiders warmastered edition",
+      "genre": "Nhập vai",
+      "description": "Deceived by the forces of evil into prematurely bringing about the end of the world, War – the first Horseman of the Apocalypse – stands accused of breaking the sacred law by inciting a war between...",
+      "author": "",
+      "version": "unknown__0100E1400BA96000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Darksiders-Warmastered-Edition/Darksiders-Warmastered-Edition__vunknown__0100E1400BA96000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24hi.jpg",
+      "description_vi": "Bị các thế lực tà ác lừa gạt khiến ngày tận thế đến sớm hơn dự kiến, Chiến tranh – Kỵ sĩ Khải huyền đầu tiên – bị buộc tội vi phạm luật thiêng liêng bằng cách kích động chiến tranh giữa…",
+      "release_date": "2016-11-22"
+    },
+    {
       "id": "darksiders-3",
       "title_id": "",
       "name": "darksiders 3",
