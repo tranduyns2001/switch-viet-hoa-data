@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "digimon-story-hacker-memory",
+      "title_id": "",
+      "name": "digimon story hacker memory",
+      "genre": "Nhập vai",
+      "description": "Digimon Story: Cyber Sleuth – Hacker's Memory is a role-playing game, played from a third-person perspective where the player takes control of Keisuke Amasawa, a Digimon tamer who can command up to...",
+      "author": "",
+      "version": "unknown__010014E00DB56000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Digimon-Story-Hacker-Memory/Digimon-Story-Hacker-Memory__vunknown__010014E00DB56000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9goq.jpg",
+      "description_vi": "Digimon Story: Cyber ​​Sleuth – Hacker's Memory là một trò chơi nhập vai, được chơi từ góc nhìn thứ ba, trong đó người chơi điều khiển Keisuke Amasawa, một người huấn luyện Digimon có thể điều khiển tối đa...",
+      "release_date": "2017-12-14"
+    },
+    {
       "id": "demon-slayer-sweep-the-board",
       "title_id": "",
       "name": "demon slayer sweep the board",
@@ -1276,20 +1290,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8r4.jpg",
       "description_vi": "Khám phá nguồn gốc của Shulk khi anh và những người bạn đồng hành đối đầu với một mối đe dọa máy móc dường như không thể ngăn cản.",
       "release_date": "2020-05-29"
-    },
-    {
-      "id": "pokemon-violet",
-      "title_id": "",
-      "name": "pokemon violet",
-      "genre": "Nhập vai",
-      "description": "Catch, battle, and train Pokémon in the Paldea Region, a vast land filled with lakes, towering peaks, wastelands, small towns, and sprawling cities.",
-      "author": "",
-      "version": "3.0.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Pokemon-Violet/Pokemon-Violet__v3.0.1.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5sfa.jpg",
-      "description_vi": "Bắt, chiến đấu và huấn luyện Pokémon ở Vùng Paldea, một vùng đất rộng lớn với những hồ nước, đỉnh núi cao chót vót, vùng đất hoang, thị trấn nhỏ và những thành phố trải dài.",
-      "release_date": "2022-11-18"
     }
   ]
 }
