@@ -4,6 +4,76 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "jurassic-world-evulotion",
+      "title_id": "",
+      "name": "jurassic world evulotion",
+      "genre": "",
+      "description": "Take charge of operations on the legendary islands of the Muertes archipelago and bring the wonder, majesty and danger of dinosaurs to life.",
+      "author": "",
+      "version": "Chưa xác định",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Jurassic-World-Evulotion/Jurassic-World-Evulotion__vunknown.rar",
+      "cover": "",
+      "description_vi": "Hãy nắm quyền điều hành các hoạt động trên những hòn đảo huyền thoại thuộc quần đảo Muertes và mang đến sự kỳ diệu, uy nghi và nguy hiểm của loài khủng long.",
+      "release_date": "2018-06-12"
+    },
+    {
+      "id": "jotun-valhalla-edition",
+      "title_id": "",
+      "name": "jotun valhalla edition",
+      "genre": "Phiêu lưu",
+      "description": "Jotun is a hand-drawn action-exploration game set in Norse mythology. In Jotun, you play Thora, a Norse warrior who has died an inglorious death and must prove herself to the Gods to enter Valhalla.",
+      "author": "",
+      "version": "unknown__0100340009736000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Jotun-Valhalla-Edition/Jotun-Valhalla-Edition__vunknown__0100340009736000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lpe.jpg",
+      "description_vi": "Jotun là một trò chơi hành động khám phá được vẽ tay, lấy bối cảnh thần thoại Bắc Âu. Trong Jotun, bạn vào vai Thora, một nữ chiến binh Bắc Âu đã chết một cách không vẻ vang và phải chứng tỏ bản thân trước các vị thần để được vào Valhalla.",
+      "release_date": "2015-09-29"
+    },
+    {
+      "id": "jitsu-squad",
+      "title_id": "",
+      "name": "jitsu squad",
+      "genre": "Hành động",
+      "description": "4 Player Co-op Beat 'Em Up that's all about insanly fast paced action with colour 2D graphics.",
+      "author": "",
+      "version": "unknown__0100A0701949E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Jitsu-Squad/Jitsu-Squad__vunknown__0100A0701949E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2x59.jpg",
+      "description_vi": "Game đối kháng co-op 4 người chơi với đồ họa 2D màu sắc sống động, tập trung vào hành động cực nhanh.",
+      "release_date": "2022-03-29"
+    },
+    {
+      "id": "it-takes-two",
+      "title_id": "",
+      "name": "it takes two",
+      "genre": "Hành động",
+      "description": "It Takes Two is a cooperative action-adventure game designed exclusively for two players, playable in local split-screen or online.",
+      "author": "",
+      "version": "unknown__010092A0172E4000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/It-Takes-Two/It-Takes-Two__vunknown__010092A0172E4000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
+      "description_vi": "It Takes Two là một trò chơi hành động phiêu lưu hợp tác được thiết kế dành riêng cho hai người chơi, có thể chơi trên cùng một màn hình hoặc trực tuyến.",
+      "release_date": "2021-03-25"
+    },
+    {
+      "id": "insomnis",
+      "title_id": "",
+      "name": "insomnis",
+      "genre": "Sinh tồn",
+      "description": "Insomnis is a first-person horror game focused on story, exploration and solving puzzles to advance through a terrifying atmosphere.",
+      "author": "",
+      "version": "unknown__01001CF0190C2000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Insomnis/Insomnis__vunknown__01001CF0190C2000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ejs.jpg",
+      "description_vi": "Insomnis là một trò chơi kinh dị góc nhìn thứ nhất tập trung vào cốt truyện, khám phá và giải câu đố để vượt qua một bầu không khí kinh hoàng.",
+      "release_date": "2021-10-29"
+    },
+    {
       "id": "infinity-strash-dragon-quest-the-adventure-of-dai",
       "title_id": "",
       "name": "infinity strash dragon quest the adventure of dai",
@@ -1192,20 +1262,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3gbk.jpg",
       "description_vi": "Diablo II: Resurrected thổi luồng sinh khí mới vào tựa game nhập vai hành động (ARPG) nổi tiếng của Blizzard Entertainment và bản mở rộng Diablo II: Lord of Destruction, từ đầu đến cuối.",
       "release_date": "2021-09-22"
-    },
-    {
-      "id": "cadence-of-hyrule",
-      "title_id": "",
-      "name": "cadence of hyrule",
-      "genre": "Phiêu lưu",
-      "description": "Cadence of Hyrule: Crypt of the NecroDancer Featuring The Legend of Zelda is a rhythmic action-adventure game where you can enjoy the gameplay of Crypt of the NecroDancer in the setting of The Legend...",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Cadence-of-Hyrule/Cadence-of-Hyrule__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob88s.jpg",
-      "description_vi": "Cadence of Hyrule: Crypt of the NecroDancer Featuring The Legend of Zelda là một trò chơi phiêu lưu hành động theo nhịp điệu, nơi bạn có thể tận hưởng lối chơi của Crypt of the NecroDancer trong bối cảnh của The Legend of Zelda...",
-      "release_date": "2019-06-13"
     }
   ]
 }
