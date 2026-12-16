@@ -844,6 +844,20 @@
       "release_date": "2022-12-19"
     },
     {
+      "id": "modgraphicsgtatrilogy",
+      "title_id": "",
+      "name": "modgraphicsgtatrilogy",
+      "genre": "",
+      "description": "Chưa có mô tả.",
+      "author": "",
+      "version": "unknown__0100182014022000__010065A014024000__0100C3C012718000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/ModGraphicsGTATrilogy/ModGraphicsGTATrilogy__vunknown__0100182014022000__010065A014024000__0100C3C012718000.zip",
+      "cover": "",
+      "description_vi": "Chưa có mô tả.",
+      "release_date": ""
+    },
+    {
       "id": "metallic-child",
       "title_id": "",
       "name": "metallic child",
@@ -1360,34 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwdk.jpg",
       "description_vi": "Phiên bản console của Final Fantasy IX mang đến những mô hình nhân vật được nâng cấp, giao diện người dùng được cập nhật và các đoạn phim cắt cảnh được làm lại hoàn toàn.",
       "release_date": "2017-09-19"
-    },
-    {
-      "id": "final-fantasy-ii",
-      "title_id": "",
-      "name": "final fantasy ii",
-      "genre": "Nhập vai",
-      "description": "The original Final Fantasy II comes to life with completely new graphics and audio! A remodeled 2D take on the second game in the world-renowned Final Fantasy series!",
-      "author": "",
-      "version": "unknown__01006B7014156000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Final-Fantasy-II/Final-Fantasy-II__vunknown__01006B7014156000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6pla.jpg",
-      "description_vi": "Tựa game Final Fantasy II kinh điển được tái hiện sống động với đồ họa và âm thanh hoàn toàn mới! Một phiên bản 2D được làm lại của phần thứ hai trong loạt game Final Fantasy nổi tiếng thế giới!",
-      "release_date": "2021-07-28"
-    },
-    {
-      "id": "final-fantasy-i-remastered",
-      "title_id": "",
-      "name": "final fantasy i remastered",
-      "genre": "",
-      "description": "Coming in 2019, FINAL FANTASY VIII Remastered marks the 20th Anniversary of its original release with a new visual refresh and brings the game’s beloved story to PS4.",
-      "author": "",
-      "version": "unknown__01000EA014150000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Final-Fantasy-I-Remastered/Final-Fantasy-I-Remastered__vunknown__01000EA014150000.rar",
-      "cover": "",
-      "description_vi": "Ra mắt vào năm 2019, FINAL FANTASY VIII Remastered đánh dấu kỷ niệm 20 năm ngày phát hành phiên bản gốc với đồ họa được làm mới và mang câu chuyện được yêu thích của trò chơi lên PS4.",
-      "release_date": "2019-09-02"
     }
   ]
 }
