@@ -1374,20 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4p7r.jpg",
       "description_vi": "Hãy phủi bụi chiếc máy pha cà phê và chuẩn bị nụ cười ấm áp nhất để gặp lại khách hàng trong phần thứ hai của trò chơi mô phỏng pha cà phê và trò chuyện tâm sự được yêu thích; Coffee Talk...",
       "release_date": "2023-04-20"
-    },
-    {
-      "id": "child-of-light",
-      "title_id": "",
-      "name": "child of light",
-      "genre": "Nhập vai",
-      "description": "Own the Child of Light: Ultimate Edition with the full game plus seven add-on content packs.",
-      "author": "",
-      "version": "unknown__01007D000AD8A000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Child-Of-Light/Child-Of-Light__vunknown__01007D000AD8A000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1usv.jpg",
-      "description_vi": "Sở hữu phiên bản Child of Light: Ultimate Edition với đầy đủ nội dung game cùng bảy gói mở rộng.",
-      "release_date": "2015-06-09"
     }
   ]
 }
