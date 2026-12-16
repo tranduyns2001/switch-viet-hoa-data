@@ -418,7 +418,7 @@
       "author": "",
       "version": "unknown__010063B012DC6000",
       "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-Megami-Tensei-5/SHIN-MEGAMI-TENSEI-5__vunknown__010063B012DC6000.rar",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-Megami-Tensei-5/Shin-Megami-Tensei-5__vunknown__010063B012DC6000.zip",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39zk.jpg",
       "description_vi": "Shin Megami Tensei V, phần game thứ năm trong series Shin Megami Tensei, là một trò chơi điện tử nhập vai lấy bối cảnh Tokyo hiện đại.",
       "release_date": "2021-11-12"
@@ -1150,6 +1150,20 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vfx.jpg",
       "description_vi": "Life Is Strange: Before the Storm trở lại với đồ họa được nâng cấp toàn diện cho nhân vật và môi trường.",
       "release_date": "2022-02-01"
+    },
+    {
+      "id": "life-is-strange-2",
+      "title_id": "",
+      "name": "life is strange 2",
+      "genre": "Phiêu lưu",
+      "description": "Life Is Strange 2 is an episodic adventure game played from a third-person perspective.",
+      "author": "",
+      "version": "unknown__0100FD101186C000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Life-is-Strange-2/Life-is-Strange-2__vunknown__0100FD101186C000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7p.jpg",
+      "description_vi": "Life Is Strange 2 là một trò chơi phiêu lưu theo từng tập được chơi từ góc nhìn người thứ ba.",
+      "release_date": "2018-09-26"
     },
     {
       "id": "life-is-strange-remastered",
