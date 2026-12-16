@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "the-coma-recut",
+      "title_id": "",
+      "name": "the coma recut",
+      "genre": "Sinh tồn",
+      "description": "In this creepy Korean survival-horror you take the role of Youngho, a hapless student who finds himself trapped in the nightmarish halls of his high school.",
+      "author": "",
+      "version": "unknown__010033100691A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/The-Coma-Recut/The-Coma-Recut__vunknown__010033100691A000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23bt.jpg",
+      "description_vi": "Trong tựa game kinh dị sinh tồn rùng rợn của Hàn Quốc này, bạn sẽ vào vai Youngho, một học sinh bất hạnh bị mắc kẹt trong những hành lang ác mộng của trường trung học.",
+      "release_date": "2017-09-19"
+    },
+    {
       "id": "sword-art-online-fatal-bullet",
       "title_id": "",
       "name": "sword art online fatal bullet",
@@ -1360,34 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co72t1.jpg",
       "description_vi": "Hãy bắt đầu cuộc phiêu lưu qua những bối cảnh mang tính biểu tượng từ bộ anime Demon Slayer: Kimetsu no Yaiba trong trò chơi cờ bàn đầy hành động này.",
       "release_date": "2024-04-25"
-    },
-    {
-      "id": "dead-craft",
-      "title_id": "",
-      "name": "dead craft",
-      "genre": "",
-      "description": "A small game about boss fights Mini-Dead is a short but intense boss fighting game, using a simple but incredibly effective game mechanic that runs at 144 fps which is perfect for those who want to...",
-      "author": "",
-      "version": "unknown__010088F01599C000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Dead-Craft/Dead-Craft__vunknown__010088F01599C000.rar",
-      "cover": "",
-      "description_vi": "Mini-Dead là một trò chơi nhỏ về các trận đấu trùm, ngắn nhưng gay cấn, sử dụng cơ chế chơi đơn giản nhưng cực kỳ hiệu quả, chạy ở tốc độ 144 khung hình/giây, hoàn hảo cho những ai muốn...",
-      "release_date": "2018-05-04"
-    },
-    {
-      "id": "dave-the-diver",
-      "title_id": "",
-      "name": "dave the diver",
-      "genre": "Nhập vai",
-      "description": "Dave the Diver is an action-adventure and management simulation game developed by Mintrocket.",
-      "author": "",
-      "version": "unknown__010097F018538000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Dave-The-Diver/Dave-The-Diver__vunknown__010097F018538000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocdlv.jpg",
-      "description_vi": "Dave the Diver là một trò chơi mô phỏng quản lý và phiêu lưu hành động được phát triển bởi Mintrocket.",
-      "release_date": "2023-06-28"
     }
   ]
 }
