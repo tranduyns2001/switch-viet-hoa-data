@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "layers-of-fear-legacy",
+      "title_id": "",
+      "name": "layers of fear legacy",
+      "genre": "Phiêu lưu",
+      "description": "A port of Layers of Fear for the Nintendo Switch.",
+      "author": "",
+      "version": "unknown__0100BF5006A7C000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Layers-of-Fear-Legacy/Layers-of-Fear-Legacy__vunknown__0100BF5006A7C000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26q4.jpg",
+      "description_vi": "Phiên bản chuyển thể của Layers of Fear cho Nintendo Switch.",
+      "release_date": "2018-02-21"
+    },
+    {
       "id": "lateshift",
       "title_id": "",
       "name": "lateshift",
@@ -1276,20 +1290,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gjw.jpg",
       "description_vi": "Sống lại cuộc Cách mạng Mỹ hoặc trải nghiệm nó lần đầu tiên trong Assassin's Creed III Remastered, với đồ họa được nâng cấp và cơ chế gameplay được cải tiến.",
       "release_date": "2019-03-29"
-    },
-    {
-      "id": "amnesia",
-      "title_id": "",
-      "name": "amnesia",
-      "genre": "Phiêu lưu",
-      "description": "Forth game in Amnesia otome visual novel series.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Amnesia/Amnesia__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co21wr.jpg",
-      "description_vi": "Trò chơi thứ tư trong series tiểu thuyết hình ảnh otome Amnesia.",
-      "release_date": "2014-05-22"
     }
   ]
 }
