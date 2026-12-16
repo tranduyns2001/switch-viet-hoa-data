@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "flynn-son-of-crimson",
+      "title_id": "",
+      "name": "flynn son of crimson",
+      "genre": "Nhập vai",
+      "description": "Traverse a beautifully hand crafted world and unearth the mysteries of a dark past in this fast paced 2D action platformer with metroidvania elements.",
+      "author": "",
+      "version": "unknown__01005F2014B80000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Flynn-son-of-crimson/Flynn-son-of-crimson__vunknown__01005F2014B80000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3tyz.jpg",
+      "description_vi": "Khám phá một thế giới được thiết kế thủ công tuyệt đẹp và hé lộ những bí ẩn của một quá khứ đen tối trong trò chơi hành động platform 2D tốc độ cao với các yếu tố Metroidvania.",
+      "release_date": "2021-09-15"
+    },
+    {
       "id": "final-fantasy-viii",
       "title_id": "",
       "name": "final fantasy viii",
@@ -1262,34 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9yl.jpg",
       "description_vi": "Kêu gọi tất cả các Siêu sao! Mario Party đã trở lại với 5 bàn chơi kinh điển từ loạt game Mario Party trên Nintendo 64.",
       "release_date": "2021-10-28"
-    },
-    {
-      "id": "mario-party-jamboree",
-      "title_id": "",
-      "name": "mario party jamboree",
-      "genre": "Khác",
-      "description": "Get ready for the biggest party yet in Super Mario Party Jamboree for Nintendo Switch.",
-      "author": "",
-      "version": "1.3",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mario-Party-Jamboree/Mario-Party-Jamboree__v1.3.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9yk.jpg",
-      "description_vi": "Hãy sẵn sàng cho bữa tiệc lớn nhất từ ​​trước đến nay trong Super Mario Party Jamboree dành cho Nintendo Switch.",
-      "release_date": "2024-10-17"
-    },
-    {
-      "id": "mario-odyssey",
-      "title_id": "",
-      "name": "mario odyssey",
-      "genre": "Hành động",
-      "description": "Explore incredible places far from the Mushroom Kingdom as you join Mario and his new ally Cappy on a massive, globe-trotting 3D adventure.",
-      "author": "",
-      "version": "1.4.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mario-Odyssey/Mario-Odyssey__v1.4.1.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1mxf.jpg",
-      "description_vi": "Khám phá những vùng đất kỳ thú nằm ngoài Vương quốc Nấm khi bạn cùng Mario và người bạn đồng hành mới Cappy tham gia vào một cuộc phiêu lưu 3D vòng quanh thế giới quy mô lớn.",
-      "release_date": "2017-10-27"
     }
   ]
 }
