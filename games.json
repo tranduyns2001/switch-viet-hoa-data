@@ -984,20 +984,6 @@
       "release_date": "2024-06-14"
     },
     {
-      "id": "monster-hunter-rise",
-      "title_id": "",
-      "name": "monster hunter rise",
-      "genre": "Sinh tồn",
-      "description": "Rise to the challenge and join the hunt! In Monster Hunter Rise, the latest installment in the award-winning and top-selling Monster Hunter series, you’ll become a hunter, explore brand new maps and...",
-      "author": "",
-      "version": "unknown__0100B04011742000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Monster-Hunter-Rise/Monster-Hunter-Rise__vunknown__0100B04011742000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3uzk.jpg",
-      "description_vi": "Hãy đón nhận thử thách và tham gia cuộc săn! Trong Monster Hunter Rise, phiên bản mới nhất của loạt game Monster Hunter từng đoạt giải thưởng và bán chạy nhất, bạn sẽ trở thành một thợ săn, khám phá những bản đồ hoàn toàn mới và...",
-      "release_date": "2021-03-26"
-    },
-    {
       "id": "minecraft",
       "title_id": "",
       "name": "minecraft",
