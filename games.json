@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "fatal-frame-maiden-of-black-water",
+      "title_id": "",
+      "name": "fatal frame maiden of black water",
+      "genre": "Sinh tồn",
+      "description": "Experience all of the horror from the original FATAL FRAME: Maiden of Black Water with new remastered visuals, new costumes and photo mode features.",
+      "author": "",
+      "version": "unknown__0100BEB015604000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Fatal-Frame-Maiden-of-Black-Water/Fatal-Frame-Maiden-of-Black-Water__vunknown__0100BEB015604000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3zdo.jpg",
+      "description_vi": "Trải nghiệm trọn vẹn sự kinh dị từ phiên bản gốc FATAL FRAME: Maiden of Black Water với đồ họa được làm lại, trang phục mới và các tính năng chế độ chụp ảnh.",
+      "release_date": "2021-10-27"
+    },
+    {
       "id": "faefarm",
       "title_id": "",
       "name": "faefarm",
