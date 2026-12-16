@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "final-fantasy-viii",
+      "title_id": "",
+      "name": "final fantasy viii",
+      "genre": "Nhập vai",
+      "description": "Final Fantasy VIII Remastered features upgraded character models, enhanced Guardian Forces and improved visual effects while preserving the original game’s story and pre-rendered backgrounds.",
+      "author": "",
+      "version": "unknown__01008B900DC0A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Final-Fantasy-VIII/Final-Fantasy-VIII__vunknown__01008B900DC0A000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobktf.jpg",
+      "description_vi": "Final Fantasy VIII Remastered sở hữu các mô hình nhân vật được nâng cấp, Lực lượng Hộ vệ được tăng cường và hiệu ứng hình ảnh được cải thiện, đồng thời vẫn giữ nguyên cốt truyện và phông nền được dựng sẵn của trò chơi gốc.",
+      "release_date": "2019-09-03"
+    },
+    {
       "id": "final-fantasy-ix",
       "title_id": "",
       "name": "final fantasy ix",
