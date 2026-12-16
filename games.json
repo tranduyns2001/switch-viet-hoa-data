@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "darksiders-3",
+      "title_id": "",
+      "name": "darksiders 3",
+      "genre": "Nhập vai",
+      "description": "Return to an apocalyptic planet Earth in Darksiders III, a hack-n-slash action adventure where players take on the role of FURY in her quest to hunt down and dispose of the Seven Deadly Sins.",
+      "author": "",
+      "version": "unknown__0100F8F014190000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Darksiders-3/Darksiders-3__vunknown__0100F8F014190000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qqk.jpg",
+      "description_vi": "Trở lại hành tinh Trái Đất hậu tận thế trong Darksiders III, một cuộc phiêu lưu hành động chặt chém nơi người chơi vào vai FURY trong nhiệm vụ truy lùng và tiêu diệt Bảy Đại Tội.",
+      "release_date": "2018-11-27"
+    },
+    {
+      "id": "darkest-dungeon",
+      "title_id": "",
+      "name": "darkest dungeon",
+      "genre": "Nhập vai",
+      "description": "Darkest Dungeon is a challenging gothic roguelike turn-based RPG about the psychological stresses of adventuring.",
+      "author": "",
+      "version": "unknown__01008F1008DA6000__01008F1008DA7001__01008F1008DA7002__01008F1008DA7004",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Darkest-Dungeon/Darkest-Dungeon__vunknown__01008F1008DA6000__01008F1008DA7001__01008F1008DA7002__01008F1008DA7004.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaw2.jpg",
+      "description_vi": "Darkest Dungeon là một game nhập vai chiến thuật theo lượt theo phong cách Gothic đầy thử thách, xoay quanh những áp lực tâm lý khi phiêu lưu.",
+      "release_date": "2016-01-19"
+    },
+    {
       "id": "dark-souls-remastered",
       "title_id": "",
       "name": "dark souls remastered",
@@ -1248,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1zjy.jpg",
       "description_vi": "Hãy bắt đầu cuộc hành trình Pokémon của bạn đến vùng Kanto cùng người bạn đồng hành năng động, Pikachu, để trở thành một Huấn luyện viên Pokémon hàng đầu khi bạn chiến đấu với các huấn luyện viên khác.",
       "release_date": "2018-11-16"
-    },
-    {
-      "id": "pokemon-legends-arceus",
-      "title_id": "",
-      "name": "pokemon legends arceus",
-      "genre": "Nhập vai",
-      "description": "The Pokémon Legends: Arceus game honors past Pokémon games’ core gameplay while infusing new action and RPG elements.",
-      "author": "",
-      "version": "1.6.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Pokemon-Legends-Arceus/Pokemon-Legends-Arceus__v1.6.1.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3d03.jpg",
-      "description_vi": "Trò chơi Pokémon Legends: Arceus tôn vinh lối chơi cốt lõi của các trò chơi Pokémon trước đây đồng thời bổ sung thêm các yếu tố hành động và nhập vai mới.",
-      "release_date": "2022-01-28"
     }
   ]
 }
