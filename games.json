@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "cuphead",
+      "title_id": "",
+      "name": "cuphead",
+      "genre": "Hành động",
+      "description": "Cuphead is a run-and-gun action game focused primarily on boss battles.",
+      "author": "",
+      "version": "unknown__0100A5C00D162000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Cuphead/Cuphead__vunknown__0100A5C00D162000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62ao.jpg",
+      "description_vi": "Cuphead là một trò chơi hành động bắn súng tập trung chủ yếu vào các trận đấu trùm.",
+      "release_date": "2017-09-29"
+    },
+    {
       "id": "cult-of-the-lamb",
       "title_id": "",
       "name": "cult of the lamb",
