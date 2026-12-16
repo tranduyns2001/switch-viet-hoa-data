@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "hentai-vs-evil",
+      "title_id": "",
+      "name": "hentai vs evil",
+      "genre": "Sinh tồn",
+      "description": "Sometimes a little zombie killing and demon slaying is all you need, but a dash of naughty flavor to spice things up certainly can’t hurt, right? In Hentai vs.",
+      "author": "",
+      "version": "unknown__0100267013F04000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Hentai-vs-Evil/Hentai-vs-Evil__vunknown__0100267013F04000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob6e1.jpg",
+      "description_vi": "Đôi khi chỉ cần tiêu diệt zombie và quỷ dữ là đủ, nhưng thêm chút gia vị \"hư hỏng\" để tăng thêm phần hấp dẫn chắc chắn cũng không hại gì, phải không? Trong Hentai vs.",
+      "release_date": "2021-05-27"
+    },
+    {
+      "id": "helltaker",
+      "title_id": "",
+      "name": "helltaker",
+      "genre": "",
+      "description": "You woke up one day with a dream. Harem full of demon girls. You've opened the portal in hopes of fulfilling your wildest desires.",
+      "author": "",
+      "version": "unknown__010048454C4C1000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Helltaker/Helltaker__vunknown__010048454C4C1000.rar",
+      "cover": "",
+      "description_vi": "Một ngày nọ, bạn tỉnh dậy với một giấc mơ. Một hậu cung toàn những cô gái quỷ. Bạn đã mở cánh cổng với hy vọng thực hiện được những ước muốn điên rồ nhất của mình.",
+      "release_date": "2020-05-11"
+    },
+    {
       "id": "hellblade-senua-s-sacrifice",
       "title_id": "",
       "name": "hellblade senua s sacrifice",
@@ -1262,34 +1290,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8d90.jpg",
       "description_vi": "Dragon Quest III HD-2D Remake là một tựa game nhập vai Nhật Bản (JRPG) theo lượt được hiện đại hóa, kể về hành trình của một người anh hùng nhằm đánh bại ác quỷ Baramos.",
       "release_date": "2024-11-14"
-    },
-    {
-      "id": "dragon-quest-treasures",
-      "title_id": "",
-      "name": "dragon quest treasures",
-      "genre": "Nhập vai",
-      "description": "Dragon Quest Treasures is an all-new RPG spinoff starring Erik and Mia from Dragon Quest XI.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/DRAGON-QUEST-TREASURES/DRAGON-QUEST-TREASURES__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc48.jpg",
-      "description_vi": "Dragon Quest Treasures là một game nhập vai (RPG) hoàn toàn mới, với nhân vật chính là Erik và Mia từ Dragon Quest XI.",
-      "release_date": "2022-12-09"
-    },
-    {
-      "id": "super-smash-bros-ultimate",
-      "title_id": "",
-      "name": "super smash bros ultimate",
-      "genre": "Hành động",
-      "description": "Super Smash Bros. Ultimate is a crossover fighting game for the Nintendo Switch and the fifth main entry in the series.",
-      "author": "",
-      "version": "13.0.3_dlc-v1900544",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Super-Smash-Bros-Ultimate/Super-Smash-Bros-Ultimate__v13.0.3_dlc-v1900544.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2255.jpg",
-      "description_vi": "Super Smash Bros. Ultimate là một trò chơi đối kháng kết hợp nhiều nhân vật dành cho Nintendo Switch và là phần chính thứ năm trong loạt game này.",
-      "release_date": "2018-12-07"
     }
   ]
 }
