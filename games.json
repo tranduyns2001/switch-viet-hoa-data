@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "sifu",
+      "title_id": "",
+      "name": "sifu",
+      "genre": "Hành động",
+      "description": "Sifu is a realistic third-person brawler with tight Kung Fu combat mechanics and cinematic martial arts action embarking you on a path for revenge.",
+      "author": "",
+      "version": "unknown__01007B5017A12000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Sifu/Sifu__vunknown__01007B5017A12000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4h5s.jpg",
+      "description_vi": "Sifu là một game đối kháng góc nhìn thứ ba chân thực với cơ chế chiến đấu Kung Fu mượt mà và những pha hành động võ thuật đậm chất điện ảnh, đưa bạn vào con đường báo thù.",
+      "release_date": "2022-02-08"
+    },
+    {
+      "id": "shin-megami-tensei-5",
+      "title_id": "",
+      "name": "shin megami tensei 5",
+      "genre": "Nhập vai",
+      "description": "Shin Megami Tensei V, the fifth numbered game of the Shin Megami Tensei series, is a role-playing video game set in modern-day Tokyo.",
+      "author": "",
+      "version": "unknown__010063B012DC6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Shin-Megami-Tensei-5/Shin-Megami-Tensei-5__vunknown__010063B012DC6000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39zk.jpg",
+      "description_vi": "Shin Megami Tensei V, phần game thứ năm trong series Shin Megami Tensei, là một trò chơi điện tử nhập vai lấy bối cảnh Tokyo hiện đại.",
+      "release_date": "2021-11-12"
+    },
+    {
       "id": "sherlock-holmes-the-awakened",
       "title_id": "",
       "name": "sherlock holmes the awakened",
