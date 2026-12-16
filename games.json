@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "nexomon-extinction",
+      "title_id": "",
+      "name": "nexomon extinction",
+      "genre": "Nhập vai",
+      "description": "Nexomon: Extinction is a return to classic monster catching games, complete with a brand new story, eccentric characters and over 300 unique Nexomon to trap and tame.",
+      "author": "",
+      "version": "unknown__01005A5011A44000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Nexomon-Extinction/Nexomon-Extinction__vunknown__01005A5011A44000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4eq6.jpg",
+      "description_vi": "Nexomon: Extinction là sự trở lại với dòng game bắt quái vật kinh điển, với cốt truyện hoàn toàn mới, các nhân vật độc đáo và hơn 300 Nexomon khác nhau để bắt và thuần hóa.",
+      "release_date": "2020-08-27"
+    },
+    {
       "id": "my-hero-one-s-justice-2",
       "title_id": "",
       "name": "my hero one s justice 2",
