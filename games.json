@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "remnant-from-the-ashes",
+      "title_id": "",
+      "name": "remnant from the ashes",
+      "genre": "Sinh tồn",
+      "description": "The world is in ruins. Only a remnant of mankind remains, hunted to near extinction by horrors from another world.",
+      "author": "",
+      "version": "unknown__010010F01418E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Remnant-From-The-Ashes/Remnant-From-The-Ashes__vunknown__010010F01418E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coct8j.jpg",
+      "description_vi": "Thế giới đang trong đống đổ nát. Chỉ còn lại một nhóm nhỏ nhân loại, bị những sinh vật kinh dị đến từ thế giới khác săn đuổi đến gần tuyệt chủng.",
+      "release_date": "2019-08-20"
+    },
+    {
       "id": "ravenous-devils",
       "title_id": "",
       "name": "ravenous devils",
@@ -1360,20 +1374,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
       "description_vi": "Grand Theft Auto V là một trò chơi thế giới mở rộng lớn lấy bối cảnh ở Los Santos, một đô thị trải dài ngập tràn ánh nắng đang vật lộn để tồn tại trong thời đại kinh tế bất ổn và truyền hình thực tế rẻ tiền.",
       "release_date": "2013-09-17"
-    },
-    {
-      "id": "arise-a-simple-story",
-      "title_id": "",
-      "name": "arise a simple story",
-      "genre": "Hành động",
-      "description": "Set out on an emotional journey through the bittersweet lives of two people where memories come alive and time bends to your will.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Arise-A-Simple-Story/Arise-A-Simple-Story__vunknown.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ekb.jpg",
-      "description_vi": "Hãy bắt đầu một hành trình đầy cảm xúc qua cuộc sống ngọt ngào xen lẫn cay đắng của hai con người, nơi những ký ức sống dậy và thời gian như uốn cong theo ý muốn của bạn.",
-      "release_date": "2019-12-03"
     }
   ]
 }
