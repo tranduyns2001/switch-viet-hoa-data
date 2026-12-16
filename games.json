@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "this-war-of-mine",
+      "title_id": "",
+      "name": "this war of mine",
+      "genre": "Sinh tồn",
+      "description": "This War of Mine: Final Cut contains all the updates and free expansions released so far and introduces not only a new scenario but also expands all scenarios with the locations known from Stories...",
+      "author": "",
+      "version": "unknown__0100A8700BC2A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/This-War-of-Mine/This-War-of-Mine__vunknown__0100A8700BC2A000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4uxk.jpg",
+      "description_vi": "This War of Mine: Final Cut bao gồm tất cả các bản cập nhật và bản mở rộng miễn phí đã phát hành cho đến nay, không chỉ giới thiệu một kịch bản mới mà còn mở rộng tất cả các kịch bản với các địa điểm đã biết từ Stories...",
+      "release_date": "2022-05-10"
+    },
+    {
       "id": "the-war-of-genesis-remnants-of-gray",
       "title_id": "",
       "name": "the war of genesis remnants of gray",
@@ -1360,20 +1374,6 @@
       "cover": "",
       "description_vi": "32 người chơi Máy chủ chuyên dụng Hơn 20 bản đồ 10 chế độ chơi Tùy chỉnh nhân vật và vũ khí Kỹ năng và mở khóa Ý tưởng: Bắn! Thưởng thức game bắn súng góc nhìn thứ nhất mà bạn không cần phải ngồi nhìn sơn khô.",
       "release_date": "2017-08-15"
-    },
-    {
-      "id": "evoland2",
-      "title_id": "",
-      "name": "evoland2",
-      "genre": "",
-      "description": "Evoland is a role-playing video game. It is the debut project by French development company Shiro Games.",
-      "author": "",
-      "version": "unknown__0100ED100B160000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Evoland2/Evoland2__vunknown__0100ED100B160000.rar",
-      "cover": "",
-      "description_vi": "Evoland là một trò chơi điện tử nhập vai. Đây là dự án đầu tay của công ty phát triển game Shiro Games đến từ Pháp.",
-      "release_date": "2013-04-04"
     }
   ]
 }
