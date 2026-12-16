@@ -1360,20 +1360,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1usv.jpg",
       "description_vi": "Sở hữu phiên bản Child of Light: Ultimate Edition với đầy đủ nội dung game cùng bảy gói mở rộng.",
       "release_date": "2015-06-09"
-    },
-    {
-      "id": "chained-echoes",
-      "title_id": "",
-      "name": "chained echoes",
-      "genre": "Nhập vai",
-      "description": "Take up your sword, channel your magic or board your Mech. Chained Echoes is a 16-bit SNES style RPG set in a fantasy world where dragons are as common as piloted mechanical suits.",
-      "author": "",
-      "version": "unknown__0100C510166F0000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Chained-Echoes/Chained-Echoes__vunknown__0100C510166F0000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co544u.jpg",
-      "description_vi": "Hãy vung kiếm, vận dụng phép thuật hoặc điều khiển cỗ máy chiến đấu của bạn. Chained Echoes là một game nhập vai 16-bit theo phong cách SNES lấy bối cảnh thế giới giả tưởng, nơi rồng phổ biến như những bộ giáp máy do người điều khiển.",
-      "release_date": "2022-12-08"
     }
   ]
 }
