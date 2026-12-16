@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "insomnis",
+      "title_id": "",
+      "name": "insomnis",
+      "genre": "Sinh tồn",
+      "description": "Insomnis is a first-person horror game focused on story, exploration and solving puzzles to advance through a terrifying atmosphere.",
+      "author": "",
+      "version": "unknown__01001CF0190C2000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Insomnis/Insomnis__vunknown__01001CF0190C2000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ejs.jpg",
+      "description_vi": "Insomnis là một trò chơi kinh dị góc nhìn thứ nhất tập trung vào cốt truyện, khám phá và giải câu đố để vượt qua một bầu không khí kinh hoàng.",
+      "release_date": "2021-10-29"
+    },
+    {
+      "id": "infinity-strash-dragon-quest-the-adventure-of-dai",
+      "title_id": "",
+      "name": "infinity strash dragon quest the adventure of dai",
+      "genre": "Nhập vai",
+      "description": "The memories of the Hero, in your hands! Experience the story of the legendary anime series, Dragon Quest The Adventure of Dai, in an exhilarating action role-playing game that combines stunning...",
+      "author": "",
+      "version": "unknown__01006FA018D40000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Infinity-Strash-DRAGON-QUEST-The-Adventure-of-Dai/Infinity-Strash-DRAGON-QUEST-The-Adventure-of-Dai__vunknown__01006FA018D40000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6m7z.jpg",
+      "description_vi": "Những ký ức về người anh hùng, nằm trong tay bạn! Trải nghiệm câu chuyện của loạt phim hoạt hình huyền thoại, Dragon Quest: The Adventure of Dai, trong một trò chơi nhập vai hành động đầy kịch tính, kết hợp giữa đồ họa tuyệt đẹp...",
+      "release_date": "2023-09-28"
+    },
+    {
       "id": "ikai",
       "title_id": "",
       "name": "ikai",
@@ -1247,20 +1275,6 @@
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Metro-Last-Light/Metro-Last-Light__vunknown.zip",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar10.jpg",
       "description_vi": "Metro: Last Light Redux là phiên bản hoàn chỉnh nhất của tựa game Metro: Last Light được giới phê bình đánh giá cao, được xây dựng lại trên phiên bản mới nhất và tốt nhất của công nghệ 4A Engine dành cho thế hệ máy chơi game tiếp theo.",
-      "release_date": "2014-08-26"
-    },
-    {
-      "id": "metro-2033",
-      "title_id": "",
-      "name": "metro 2033",
-      "genre": "Sinh tồn",
-      "description": "Metro 2033 Redux is the definitive version of the cult classic Metro 2033, rebuilt in the latest and greatest iteration of the 4A Engine for Next Gen.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Metro-2033/Metro-2033__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar0z.jpg",
-      "description_vi": "Metro 2033 Redux là phiên bản hoàn chỉnh nhất của tựa game kinh điển Metro 2033, được xây dựng lại trên phiên bản mới nhất và tốt nhất của công nghệ 4A Engine dành cho thế hệ máy chơi game tiếp theo.",
       "release_date": "2014-08-26"
     }
   ]
