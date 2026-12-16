@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "child-of-light",
+      "title_id": "",
+      "name": "child of light",
+      "genre": "Nhập vai",
+      "description": "Own the Child of Light: Ultimate Edition with the full game plus seven add-on content packs.",
+      "author": "",
+      "version": "unknown__01007D000AD8A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Child-Of-Light/Child-Of-Light__vunknown__01007D000AD8A000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1usv.jpg",
+      "description_vi": "Sở hữu phiên bản Child of Light: Ultimate Edition với đầy đủ nội dung game cùng bảy gói mở rộng.",
+      "release_date": "2015-06-09"
+    },
+    {
       "id": "chained-echoes",
       "title_id": "",
       "name": "chained echoes",
@@ -1248,34 +1262,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vmg.jpg",
       "description_vi": "Một cuộc phiêu lưu sử thi xuyên suốt vùng đất và bầu trời Hyrule đang chờ đón bạn trong The Legend of Zelda: Tears of the Kingdom dành cho Nintendo Switch.",
       "release_date": "2023-05-12"
-    },
-    {
-      "id": "splatoon-3",
-      "title_id": "",
-      "name": "splatoon 3",
-      "genre": "Hành động",
-      "description": "Enter the Splatlands, a sun-scorched desert inhabited by battle-hardened Inklings and Octolings. Splatsville, the city of chaos, is the adrenaline-fueled heart of this dusty wasteland.",
-      "author": "",
-      "version": "11.3.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/splatoon-3/splatoon-3__v11.3.0.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co59x3.jpg",
-      "description_vi": "Bước vào Splatlands, một sa mạc khô cằn đầy nắng gió, nơi sinh sống của những Inkling và Octoling dày dạn kinh nghiệm chiến đấu. Splatsville, thành phố hỗn loạn, là trái tim đầy năng lượng của vùng đất hoang bụi bặm này.",
-      "release_date": "2022-09-09"
-    },
-    {
-      "id": "zelda-link-awakening",
-      "title_id": "",
-      "name": "zelda link awakening",
-      "genre": "Phiêu lưu",
-      "description": "As Link, you awaken in a strange land away from Hyrule, where animals talk and monsters roam.",
-      "author": "",
-      "version": "1.0.0__v1.0.1",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/zelda-links-awakening/Zelda-Link-Awakening__v1.0.0__v1.0.1.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qve.jpg",
-      "description_vi": "Trong vai Link, bạn tỉnh dậy ở một vùng đất kỳ lạ cách xa Hyrule, nơi động vật biết nói và quái vật lang thang khắp nơi.",
-      "release_date": "2019-09-20"
     }
   ]
 }
