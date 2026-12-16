@@ -32,6 +32,20 @@
       "release_date": "2021-03-31"
     },
     {
+      "id": "ffr-full",
+      "title_id": "",
+      "name": "ffr full",
+      "genre": "",
+      "description": "32 Players Dedicated Servers 20+ Maps 10 Gametypes Character and Weapon customizations Skills and Unlocks Premise: Splat! Enjoy a first person shooter where you won't have to watch paint dry.",
+      "author": "",
+      "version": "unknown__0100606026F12000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/FFR-full/FFR-full__vunknown__0100606026F12000.7z.001",
+      "cover": "",
+      "description_vi": "32 người chơi Máy chủ chuyên dụng Hơn 20 bản đồ 10 chế độ chơi Tùy chỉnh nhân vật và vũ khí Kỹ năng và mở khóa Ý tưởng: Bắn! Thưởng thức game bắn súng góc nhìn thứ nhất mà bạn không cần phải ngồi nhìn sơn khô.",
+      "release_date": "2017-08-15"
+    },
+    {
       "id": "evoland2",
       "title_id": "",
       "name": "evoland2",
@@ -766,9 +780,9 @@
       "genre": "Nhập vai",
       "description": "Yakuza: Kiwami is an enhanced remake of the original Yakuza game for PlayStation 2, not just an HD port.",
       "author": "",
-      "version": "unknow",
+      "version": "new",
       "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Yakuza-Kiwami/Yakuza-Kiwami__vunknow.zip",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Yakuza-Kiwami/Yakuza-Kiwami__vnew.zip.001",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1qh.jpg",
       "description_vi": "Yakuza: Kiwami là phiên bản làm lại được nâng cấp của trò chơi Yakuza gốc trên PlayStation 2, chứ không chỉ đơn thuần là bản port HD.",
       "release_date": "2016-01-21"
@@ -808,9 +822,9 @@
       "genre": "Hành động",
       "description": "The next exciting entry in the STORM series, celebrating the 20th anniversary of Naruto's anime debut, releases 2023!",
       "author": "",
-      "version": "unknown_jb",
+      "version": "1.71_us",
       "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/NARUTO-X-BORUTO-Ultimate/NARUTO-X-BORUTO-Ultimate__vunknown_jb.rar",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/NARUTO-X-BORUTO-Ultimate/Naruto-X-Boruto-Ultimate__v1.71_us.zip",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jto.jpg",
       "description_vi": "Phần tiếp theo đầy hấp dẫn trong series STORM, kỷ niệm 20 năm ngày ra mắt anime Naruto, sẽ được phát hành vào năm 2023!",
       "release_date": "2023-11-16"
@@ -1248,48 +1262,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co213p.jpg",
       "description_vi": "Hãy bắt đầu cuộc đua với phiên bản hoàn chỉnh nhất của Mario Kart 8 và chơi mọi lúc, mọi nơi! Đua cùng bạn bè hoặc thách đấu họ trong chế độ chiến đấu được cải tiến trên các đường đua mới và cũ.",
       "release_date": "2017-04-28"
-    },
-    {
-      "id": "luigi-mansion-3",
-      "title_id": "",
-      "name": "luigi mansion 3",
-      "genre": "Phiêu lưu",
-      "description": "Luigi embarks on a dream vacation with Mario and friends upon receiving an invitation to a luxurious hotel.",
-      "author": "",
-      "version": "1.4.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Luigi-Mansion-3/Luigi-Mansion-3__v1.4.0.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co22a9.jpg",
-      "description_vi": "Luigi bắt đầu một kỳ nghỉ trong mơ cùng Mario và những người bạn sau khi nhận được lời mời đến một khách sạn sang trọng.",
-      "release_date": "2019-10-31"
-    },
-    {
-      "id": "luigi-mansion-2",
-      "title_id": "",
-      "name": "luigi mansion 2",
-      "genre": "Phiêu lưu",
-      "description": "A remaster of the 3DS game for Nintendo Switch. Luigi's Mansion: Dark Moon gives players multiple mansions to explore, a variety of puzzles to solve and new ghosts to capture.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Luigi-Mansion-2/Luigi-Mansion-2__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4g7.jpg",
-      "description_vi": "Phiên bản làm lại của trò chơi 3DS dành cho Nintendo Switch. Luigi's Mansion: Dark Moon mang đến cho người chơi nhiều dinh thự để khám phá, nhiều câu đố để giải và những hồn ma mới để bắt.",
-      "release_date": "2024-06-27"
-    },
-    {
-      "id": "little-kitty-big-city",
-      "title_id": "",
-      "name": "little kitty big city",
-      "genre": "Phiêu lưu",
-      "description": "You're a curious little kitty with a big personality, on an adventure to find your way back home.",
-      "author": "",
-      "version": "1.0.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Little-Kitty-Big-City/Little-Kitty-Big-City__v1.0.0.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6mbt.jpg",
-      "description_vi": "Bạn là một chú mèo con tò mò với cá tính mạnh mẽ, đang trên một cuộc phiêu lưu tìm đường về nhà.",
-      "release_date": "2024-05-09"
     }
   ]
 }
