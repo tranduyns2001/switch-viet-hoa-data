@@ -1615,17 +1615,17 @@
     },
     {
       "id": "ffr-full",
-      "title_id": "",
-      "name": "ffr full",
-      "genre": "",
-      "description": "32 Players Dedicated Servers 20+ Maps 10 Gametypes Character and Weapon customizations Skills and Unlocks Premise: Splat! Enjoy a first person shooter where you won't have to watch paint dry.",
+      "title_id": "0100606026F12000",
+      "name": "Final Fantasy Resonance",
+      "genre": "Nhập vai",
+      "description": "Return to the pixelart world of FINAL FANTASY, evolved from its classic roots.",
       "author": "",
       "version": "unknown__0100606026F12000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/FFR-full/FFR-full__vunknown__0100606026F12000.7z.001",
-      "cover": "",
-      "description_vi": "32 người chơi Máy chủ chuyên dụng Hơn 20 bản đồ 10 chế độ chơi Tùy chỉnh nhân vật và vũ khí Kỹ năng và mở khóa Ý tưởng: Bắn! Thưởng thức game bắn súng góc nhìn thứ nhất mà bạn không cần phải ngồi nhìn sơn khô.",
-      "release_date": "2017-08-15"
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7q4.jpg",
+      "description_vi": "Trở lại với thế giới đồ họa pixel của FINAL FANTASY, được phát triển từ những phiên bản kinh điển.",
+      "release_date": "2026-10-22"
     },
     {
       "id": "ff-xii",
@@ -2497,17 +2497,17 @@
     },
     {
       "id": "0100ba4026e94000",
-      "title_id": "",
-      "name": "0100BA4026E94000",
-      "genre": "",
-      "description": "Chưa có mô tả.",
+      "title_id": "0100BA4026E94000",
+      "name": "Castlevania: Belmont's Curse",
+      "genre": "Nhập vai",
+      "description": "1499. Paris is engulfed in flames as monstrous creatures suddenly emerge from the shadows.",
       "author": "LangMamMuoi",
       "version": "1.1.0",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/0100ba4026e94000/0100ba4026e94000__v1.1.0.zip",
-      "cover": "",
-      "description_vi": "Chưa có mô tả.",
-      "release_date": ""
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codded.jpg",
+      "description_vi": "Năm 1499. Paris chìm trong biển lửa khi những sinh vật quái dị bất ngờ xuất hiện từ bóng tối.",
+      "release_date": "2026-10-15"
     },
     {
       "id": "zengeon",
