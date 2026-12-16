@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "ponpu",
+      "title_id": "",
+      "name": "ponpu",
+      "genre": "Hành động",
+      "description": "Get ready to break some eggs in this frantic multiplayer party-game! Ponpu mixes classic gameplay with new crazy mechanics, all packaged in one of the coolest art-styles ever seen!",
+      "author": "",
+      "version": "unknown__010096B01179A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Ponpu/Ponpu__vunknown__010096B01179A000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25af.jpg",
+      "description_vi": "Hãy sẵn sàng đập vỡ trứng trong trò chơi tiệc tùng nhiều người chơi đầy sôi động này! Ponpu kết hợp lối chơi cổ điển với các cơ chế mới lạ và điên rồ, tất cả được gói gọn trong một phong cách đồ họa tuyệt vời nhất từ ​​trước đến nay!",
+      "release_date": "2020-11-29"
+    },
+    {
       "id": "phoenix-wright-ace-attorney-trilogy",
       "title_id": "",
       "name": "phoenix wright ace attorney trilogy",
