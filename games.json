@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "mega-man-11",
+      "title_id": "",
+      "name": "mega man 11",
+      "genre": "Hành động",
+      "description": "The classic series takes a leap forward in visual presentation in Mega Man 11 with a 2.5D design direction introducing beautiful, completely hand-drawn characters and environments.",
+      "author": "",
+      "version": "unknown__0100B0C0086B0000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mega-Man-11/Mega-Man-11__vunknown__0100B0C0086B0000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1zyu.jpg",
+      "description_vi": "Loạt game kinh điển này đã có một bước tiến vượt bậc về mặt hình ảnh trong Mega Man 11 với phong cách thiết kế 2.5D, giới thiệu những nhân vật và môi trường tuyệt đẹp, hoàn toàn được vẽ tay.",
+      "release_date": "2018-10-02"
+    },
+    {
       "id": "mark-of-the-ninja-remaster",
       "title_id": "",
       "name": "mark of the ninja remaster",
@@ -1304,20 +1318,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1qh.jpg",
       "description_vi": "Yakuza: Kiwami là phiên bản làm lại được nâng cấp của trò chơi Yakuza gốc trên PlayStation 2, chứ không chỉ đơn thuần là bản port HD.",
       "release_date": "2016-01-21"
-    },
-    {
-      "id": "xuan-yuan-sword-7",
-      "title_id": "",
-      "name": "xuan yuan sword 7",
-      "genre": "Nhập vai",
-      "description": "Xuan-Yuan Sword VII is an ARPG rooted in Chinese history and mythology. Players take on the role of Taishi Zhao, a calm and reliable swordsman who was accidentally involved in a tragic fate.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Xuan-Yuan-Sword-7/Xuan-Yuan-Sword-7__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2i5j.jpg",
-      "description_vi": "Xuan-Yuan Sword VII là một game nhập vai hành động (ARPG) lấy bối cảnh lịch sử và thần thoại Trung Quốc. Người chơi sẽ vào vai Taishi Zhao, một kiếm sĩ điềm tĩnh và đáng tin cậy, người vô tình vướng vào một số phận bi thảm.",
-      "release_date": "2020-10-28"
     }
   ]
 }
