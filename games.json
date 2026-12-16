@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "skul-the-hero-slayer",
+      "title_id": "",
+      "name": "skul the hero slayer",
+      "genre": "Hành động",
+      "description": "Skul: The Hero Slayer is an action-platformer that boasts rogue-like features such as everchanging and challenging maps. It will keep you on your toes, as you will never know what to expect.",
+      "author": "",
+      "version": "unknown__0100ACF013E9A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Skul-The-Hero-Slayer/Skul-The-Hero-Slayer__vunknown__0100ACF013E9A000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocq1l.jpg",
+      "description_vi": "Skul: The Hero Slayer là một game hành động platformer sở hữu các tính năng roguelike như bản đồ luôn thay đổi và đầy thử thách.",
+      "release_date": "2021-01-20"
+    },
+    {
+      "id": "silent-hope",
+      "title_id": "",
+      "name": "silent hope",
+      "genre": "Nhập vai",
+      "description": "Explore, fight, and produce items to grow stronger as seven distinct heroes in this silent world.",
+      "author": "",
+      "version": "unknown__010052001A096000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Silent-Hope/Silent-Hope__vunknown__010052001A096000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co73he.jpg",
+      "description_vi": "Khám phá, chiến đấu và chế tạo vật phẩm để trở nên mạnh mẽ hơn với bảy anh hùng khác nhau trong thế giới tĩnh lặng này.",
+      "release_date": "2023-09-28"
+    },
+    {
       "id": "sifu",
       "title_id": "",
       "name": "sifu",
@@ -1360,20 +1388,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2hp4.jpg",
       "description_vi": "Crash Bandicoot 4: It's About Time là trò chơi thứ tám trong loạt game Crash Bandicoot, mặc dù là trò chơi thứ tư theo thứ tự thời gian.",
       "release_date": "2020-10-02"
-    },
-    {
-      "id": "coffee-talk-2",
-      "title_id": "",
-      "name": "coffee talk 2",
-      "genre": "Mô phỏng",
-      "description": "Dust off your coffee machine and prepare your warmest smile to meet your customers again in the second episode of the much loved coffee brewing and heart-to-heart talking simulator; Coffee Talk...",
-      "author": "",
-      "version": "unknown__01004670193D6000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Coffee-Talk-2/Coffee-Talk-2__vunknown__01004670193D6000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4p7r.jpg",
-      "description_vi": "Hãy phủi bụi chiếc máy pha cà phê và chuẩn bị nụ cười ấm áp nhất để gặp lại khách hàng trong phần thứ hai của trò chơi mô phỏng pha cà phê và trò chuyện tâm sự được yêu thích; Coffee Talk...",
-      "release_date": "2023-04-20"
     }
   ]
 }
