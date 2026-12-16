@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "getsufumaden-undying-moon",
+      "title_id": "",
+      "name": "getsufumaden undying moon",
+      "genre": "Hành động",
+      "description": "GetsuFumaDen: Undying Moon combines intense roguelite hack-and-slash action with a stunning dark fantasy world, brought to life through the stroke of traditional Japanese art.",
+      "author": "",
+      "version": "unknown__010042A013DB8000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/GetsuFumaDen-Undying-Moon/GetsuFumaDen-Undying-Moon__vunknown__010042A013DB8000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2xvj.jpg",
+      "description_vi": "GetsuFumaDen: Undying Moon kết hợp lối chơi hành động chặt chém roguelite gay cấn với một thế giới giả tưởng đen tối tuyệt đẹp, được tái hiện sống động qua nét vẽ của nghệ thuật truyền thống Nhật Bản.",
+      "release_date": "2021-05-13"
+    },
+    {
+      "id": "gamedec-definitive-edition",
+      "title_id": "",
+      "name": "gamedec definitive edition",
+      "genre": "Nhập vai",
+      "description": "Gamedec is a single-player cyberpunk isometric RPG. You are a game detective, who solves crimes inside virtual worlds.",
+      "author": "",
+      "version": "unknown__01002A501869E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Gamedec-Definitive-Edition/Gamedec-Definitive-Edition__vunknown__01002A501869E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaw8r.jpg",
+      "description_vi": "Gamedec là một game nhập vai góc nhìn từ trên xuống theo phong cách cyberpunk dành cho người chơi đơn. Bạn vào vai một thám tử trong game, chuyên giải quyết các vụ án diễn ra trong thế giới ảo.",
+      "release_date": "2022-09-29"
+    },
+    {
       "id": "game-dev-tycoon",
       "title_id": "",
       "name": "game dev tycoon",
