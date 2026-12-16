@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "kingdom-come-deliverance",
+      "title_id": "",
+      "name": "kingdom come deliverance",
+      "genre": "Nhập vai",
+      "description": "Story-driven open-world RPG that immerses you in an epic adventure in the Holy Roman Empire.",
+      "author": "",
+      "version": "unknown__010021601C496000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Kingdom-Come-Deliverance/Kingdom-Come-Deliverance__vunknown__010021601C496000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4aqi.jpg",
+      "description_vi": "Game nhập vai thế giới mở theo cốt truyện, đưa bạn vào một cuộc phiêu lưu sử thi tại Đế chế La Mã Thần thánh.",
+      "release_date": "2018-02-13"
+    },
+    {
       "id": "kholat",
       "title_id": "",
       "name": "kholat",
@@ -1276,20 +1290,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4x7s.jpg",
       "description_vi": "Doraemon, Noby và những người bạn của họ đáp xuống một hành tinh xa lạ và quyết định giúp một người bạn mới thực hiện ước mơ của mình—bằng cách làm nông! Cày ruộng, thu hoạch mùa màng và chăm sóc động vật.",
       "release_date": "2022-11-01"
-    },
-    {
-      "id": "diablo-2",
-      "title_id": "",
-      "name": "diablo 2",
-      "genre": "Nhập vai",
-      "description": "Diablo II: Resurrected breathes new life into Blizzard Entertainment’s acclaimed ARPG and its expansion, Diablo II: Lord of Destruction, from beginning to end.",
-      "author": "",
-      "version": "uknown",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Diablo-2/Diablo-2__vuknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3gbk.jpg",
-      "description_vi": "Diablo II: Resurrected thổi luồng sinh khí mới vào tựa game nhập vai hành động (ARPG) nổi tiếng của Blizzard Entertainment và bản mở rộng Diablo II: Lord of Destruction, từ đầu đến cuối.",
-      "release_date": "2021-09-22"
     }
   ]
 }
