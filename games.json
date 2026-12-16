@@ -928,18 +928,18 @@
       "release_date": "2022-12-19"
     },
     {
-      "id": "mortal-kombat-1",
+      "id": "monster-hunter-stories-2-wings-of-ruin",
       "title_id": "",
-      "name": "mortal kombat 1",
-      "genre": "Hành động",
-      "description": "A new era has begun. It's In Our Blood. Discover a reborn Mortal Kombat Universe created by Fire God Liu Kang.",
+      "name": "monster hunter stories 2 wings of ruin",
+      "genre": "Nhập vai",
+      "description": "Monster Hunter Stories 2: Wings of Ruin offers both RPG and Monster Hunter fans a unique new experience with a rich storyline featuring charming characters, challenging quests and friendly encounters...",
       "author": "",
-      "version": "unknown__01006560184E6000",
+      "version": "unknown__0100E21011446000",
       "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mortal-Kombat-1/Mortal-Kombat-1__vunknown__01006560184E6000.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9b8f.jpg",
-      "description_vi": "Một kỷ nguyên mới đã bắt đầu. Nó nằm trong máu chúng ta. Khám phá vũ trụ Mortal Kombat tái sinh do Thần Lửa Lưu Khang tạo ra.",
-      "release_date": "2023-09-19"
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Monster-Hunter-Stories-2-Wings-of-Ruin/Monster-Hunter-Stories-2-Wings-of-Ruin__vunknown__0100E21011446000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobksk.jpg",
+      "description_vi": "Monster Hunter Stories 2: Wings of Ruin mang đến cho cả người hâm mộ game nhập vai và series Monster Hunter một trải nghiệm hoàn toàn mới lạ với cốt truyện phong phú, các nhân vật cuốn hút, nhiệm vụ đầy thử thách và những cuộc gặp gỡ thân...",
+      "release_date": "2021-07-09"
     },
     {
       "id": "monster-hunter-stories",
