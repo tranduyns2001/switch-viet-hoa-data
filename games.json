@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "crash-bandicoot-4-it-s-about-time",
+      "title_id": "",
+      "name": "crash bandicoot 4 it s about time",
+      "genre": "Hành động",
+      "description": "Crash Bandicoot 4: It's About Time is the eighth Crash Bandicoot series game, though the fourth chronologically.",
+      "author": "",
+      "version": "unknown__010073401175E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Crash-Bandicoot-4-It-s-About-Time/Crash-Bandicoot-4-It-s-About-Time__vunknown__010073401175E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2hp4.jpg",
+      "description_vi": "Crash Bandicoot 4: It's About Time là trò chơi thứ tám trong loạt game Crash Bandicoot, mặc dù là trò chơi thứ tư theo thứ tự thời gian.",
+      "release_date": "2020-10-02"
+    },
+    {
       "id": "coffee-talk-2",
       "title_id": "",
       "name": "coffee talk 2",
@@ -1248,20 +1262,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3p2d.jpg",
       "description_vi": "The Legend of Zelda: Breath of the Wild là trò chơi thế giới mở 3D đầu tiên trong loạt game Zelda.",
       "release_date": "2017-03-03"
-    },
-    {
-      "id": "dragon-ball-z-kakarot",
-      "title_id": "",
-      "name": "dragon ball z kakarot",
-      "genre": "Nhập vai",
-      "description": "Relive the story of Goku in Dragon Ball Z: Kakarot! Beyond the epic battles, experience life in the Dragon Ball Z world as you fight, fish, eat, and train with Goku.",
-      "author": "",
-      "version": "1.70",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/dragon-ball-z-kakarot/dragon-ball-z-kakarot__v1.70.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsi3.jpg",
-      "description_vi": "Sống lại câu chuyện của Goku trong Dragon Ball Z: Kakarot! Bên cạnh những trận chiến hoành tráng, hãy trải nghiệm cuộc sống trong thế giới Dragon Ball Z khi bạn chiến đấu, câu cá, ăn uống và luyện tập cùng Goku.",
-      "release_date": "2020-01-17"
     }
   ]
 }
