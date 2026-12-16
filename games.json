@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "celeste",
+      "title_id": "",
+      "name": "celeste",
+      "genre": "Hành động",
+      "description": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall.",
+      "author": "",
+      "version": "unknown__01002B30028F6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Celeste/Celeste__vunknown__01002B30028F6000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9dh.jpg",
+      "description_vi": "Hãy giúp Madeline vượt qua những nỗi ám ảnh nội tâm trên hành trình chinh phục đỉnh núi Celeste, trong tựa game platformer cực kỳ hấp dẫn đến từ những nhà phát triển của TowerFall.",
+      "release_date": "2018-01-25"
+    },
+    {
+      "id": "bright-memory-infinite-gold-edition",
+      "title_id": "",
+      "name": "bright memory infinite gold edition",
+      "genre": "Hành động",
+      "description": "Bright Memory: Infinite is an epic fusion of the FPS and action genres brought to you by indie developer FYQD-Studio.",
+      "author": "",
+      "version": "unknown__01001A9018560000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Bright-Memory-Infinite-Gold-Edition/Bright-Memory-Infinite-Gold-Edition__vunknown__01001A9018560000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bqj.jpg",
+      "description_vi": "Bright Memory: Infinite là sự kết hợp tuyệt vời giữa thể loại bắn súng góc nhìn thứ nhất (FPS) và hành động, được phát triển bởi nhà phát triển độc lập FYQD-Studio.",
+      "release_date": "2022-07-21"
+    },
+    {
       "id": "bloodstained",
       "title_id": "",
       "name": "bloodstained",
@@ -1248,20 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob683.jpg",
       "description_vi": "Hãy cùng tham gia các trò chơi thể thao trên Nintendo Switch Sports như Golf, Bóng đá, Bóng chuyền, Bowling, Quần vợt, Cầu lông và Chambara (đấu kiếm) bằng tay cầm Joy-Con!",
       "release_date": "2022-04-29"
-    },
-    {
-      "id": "monopoly",
-      "title_id": "",
-      "name": "monopoly",
-      "genre": "Mô phỏng",
-      "description": "Monopoly is back with a fresh look and an improved game experience. Buy, sell, trade properties, and grow your empire in this faithful adaptation of the game we all grew up with!",
-      "author": "",
-      "version": "1.0.5",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/monopoly/monopoly__v1.0.5.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coalqb.jpg",
-      "description_vi": "Trò chơi Monopoly đã trở lại với diện mạo mới và trải nghiệm chơi game được cải tiến.",
-      "release_date": "2024-09-26"
     }
   ]
 }
