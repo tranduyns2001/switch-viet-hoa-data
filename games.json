@@ -5,7 +5,7 @@
   "games": [
     {
       "id": "wallworld",
-      "title_id": "",
+      "title_id": "0100E4C01CE9E000",
       "name": "Wall World",
       "genre": "Nhập vai",
       "description": "Explore the mysterious Wall World on your giant robospider: mine for valuable resources, upgrade your equipment to fight off hordes of monsters, and discover exotic biomes in-between attacks.",
@@ -19,7 +19,7 @@
     },
     {
       "id": "trial-of-mana",
-      "title_id": "",
+      "title_id": "0100D7800E9E0000",
       "name": "trial of mana",
       "genre": "Nhập vai",
       "description": "Trials of Mana is a full high definition remake of the third entry in the Mana series, previously exclusively released in Japan in 1995 as Seiken Densetsu 3.",
@@ -33,7 +33,7 @@
     },
     {
       "id": "torchlight-2",
-      "title_id": "",
+      "title_id": "010090400D366000",
       "name": "torchlight 2",
       "genre": "Nhập vai",
       "description": "Torchlight II features randomly generated dungeons and numerous types of monsters to fight for loot.",
@@ -47,7 +47,7 @@
     },
     {
       "id": "titan-quest",
-      "title_id": "",
+      "title_id": "0100605008268000",
       "name": "titan quest",
       "genre": "Nhập vai",
       "description": "\"At long last, Titan Quest continues its epic journey through the world of antiquity.",
@@ -61,7 +61,7 @@
     },
     {
       "id": "time-loader",
-      "title_id": "",
+      "title_id": "0100BE4016674000",
       "name": "time loader",
       "genre": "Mô phỏng",
       "description": "Time Loader is a story-driven, physics-based puzzle platformer with a twist. At the helm of a small robot, you'll travel back to the 90s to prevent a tragic accident.",
@@ -75,7 +75,7 @@
     },
     {
       "id": "this-war-of-mine",
-      "title_id": "",
+      "title_id": "0100A8700BC2A000",
       "name": "this war of mine",
       "genre": "Sinh tồn",
       "description": "This War of Mine: Final Cut contains all the updates and free expansions released so far and introduces not only a new scenario but also expands all scenarios with the locations known from Stories...",
@@ -89,7 +89,7 @@
     },
     {
       "id": "the-war-of-genesis-remnants-of-gray",
-      "title_id": "",
+      "title_id": "0100276019E96000",
       "name": "the war of genesis remnants of gray",
       "genre": "Nhập vai",
       "description": "The War of Genesis: Remnants of Gray is a remake of the first and second games in the War of Genesis series.",
@@ -103,7 +103,7 @@
     },
     {
       "id": "the-vanishing-of-ethan-carter",
-      "title_id": "",
+      "title_id": "0100BCF00E970000",
       "name": "the vanishing of ethan carter",
       "genre": "Phiêu lưu",
       "description": "In The Vanishing of Ethan Carter, you play as Paul Prospero, an occult detective who receives a disturbing letter from Ethan Carter and realizes that the boy is in grave danger.",
@@ -117,7 +117,7 @@
     },
     {
       "id": "the-survivalists",
-      "title_id": "",
+      "title_id": "0100EF200DA60000",
       "name": "the survivalists",
       "genre": "Sinh tồn",
       "description": "A living world full of surprises, secrets and danger awaits in The Survivalists, an adventure-filled survival sandbox set in The Escapists universe.",
@@ -131,7 +131,7 @@
     },
     {
       "id": "the-mageseeker",
-      "title_id": "",
+      "title_id": "0100375019B2E000",
       "name": "the mageseeker",
       "genre": "Nhập vai",
       "description": "Developed by Digital Sun, creators of Moonlighter, The Mageseeker: A League of Legends Story is an action RPG that takes place in the League of Legends universe.",
@@ -145,7 +145,7 @@
     },
     {
       "id": "the-liar-princess-and-the-blind-prince",
-      "title_id": "",
+      "title_id": "010064B00B95C000",
       "name": "the liar princess and the blind prince",
       "genre": "Hành động",
       "description": "The Liar Princess and the Blind Prince follows the tale of two lonely hearts brought together through a mutal misunderstanding.",
@@ -159,7 +159,7 @@
     },
     {
       "id": "the-last-faith",
-      "title_id": "",
+      "title_id": "0100C69018E4A000",
       "name": "the last faith",
       "genre": "Nhập vai",
       "description": "The Last Faith is an exploration-based Metroidvania, action side-scrolling platformer with dark and gothic horror themes at its core.",
@@ -173,7 +173,7 @@
     },
     {
       "id": "the-great-ace-attorney-chronicles",
-      "title_id": "",
+      "title_id": "010036E00FB20000",
       "name": "the great ace attorney chronicles",
       "genre": "Phiêu lưu",
       "description": "This bundle is \"The Great Ace Attorney: Adventures\" and \"The Great Ace Attorney 2: Resolve\" in one package.",
@@ -187,7 +187,7 @@
     },
     {
       "id": "the-company-man",
-      "title_id": "",
+      "title_id": "010060E015FF2000",
       "name": "the company man",
       "genre": "Hành động",
       "description": "A 2D action-adventure where you can hit your crazy co-workers with a keyboard and shoot your evil bosses with emails. Survive the struggles of working life and fulfill your lifelong quest to be CEO!",
@@ -201,7 +201,7 @@
     },
     {
       "id": "the-coma-recut",
-      "title_id": "",
+      "title_id": "010033100691A000",
       "name": "the coma recut",
       "genre": "Sinh tồn",
       "description": "In this creepy Korean survival-horror you take the role of Youngho, a hapless student who finds himself trapped in the nightmarish halls of his high school.",
@@ -215,7 +215,7 @@
     },
     {
       "id": "sword-art-online-fatal-bullet",
-      "title_id": "",
+      "title_id": "01005DF00DC26000",
       "name": "sword art online fatal bullet",
       "genre": "Nhập vai",
       "description": "Sword Art Online: Fatal Bullet is a Third Person Shooter Role-Playing Game (TPSRPG), scheduled to be released on February 8, 2018 on the PlayStation 4, XBox One, as well as Personal Computers (PCs)...",
@@ -229,7 +229,7 @@
     },
     {
       "id": "super-mario-3d-world-bowsers-fury",
-      "title_id": "",
+      "title_id": "010028600EBDA000",
       "name": "super mario 3d world bowsers fury",
       "genre": "Hành động",
       "description": "The Super Mario 3D World + Bowser’s Fury game features the same lively co-op gameplay, creative levels and power-ups as the original game, but with added improvements.",
@@ -243,7 +243,7 @@
     },
     {
       "id": "subnautica-below-zero",
-      "title_id": "",
+      "title_id": "010014C011146000",
       "name": "subnautica below zero",
       "genre": "Sinh tồn",
       "description": "Dive into a freezing underwater adventure on an alien planet. Below Zero is set two years after the original Subnautica. Return to Planet 4546B to uncover the truth behind a deadly cover-up.",
@@ -257,7 +257,7 @@
     },
     {
       "id": "subnautica",
-      "title_id": "",
+      "title_id": "0100429011144000",
       "name": "subnautica",
       "genre": "Sinh tồn",
       "description": "Descend into the depths of an alien underwater world filled with wonder and peril.",
@@ -271,7 +271,7 @@
     },
     {
       "id": "storyteller",
-      "title_id": "",
+      "title_id": "010052A015FB4000",
       "name": "storyteller",
       "genre": "Mô phỏng",
       "description": "With Storyteller you are the one writing the stories! Start with a title, characters and settings and create your own twist on stories familiar and new.",
@@ -285,7 +285,7 @@
     },
     {
       "id": "stardew-valley",
-      "title_id": "",
+      "title_id": "0100E65002BB8000",
       "name": "stardew valley",
       "genre": "Nhập vai",
       "description": "Stardew Valley is an open-ended country-life RPG! You’ve inherited your grandfather’s old farm plot in Stardew Valley.",
@@ -299,7 +299,7 @@
     },
     {
       "id": "star-ocean-the-second-story-r-switch",
-      "title_id": "",
+      "title_id": "010065301A2E0000",
       "name": "Star Ocean: The Second Story R",
       "genre": "Nhập vai",
       "description": "Two worlds, one fateful encounter. In an endless sea of stars, at the edge of the universe, two people who live in different worlds go on a journey to save planet Expel.",
@@ -313,7 +313,7 @@
     },
     {
       "id": "souldiers",
-      "title_id": "",
+      "title_id": "0100439016FF6000",
       "name": "souldiers",
       "genre": "Nhập vai",
       "description": "Fight for your freedom in a sprawling fantasy world caught between the living and the fallen.",
@@ -327,7 +327,7 @@
     },
     {
       "id": "solar-ash",
-      "title_id": "",
+      "title_id": "010083501AB36000",
       "name": "solar ash",
       "genre": "Hành động",
       "description": "Journey through a surreal, vivid and highly stylized world filled with mystery, wild high-speed traversal, endearing characters, and massive enemy encounters. The Void beckons…",
@@ -341,7 +341,7 @@
     },
     {
       "id": "slay-the-spire",
-      "title_id": "",
+      "title_id": "010026300BA4A000",
       "name": "slay the spire",
       "genre": "Nhập vai",
       "description": "Slay the Spire is a single-player roguelike deck-building game.",
@@ -355,7 +355,7 @@
     },
     {
       "id": "skyrim",
-      "title_id": "",
+      "title_id": "01000A10041EA000",
       "name": "skyrim",
       "genre": "Nhập vai",
       "description": "Dragons, long lost to the passages of the Elder Scrolls, have returned and the future of Skyrim hangs in the balance.",
@@ -369,7 +369,7 @@
     },
     {
       "id": "skul-the-hero-slayer",
-      "title_id": "",
+      "title_id": "0100ACF013E9A000",
       "name": "skul the hero slayer",
       "genre": "Hành động",
       "description": "Skul: The Hero Slayer is an action-platformer that boasts rogue-like features such as everchanging and challenging maps. It will keep you on your toes, as you will never know what to expect.",
@@ -383,7 +383,7 @@
     },
     {
       "id": "silent-hope",
-      "title_id": "",
+      "title_id": "010052001A096000",
       "name": "silent hope",
       "genre": "Nhập vai",
       "description": "Explore, fight, and produce items to grow stronger as seven distinct heroes in this silent world.",
@@ -397,7 +397,7 @@
     },
     {
       "id": "sifu",
-      "title_id": "",
+      "title_id": "01007B5017A12000",
       "name": "sifu",
       "genre": "Hành động",
       "description": "Sifu is a realistic third-person brawler with tight Kung Fu combat mechanics and cinematic martial arts action embarking you on a path for revenge.",
@@ -411,7 +411,7 @@
     },
     {
       "id": "shin-megami-tensei-5",
-      "title_id": "",
+      "title_id": "010063B012DC6000",
       "name": "shin megami tensei 5",
       "genre": "Nhập vai",
       "description": "Shin Megami Tensei V, the fifth numbered game of the Shin Megami Tensei series, is a role-playing video game set in modern-day Tokyo.",
@@ -425,7 +425,7 @@
     },
     {
       "id": "sherlock-holmes-the-awakened",
-      "title_id": "",
+      "title_id": "0100CA800F9B2000",
       "name": "sherlock holmes the awakened",
       "genre": "Phiêu lưu",
       "description": "Experience a nerve-racking Lovecraftian adventure, rebuilt from the ground up with modern graphics and gameplay.",
@@ -439,7 +439,7 @@
     },
     {
       "id": "sea-of-stars",
-      "title_id": "",
+      "title_id": "01008C0016544000",
       "name": "sea of stars",
       "genre": "Nhập vai",
       "description": "Sea of Stars is a turn-based RPG inspired by the classics. Promising the Sabotage touch in every system, Sea of Stars aims to modernize the classic RPG in terms of turn-based combat, storytelling,...",
@@ -453,7 +453,7 @@
     },
     {
       "id": "sakuna-of-rice-and-ruin",
-      "title_id": "",
+      "title_id": "0100B1400E8FE000",
       "name": "sakuna of rice and ruin",
       "genre": "Nhập vai",
       "description": "In Sakuna: Of Rice and Ruin, players take on the role of Sakuna, a proud yet lonely harvest goddess who is banished to a dangerous island with a group of outcast humans.",
@@ -467,7 +467,7 @@
     },
     {
       "id": "sw-sword-and-fairy-inn-2",
-      "title_id": "",
+      "title_id": "0100B62019A82000",
       "name": "Sword and Fairy Inn 2",
       "genre": "Nhập vai",
       "description": "Sword & Fairy Inn 2 is a life simulation and management game that combines inn management with RPG-style progression.",
@@ -481,7 +481,7 @@
     },
     {
       "id": "rune-factory-4-special-eng",
-      "title_id": "",
+      "title_id": "010027100C79A000",
       "name": "Rune Factory 4 Special",
       "genre": "Nhập vai",
       "description": "Rune Factory 4 Special is an enhanced version of the original fantasy farming RPG, combining life simulation with dungeon exploration.",
@@ -495,7 +495,7 @@
     },
     {
       "id": "romance-of-the-three-kingdoms-xiv",
-      "title_id": "",
+      "title_id": "0100ED7012DB2000",
       "name": "romance of the three kingdoms xiv",
       "genre": "Mô phỏng",
       "description": "The Diplomacy and Strategy Expansion Pack for the series' latest title \"Romance of the Three Kingdoms XIV\" is available at last! An all new world of strategy awaits you.",
@@ -509,7 +509,7 @@
     },
     {
       "id": "resident-evil-revelations",
-      "title_id": "",
+      "title_id": "0100643002136000",
       "name": "resident evil revelations",
       "genre": "Sinh tồn",
       "description": "Resident Evil: Revelations is a remaster of the 3DS game with high quality HD visuals, enhanced lighting effects and an immersive sound experience.",
@@ -523,7 +523,7 @@
     },
     {
       "id": "resident-evil-6",
-      "title_id": "",
+      "title_id": "01002A000CD48000",
       "name": "resident evil 6",
       "genre": "Sinh tồn",
       "description": "Resident Evil 6 Remastered brings the original experience in high definition.",
@@ -537,7 +537,7 @@
     },
     {
       "id": "resident-evil-5-gold-edition",
-      "title_id": "",
+      "title_id": "010018100CD46000",
       "name": "Resident Evil 5",
       "genre": "Sinh tồn",
       "description": "The biohazard threat has not ended: Just when it seemed that the menace of Resident Evil had been destroyed, along comes a new terror to send shivers down players' spines.",
@@ -551,7 +551,7 @@
     },
     {
       "id": "resident-evil-0",
-      "title_id": "",
+      "title_id": "010097000BC10000",
       "name": "resident evil 0",
       "genre": "Sinh tồn",
       "description": "Be prepared to relive the first nightmare in Resident Evil 0, a remastered version of the popular prequel to the original Resident Evil game.",
@@ -565,7 +565,7 @@
     },
     {
       "id": "remnant-from-the-ashes",
-      "title_id": "",
+      "title_id": "010010F01418E000",
       "name": "remnant from the ashes",
       "genre": "Sinh tồn",
       "description": "The world is in ruins. Only a remnant of mankind remains, hunted to near extinction by horrors from another world.",
@@ -579,7 +579,7 @@
     },
     {
       "id": "ravenous-devils",
-      "title_id": "",
+      "title_id": "010013F017A3E000",
       "name": "ravenous devils",
       "genre": "Mô phỏng",
       "description": "An horror cooking simulator where you manage an evil family business. Improve your shops buying new tools and serve your customers.",
@@ -593,7 +593,7 @@
     },
     {
       "id": "raji",
-      "title_id": "",
+      "title_id": "010010B00DDA2000",
       "name": "raji",
       "genre": "Hành động",
       "description": "Raji: An Ancient Epic is an action-adventure game set in ancient India. A young girl named Raji has been chosen by the gods to stand against the demonic invasion of the human realm. Her destiny?",
@@ -607,21 +607,21 @@
     },
     {
       "id": "quy-coc-bat-hoang-1-05",
-      "title_id": "",
-      "name": "quy coc bat hoang 1 05",
-      "genre": "",
-      "description": "Chưa có mô tả.",
+      "title_id": "0100FB701C48C000",
+      "name": "Tale of Immortal",
+      "genre": "Nhập vai",
+      "description": "Tale of Immortal is an open-world sandbox based on Chinese mythology and cultivation.",
       "author": "",
       "version": "unknown__0100FB701C48C000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Quy-coc-bat-hoang-1-05/Quy-coc-bat-hoang-1-05__vunknown__0100FB701C48C000.zip",
-      "cover": "",
-      "description_vi": "Chưa có mô tả.",
-      "release_date": "2015-08-20"
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6amk.jpg",
+      "description_vi": "Tale of Immortal là một trò chơi thế giới mở dựa trên thần thoại và tu luyện Trung Quốc.",
+      "release_date": "2021-01-27"
     },
     {
       "id": "ponpu",
-      "title_id": "",
+      "title_id": "010096B01179A000",
       "name": "ponpu",
       "genre": "Hành động",
       "description": "Get ready to break some eggs in this frantic multiplayer party-game! Ponpu mixes classic gameplay with new crazy mechanics, all packaged in one of the coolest art-styles ever seen!",
@@ -635,7 +635,7 @@
     },
     {
       "id": "planet-of-lana",
-      "title_id": "",
+      "title_id": "01003AD01D316000",
       "name": "planet of lana",
       "genre": "Hành động",
       "description": "A young girl and her loyal friend embark on a rescue mission through a colorful world full of cold machines and unfamiliar creatures.",
@@ -649,7 +649,7 @@
     },
     {
       "id": "pikmin-4",
-      "title_id": "",
+      "title_id": "0100B7C00933A000",
       "name": "pikmin 4",
       "genre": "Phiêu lưu",
       "description": "Meet Pikmin, small, plantlike creatures you can grow, pluck, command, and overpower your enemies with!",
@@ -663,7 +663,7 @@
     },
     {
       "id": "phoenix-wright-ace-attorney-trilogy",
-      "title_id": "",
+      "title_id": "0100CB000A142000",
       "name": "phoenix wright ace attorney trilogy",
       "genre": "Mô phỏng",
       "description": "Defend the innocent and save the day! Courtroom hero Phoenix Wright lays down the law this Winter in the digital release of Phoenix Wright: Ace Attorney Trilogy.",
@@ -677,7 +677,7 @@
     },
     {
       "id": "paper-dolls-original",
-      "title_id": "",
+      "title_id": "010004500DE50000",
       "name": "paper dolls original",
       "genre": "Phiêu lưu",
       "description": "Paper Dolls Original is a first-person horror adventure game steeped in Eastern culture. You act a man who is separated from his daughter after a car accident.",
@@ -691,7 +691,7 @@
     },
     {
       "id": "outlast-2",
-      "title_id": "",
+      "title_id": "0100DE70085E8000",
       "name": "outlast 2",
       "genre": "Sinh tồn",
       "description": "Outlast 2 is the sequel to the acclaimed survival horror game Outlast.",
@@ -705,7 +705,7 @@
     },
     {
       "id": "outlast",
-      "title_id": "",
+      "title_id": "01008D4007A1E000",
       "name": "outlast",
       "genre": "Sinh tồn",
       "description": "Hell is an experiment you can't survive in Outlast, a first-person survival horror game developed by veterans of some of the biggest game franchises in history.",
@@ -719,7 +719,7 @@
     },
     {
       "id": "ori-and-the-will-of-the-wisps",
-      "title_id": "",
+      "title_id": "01008DD013200000",
       "name": "ori and the will of the wisps",
       "genre": "Hành động",
       "description": "Ori and the Will of the Wisps is a platform-adventure game that combines exploration, traversal, and combat within an interconnected world.",
@@ -733,7 +733,7 @@
     },
     {
       "id": "octopath-traveler",
-      "title_id": "",
+      "title_id": "010057D006492000",
       "name": "octopath traveler",
       "genre": "Nhập vai",
       "description": "A role-playing game from the Bravely Default team is being developed exclusively for the Nintendo Switch. They have brought a new world to life through a mix of CG, pixel art, and \"HD-2D\" visuals.",
@@ -747,7 +747,7 @@
     },
     {
       "id": "octopath-ii",
-      "title_id": "",
+      "title_id": "0100A3501946E000",
       "name": "octopath ii",
       "genre": "Nhập vai",
       "description": "This game is a brand-new entry in the Octopath Traveler series. It takes the series’ HD-2D graphics, a fusion of retro pixel art and 3DCG, to even greater heights.",
@@ -761,7 +761,7 @@
     },
     {
       "id": "oceanhorn-2",
-      "title_id": "",
+      "title_id": "01006CB010840000",
       "name": "oceanhorn 2",
       "genre": "Nhập vai",
       "description": "Oceanhorn 2: Knights of the Lost Realm, set a thousand years before the events of the first chapter, takes the player on a magical journey across the vast world of Gaia, brimming with mythology and...",
@@ -775,7 +775,7 @@
     },
     {
       "id": "oceanhorn",
-      "title_id": "",
+      "title_id": "01007D7001D0E000",
       "name": "oceanhorn",
       "genre": "Nhập vai",
       "description": "You wake up and find a letter from your father. He is gone… The only lead is his old notebook and a mysterious necklace. What happened?",
@@ -789,7 +789,7 @@
     },
     {
       "id": "nun-massacre",
-      "title_id": "",
+      "title_id": "010091E0170E2000",
       "name": "nun massacre",
       "genre": "Sinh tồn",
       "description": "A letter has arrived at your house under mysterious circumstances... your daughter has fallen ill at her boarding school. As you make a trip to pick her up, a storm blows in and the road is blocked.",
@@ -803,7 +803,7 @@
     },
     {
       "id": "northgard",
-      "title_id": "",
+      "title_id": "0100A9E00D97A000",
       "name": "northgard",
       "genre": "Sinh tồn",
       "description": "Northgard is a strategy game based on Norse mythology in which you control a clan of Vikings vying for the control of a mysterious newfound continent.",
@@ -817,21 +817,21 @@
     },
     {
       "id": "nierautomata",
-      "title_id": "",
+      "title_id": "010056B015FE8000",
       "name": "NieR:Automata",
-      "genre": "",
-      "description": "NieR: Automata is an action RPG, a sequel to Nier and a spin-off to the Drakenguard series.",
+      "genre": "Nhập vai",
+      "description": "NieR: Automata tells the story of androids 2B, 9S and A2 and their battle to reclaim the machine-driven dystopia overrun by powerful machines.",
       "author": "",
       "version": "unknown__010056B015FE8000__0100B8E016F76000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/NierAutomata/NierAutomata__vunknown__010056B015FE8000__0100B8E016F76000.rar",
-      "cover": "",
-      "description_vi": "NieR: Automata là một game nhập vai hành động, phần tiếp theo của Nier và là một game ngoại truyện của series Drakenguard.",
-      "release_date": "2017-03-17"
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5jbj.jpg",
+      "description_vi": "NieR: Automata kể câu chuyện về các người máy 2B, 9S và A2 cùng cuộc chiến giành lại thế giới loạn lạc do máy móc thống trị, bị xâm chiếm bởi những cỗ máy hùng mạnh.",
+      "release_date": "2022-10-06"
     },
     {
       "id": "nexomon-extinction",
-      "title_id": "",
+      "title_id": "01005A5011A44000",
       "name": "nexomon extinction",
       "genre": "Nhập vai",
       "description": "Nexomon: Extinction is a return to classic monster catching games, complete with a brand new story, eccentric characters and over 300 unique Nexomon to trap and tame.",
@@ -845,7 +845,7 @@
     },
     {
       "id": "natsumon-summer-vacation-in-the-20th-century",
-      "title_id": "",
+      "title_id": "0100A8401A0A8000",
       "name": "Natsumon: Summer Vacation in the 20th Century",
       "genre": "",
       "description": "Chưa có mô tả.",
@@ -859,7 +859,7 @@
     },
     {
       "id": "my-hero-one-s-justice-2",
-      "title_id": "",
+      "title_id": "01007E700DBF6000",
       "name": "my hero one s justice 2",
       "genre": "Hành động",
       "description": "My Hero One's Justice 2, the over-the-top follow-up to the smash hit 3D arena fighter My Hero One's Justice, makes its heroic debut!",
@@ -873,7 +873,7 @@
     },
     {
       "id": "my-friend-pedro",
-      "title_id": "",
+      "title_id": "010031200B94C000",
       "name": "my friend pedro",
       "genre": "Hành động",
       "description": "My Friend Pedro is a violent ballet about friendship, imagination, and one man’s struggle to obliterate anyone in his path at the behest of a sentient banana.",
@@ -887,7 +887,7 @@
     },
     {
       "id": "mortal-shell",
-      "title_id": "",
+      "title_id": "0100154019A7C000",
       "name": "mortal shell",
       "genre": "Nhập vai",
       "description": "For the first time, Mortal Shell: Complete Edition brings together all content updates and DLC into one formidable package.",
@@ -901,7 +901,7 @@
     },
     {
       "id": "mortal-kombat-1",
-      "title_id": "",
+      "title_id": "01006560184E6000",
       "name": "mortal kombat 1",
       "genre": "Hành động",
       "description": "A new era has begun. It's In Our Blood. Discover a reborn Mortal Kombat Universe created by Fire God Liu Kang.",
@@ -915,7 +915,7 @@
     },
     {
       "id": "monster-hunter-stories-2-wings-of-ruin",
-      "title_id": "",
+      "title_id": "0100E21011446000",
       "name": "monster hunter stories 2 wings of ruin",
       "genre": "Nhập vai",
       "description": "Monster Hunter Stories 2: Wings of Ruin offers both RPG and Monster Hunter fans a unique new experience with a rich storyline featuring charming characters, challenging quests and friendly encounters...",
@@ -929,7 +929,7 @@
     },
     {
       "id": "monster-hunter-stories",
-      "title_id": "",
+      "title_id": "010069301B1D4000",
       "name": "monster hunter stories",
       "genre": "Nhập vai",
       "description": "The first installment of the Monster Hunter Stories series is back and coming to Nintendo Switch, PC, and PlayStation 4!",
@@ -943,7 +943,7 @@
     },
     {
       "id": "monster-hunter-rise",
-      "title_id": "",
+      "title_id": "0100B04011742000",
       "name": "monster hunter rise",
       "genre": "Sinh tồn",
       "description": "Rise to the challenge and join the hunt! In Monster Hunter Rise, the latest installment in the award-winning and top-selling Monster Hunter series, you’ll become a hunter, explore brand new maps and...",
@@ -957,7 +957,7 @@
     },
     {
       "id": "minecraft",
-      "title_id": "",
+      "title_id": "0100D71004694000",
       "name": "minecraft",
       "genre": "Sinh tồn",
       "description": "Minecraft focuses on allowing the player to explore, interact with, and modify a dynamically-generated map made of one-cubic-meter-sized blocks.",
@@ -971,7 +971,7 @@
     },
     {
       "id": "metallic-child",
-      "title_id": "",
+      "title_id": "01009DE014D6E000",
       "name": "metallic child",
       "genre": "Nhập vai",
       "description": "“Grab, hurl, and eliminate” Rogue-lite Core-Action!! A large-scale rebellion erupts within the spacecraft “Life Stream.” With the help of you, Rona, an android known as “Metallic Child,” stands up...",
@@ -985,7 +985,7 @@
     },
     {
       "id": "mega-man-11",
-      "title_id": "",
+      "title_id": "0100B0C0086B0000",
       "name": "mega man 11",
       "genre": "Hành động",
       "description": "The classic series takes a leap forward in visual presentation in Mega Man 11 with a 2.5D design direction introducing beautiful, completely hand-drawn characters and environments.",
@@ -999,7 +999,7 @@
     },
     {
       "id": "mark-of-the-ninja-remaster",
-      "title_id": "",
+      "title_id": "01009A700A538000",
       "name": "mark of the ninja remaster",
       "genre": "Hành động",
       "description": "In Mark of the Ninja, you'll know what it is to truly be a ninja. You must be silent, agile and clever to outwit your opponents in a world of gorgeous scenery and flowing animation.",
@@ -1013,7 +1013,7 @@
     },
     {
       "id": "lovechoice",
-      "title_id": "",
+      "title_id": "0100807015FF4000",
       "name": "lovechoice",
       "genre": "Nhập vai",
       "description": "Do you know what love is? This game is trying to give our answer. This game encourages people to have a sensitive and gentle heart. Enjoy!",
@@ -1027,7 +1027,7 @@
     },
     {
       "id": "lost-ember",
-      "title_id": "",
+      "title_id": "0100E3400F242000",
       "name": "lost ember",
       "genre": "Phiêu lưu",
       "description": "Explore the remains of a fallen world from fascinating perspectives! Slip into the role of different animals to uncover the fate of an ancient world.",
@@ -1041,7 +1041,7 @@
     },
     {
       "id": "livealive",
-      "title_id": "",
+      "title_id": "0100CF801776C000",
       "name": "Live A Live",
       "genre": "Nhập vai",
       "description": "Previously unreleased outside of Japan, the RPG game Live a Live is releasing on the Nintendo Switch system in the HD-2D style!",
@@ -1055,7 +1055,7 @@
     },
     {
       "id": "little-nightmares-2",
-      "title_id": "",
+      "title_id": "010097100EDD6000",
       "name": "little nightmares 2",
       "genre": "Hành động",
       "description": "Little Nightmares II is a puzzle-platformer and survival horror game in which players control Mono, a young boy navigating a nightmarish world warped by the transmission of a distant Signal Tower.",
@@ -1069,7 +1069,7 @@
     },
     {
       "id": "little-nightmares-1",
-      "title_id": "",
+      "title_id": "01002FC00412C000",
       "name": "little nightmares 1",
       "genre": "Sinh tồn",
       "description": "This collection of two Little Nightmares games will introduce you to a lovely, frightening and iconic puzzle-platformer series, starting with the original from 2017.",
@@ -1083,7 +1083,7 @@
     },
     {
       "id": "life-is-strange-true-colors",
-      "title_id": "",
+      "title_id": "0100500012AB4000",
       "name": "life is strange true colors",
       "genre": "Phiêu lưu",
       "description": "Life Is Strange is a series of award-winning and critically-acclaimed narrative adventure games.",
@@ -1097,7 +1097,7 @@
     },
     {
       "id": "life-is-strange-before-the-storm-remastered",
-      "title_id": "",
+      "title_id": "010008501186E000",
       "name": "life is strange before the storm remastered",
       "genre": "Phiêu lưu",
       "description": "Life Is Strange: Before the Storm returns with remastered visuals across characters & environments.",
@@ -1111,7 +1111,7 @@
     },
     {
       "id": "life-is-strange-2",
-      "title_id": "",
+      "title_id": "0100FD101186C000",
       "name": "life is strange 2",
       "genre": "Phiêu lưu",
       "description": "Life Is Strange 2 is an episodic adventure game played from a third-person perspective.",
@@ -1125,7 +1125,7 @@
     },
     {
       "id": "life-is-strange-remastered",
-      "title_id": "",
+      "title_id": "0100DC301186A000",
       "name": "life is strange remastered",
       "genre": "Nhập vai",
       "description": "Experience the BAFTA award-winning story of Life Is Strange now beautifully remastered with enhanced visuals and vastly improved animation using mocap technology.",
@@ -1139,7 +1139,7 @@
     },
     {
       "id": "layers-of-fear-legacy",
-      "title_id": "",
+      "title_id": "0100BF5006A7C000",
       "name": "layers of fear legacy",
       "genre": "Phiêu lưu",
       "description": "A port of Layers of Fear for the Nintendo Switch.",
@@ -1153,7 +1153,7 @@
     },
     {
       "id": "lateshift",
-      "title_id": "",
+      "title_id": "0100055007B86000",
       "name": "Late Shift",
       "genre": "Phiêu lưu",
       "description": "Late Shift is a high stakes FMV crime thriller. After being forced into the robbery of a lucrative auction house, mathematics student Matt is left proving his innocence in the brutal London heist.",
@@ -1167,7 +1167,7 @@
     },
     {
       "id": "la-noire",
-      "title_id": "",
+      "title_id": "0100830004FB6000",
       "name": "la noire",
       "genre": "Hành động",
       "description": "L.A. Noire for PlayStation 4 and Xbox One delivers the complete original game and all additional downloadable content with a range of technical enhancements for greater visual fidelity and...",
@@ -1181,7 +1181,7 @@
     },
     {
       "id": "kingdom-come-deliverance",
-      "title_id": "",
+      "title_id": "010021601C496000",
       "name": "kingdom come deliverance",
       "genre": "Nhập vai",
       "description": "Story-driven open-world RPG that immerses you in an epic adventure in the Holy Roman Empire.",
@@ -1195,7 +1195,7 @@
     },
     {
       "id": "kholat",
-      "title_id": "",
+      "title_id": "0100F680116A2000",
       "name": "kholat",
       "genre": "Sinh tồn",
       "description": "Kholat is a game developed by independent studio IMGN.PRO, inspired by true events known as the \"Dyatlov Pass Incident\".",
@@ -1209,7 +1209,7 @@
     },
     {
       "id": "kamen-rider-memory-of-heroez",
-      "title_id": "",
+      "title_id": "0100A9801180E000",
       "name": "kamen rider memory of heroez",
       "genre": "Nhập vai",
       "description": "Kamen Rider: Memory of Heroez is a much more evolved Kamen Rider experience than previous console titles.",
@@ -1237,7 +1237,7 @@
     },
     {
       "id": "jotun-valhalla-edition",
-      "title_id": "",
+      "title_id": "0100340009736000",
       "name": "jotun valhalla edition",
       "genre": "Phiêu lưu",
       "description": "Jotun is a hand-drawn action-exploration game set in Norse mythology. In Jotun, you play Thora, a Norse warrior who has died an inglorious death and must prove herself to the Gods to enter Valhalla.",
@@ -1251,7 +1251,7 @@
     },
     {
       "id": "jitsu-squad",
-      "title_id": "",
+      "title_id": "0100A0701949E000",
       "name": "jitsu squad",
       "genre": "Hành động",
       "description": "4 Player Co-op Beat 'Em Up that's all about insanly fast paced action with colour 2D graphics.",
@@ -1265,7 +1265,7 @@
     },
     {
       "id": "jump-force",
-      "title_id": "",
+      "title_id": "0100183010F12000",
       "name": "jump force",
       "genre": "Hành động",
       "description": "For the first time ever, the most famous Manga heroes are thrown into a whole new battleground: our world.",
@@ -1279,7 +1279,7 @@
     },
     {
       "id": "it-takes-two",
-      "title_id": "",
+      "title_id": "010092A0172E4000",
       "name": "it takes two",
       "genre": "Hành động",
       "description": "It Takes Two is a cooperative action-adventure game designed exclusively for two players, playable in local split-screen or online.",
@@ -1293,7 +1293,7 @@
     },
     {
       "id": "insomnis",
-      "title_id": "",
+      "title_id": "01001CF0190C2000",
       "name": "insomnis",
       "genre": "Sinh tồn",
       "description": "Insomnis is a first-person horror game focused on story, exploration and solving puzzles to advance through a terrifying atmosphere.",
@@ -1307,7 +1307,7 @@
     },
     {
       "id": "infinity-strash-dragon-quest-the-adventure-of-dai",
-      "title_id": "",
+      "title_id": "01006FA018D40000",
       "name": "infinity strash dragon quest the adventure of dai",
       "genre": "Nhập vai",
       "description": "The memories of the Hero, in your hands! Experience the story of the legendary anime series, Dragon Quest The Adventure of Dai, in an exhilarating action role-playing game that combines stunning...",
@@ -1321,7 +1321,7 @@
     },
     {
       "id": "ikai",
-      "title_id": "",
+      "title_id": "0100D070158D4000",
       "name": "ikai",
       "genre": "Khác",
       "description": "Fear and anxiety prevail after the darkest tales from Japanese folklore come to life in this first-person psychological horror game.",
@@ -1335,7 +1335,7 @@
     },
     {
       "id": "i-am-the-hero",
-      "title_id": "",
+      "title_id": "0100019006F4E000",
       "name": "i am the hero",
       "genre": "Nhập vai",
       "description": "I Am The Hero is a pixel art, beat 'em up, fighting game that tells the story of a \"Hero\" with a glorious but mysterious past.",
@@ -1349,7 +1349,7 @@
     },
     {
       "id": "hogwarts-legacy",
-      "title_id": "",
+      "title_id": "0100F7E00C70E000",
       "name": "hogwarts legacy",
       "genre": "Nhập vai",
       "description": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books.",
@@ -1363,7 +1363,7 @@
     },
     {
       "id": "hentai-vs-evil",
-      "title_id": "",
+      "title_id": "0100267013F04000",
       "name": "hentai vs evil",
       "genre": "Sinh tồn",
       "description": "Sometimes a little zombie killing and demon slaying is all you need, but a dash of naughty flavor to spice things up certainly can’t hurt, right? In Hentai vs.",
@@ -1377,21 +1377,21 @@
     },
     {
       "id": "helltaker",
-      "title_id": "",
+      "title_id": "010048454C4C1000",
       "name": "Helltaker",
-      "genre": "",
-      "description": "You woke up one day with a dream. Harem full of demon girls. You've opened the portal in hopes of fulfilling your wildest desires.",
+      "genre": "Phiêu lưu",
+      "description": "Helltaker is a short game about sharply dressed demon girls.",
       "author": "",
       "version": "unknown__010048454C4C1000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Helltaker/Helltaker__vunknown__010048454C4C1000.rar",
-      "cover": "",
-      "description_vi": "Một ngày nọ, bạn tỉnh dậy với một giấc mơ. Một hậu cung toàn những cô gái quỷ. Bạn đã mở cánh cổng với hy vọng thực hiện được những ước muốn điên rồ nhất của mình.",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co279z.jpg",
+      "description_vi": "Helltaker là một trò chơi ngắn về những cô gái quỷ ăn mặc sành điệu.",
       "release_date": "2020-05-11"
     },
     {
       "id": "hellblade-senua-s-sacrifice",
-      "title_id": "",
+      "title_id": "010044500CF8E000",
       "name": "hellblade senua s sacrifice",
       "genre": "Mô phỏng",
       "description": "Hellblade: Senua's Sacrifice is a single-player action-adventure game set in a dark fantasy world inspired by Norse mythology and Celtic culture.",
@@ -1405,7 +1405,7 @@
     },
     {
       "id": "green-hell",
-      "title_id": "",
+      "title_id": "0100453012FEA000",
       "name": "green hell",
       "genre": "Sinh tồn",
       "description": "Green Hell is a sweltering struggle for survival in the Amazonian rainforest.",
@@ -1419,7 +1419,7 @@
     },
     {
       "id": "grand-theft-auto-vice-city",
-      "title_id": "",
+      "title_id": "0100182014022000",
       "name": "grand theft auto vice city",
       "genre": "Hành động",
       "description": "Welcome to the 1980s. Experience Tommy Vercetti’s tale of betrayal and revenge in the neon-soaked tropical sprawl of Vice City, a town brimming with excess, ready to be taken over, your way.",
@@ -1433,7 +1433,7 @@
     },
     {
       "id": "grand-theft-auto-san-andreas",
-      "title_id": "",
+      "title_id": "010065A014024000",
       "name": "grand theft auto san andreas",
       "genre": "Hành động",
       "description": "It's the early '90s. After a couple of cops frame him for homicide, Carl \"CJ\" Johnson is forced on a journey that takes him across the entire state of San Andreas, to save his family and to take...",
@@ -1447,7 +1447,7 @@
     },
     {
       "id": "grand-theft-auto-3",
-      "title_id": "",
+      "title_id": "0100C3C012718000",
       "name": "grand theft auto 3",
       "genre": "Hành động",
       "description": "It all starts in Liberty City. With revolutionary freedom to go anywhere and jack anyone, Grand Theft Auto III puts the center of the criminal underworld at your fingertips, if you have enough guts...",
@@ -1461,7 +1461,7 @@
     },
     {
       "id": "ghostrunner",
-      "title_id": "",
+      "title_id": "010090F012916000",
       "name": "ghostrunner",
       "genre": "Hành động",
       "description": "Ascend humanity’s last remaining shelter, a great tower-city. The tower is torn by violence, poverty and chaos.",
@@ -1475,7 +1475,7 @@
     },
     {
       "id": "getsufumaden-undying-moon",
-      "title_id": "",
+      "title_id": "010042A013DB8000",
       "name": "getsufumaden undying moon",
       "genre": "Hành động",
       "description": "GetsuFumaDen: Undying Moon combines intense roguelite hack-and-slash action with a stunning dark fantasy world, brought to life through the stroke of traditional Japanese art.",
@@ -1489,7 +1489,7 @@
     },
     {
       "id": "gamedec-definitive-edition",
-      "title_id": "",
+      "title_id": "01002A501869E000",
       "name": "gamedec definitive edition",
       "genre": "Nhập vai",
       "description": "Gamedec is a single-player cyberpunk isometric RPG. You are a game detective, who solves crimes inside virtual worlds.",
@@ -1503,7 +1503,7 @@
     },
     {
       "id": "game-dev-tycoon",
-      "title_id": "",
+      "title_id": "0100E95010F6A000",
       "name": "game dev tycoon",
       "genre": "Mô phỏng",
       "description": "In Game Dev Tycoon you replay the history of the gaming industry by starting your own video game development company in the 80s. Create best selling games.",
@@ -1517,7 +1517,7 @@
     },
     {
       "id": "flynn-son-of-crimson",
-      "title_id": "",
+      "title_id": "01005F2014B80000",
       "name": "flynn son of crimson",
       "genre": "Nhập vai",
       "description": "Traverse a beautifully hand crafted world and unearth the mysteries of a dark past in this fast paced 2D action platformer with metroidvania elements.",
@@ -1531,7 +1531,7 @@
     },
     {
       "id": "final-fantasy-viii",
-      "title_id": "",
+      "title_id": "01008B900DC0A000",
       "name": "final fantasy viii",
       "genre": "Nhập vai",
       "description": "Final Fantasy VIII Remastered features upgraded character models, enhanced Guardian Forces and improved visual effects while preserving the original game’s story and pre-rendered backgrounds.",
@@ -1545,7 +1545,7 @@
     },
     {
       "id": "final-fantasy-ix",
-      "title_id": "",
+      "title_id": "0100000000000039",
       "name": "final fantasy ix",
       "genre": "Nhập vai",
       "description": "The console version of Final Fantasy IX brings enhanced character models, updated UI and fully remastered cutscenes.",
@@ -1559,7 +1559,7 @@
     },
     {
       "id": "final-fantasy-ii",
-      "title_id": "",
+      "title_id": "01006B7014156000",
       "name": "final fantasy ii",
       "genre": "Nhập vai",
       "description": "The original Final Fantasy II comes to life with completely new graphics and audio! A remodeled 2D take on the second game in the world-renowned Final Fantasy series!",
@@ -1573,21 +1573,21 @@
     },
     {
       "id": "final-fantasy-i-remastered",
-      "title_id": "",
-      "name": "Final Fantasy Pixel Remaster",
+      "title_id": "01000EA014150000",
+      "name": "final fantasy i remastered",
       "genre": "Nhập vai",
-      "description": "The Final Fantasy: Pixel Remaster series will comprise FINAL FANTASY I through FINAL FANTASY VI, with each game releasing individually.",
+      "description": "Coming in 2019, FINAL FANTASY VIII Remastered marks the 20th Anniversary of its original release with a new visual refresh and brings the game’s beloved story to PS4.",
       "author": "",
       "version": "unknown__01000EA014150000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Final-Fantasy-I-Remastered/Final-Fantasy-I-Remastered__vunknown__01000EA014150000.rar",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6nzk.jpg",
-      "description_vi": "Loạt game Final Fantasy: Pixel Remaster sẽ bao gồm các phần từ FINAL FANTASY I đến FINAL FANTASY VI, mỗi phần sẽ được phát hành riêng lẻ.",
-      "release_date": "2021-07-28"
+      "description_vi": "Ra mắt vào năm 2019, FINAL FANTASY VIII Remastered đánh dấu kỷ niệm 20 năm ngày phát hành phiên bản gốc với đồ họa được làm mới và mang câu chuyện được yêu thích của trò chơi lên PS4.",
+      "release_date": "2019-09-02"
     },
     {
       "id": "fatal-frame-maiden-of-black-water",
-      "title_id": "",
+      "title_id": "0100BEB015604000",
       "name": "fatal frame maiden of black water",
       "genre": "Sinh tồn",
       "description": "Experience all of the horror from the original FATAL FRAME: Maiden of Black Water with new remastered visuals, new costumes and photo mode features.",
@@ -1601,17 +1601,17 @@
     },
     {
       "id": "faefarm",
-      "title_id": "",
-      "name": "FaeFarm",
-      "genre": "",
-      "description": "Catfarm: The game where you farm cats. Explore the cat universe, farm cats, visit new heights and dimensions. A small background game with pleasing music made by me.",
+      "title_id": "010073F0189B6000",
+      "name": "Fae Farm",
+      "genre": "Nhập vai",
+      "description": "Escape to the fairytale life of your dreams in Fae Farm, a cozy farm-sim RPG for 1-4 players.",
       "author": "",
       "version": "unknown__010073F0189B6000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/FaeFarm/FaeFarm__vunknown__010073F0189B6000.rar",
-      "cover": "",
-      "description_vi": "Catfarm: Trò chơi nơi bạn nuôi mèo. Khám phá thế giới loài mèo, chăm sóc mèo, chinh phục những tầm cao và chiều không gian mới. Một trò chơi nhỏ nền với nhạc nền dễ chịu do tôi sáng tác.",
-      "release_date": "2021-03-31"
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6qig.jpg",
+      "description_vi": "Hãy đắm mình vào cuộc sống cổ tích trong mơ của bạn với Fae Farm, một game nhập vai mô phỏng nông trại ấm cúng dành cho 1-4 người chơi.",
+      "release_date": "2023-09-08"
     },
     {
       "id": "ffr-full",
@@ -1629,21 +1629,21 @@
     },
     {
       "id": "ff-xii",
-      "title_id": "",
-      "name": "Final Fantasy XII: The Zodiac Age",
+      "title_id": "0100EB100AB42000",
+      "name": "ff xii",
       "genre": "Nhập vai",
-      "description": "\"FINAL FANTASY XII THE ZODIAC AGE improves upon the 2006 classic FINAL FANTASY XII, now more beautiful and easier to play than ever.",
+      "description": "Try out state-of-the-art robot technology you'll never be able to afford in real life!",
       "author": "",
       "version": "unknown__0100EB100AB42000",
       "status": "CO PATCH",
       "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/FF-XII/FF-XII__vunknown__0100EB100AB42000.zip",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2g6o.jpg",
-      "description_vi": "\"FINAL FANTASY XII THE ZODIAC AGE là phiên bản nâng cấp của FINAL FANTASY XII kinh điển năm 2006, nay đẹp mắt hơn và dễ chơi hơn bao giờ hết.\"",
-      "release_date": "2017-07-11"
+      "description_vi": "Hãy trải nghiệm công nghệ robot hiện đại mà bạn sẽ không bao giờ có đủ khả năng mua được ngoài đời thực!",
+      "release_date": "2016-01-23"
     },
     {
       "id": "evoland2",
-      "title_id": "",
+      "title_id": "0100ED100B160000",
       "name": "Evoland 2",
       "genre": "Nhập vai",
       "description": "Evoland 2 is the spiritual successor to the original Evoland with its graphics style changing as you travel through time and its gameplay evolving as you move along the storyline.",
@@ -1657,7 +1657,7 @@
     },
     {
       "id": "everdream-valley",
-      "title_id": "",
+      "title_id": "0100B9801AA3C000",
       "name": "everdream valley",
       "genre": "Nhập vai",
       "description": "A farming adventure with a dash of magic. By day, restore your quaint homestead into a summer paradise. Raise crops, care for animals and rebuild to your heart's content.",
@@ -1671,7 +1671,7 @@
     },
     {
       "id": "europa",
-      "title_id": "",
+      "title_id": "0100C8E01DD16000",
       "name": "europa",
       "genre": "Hành động",
       "description": "On the moon Europa, a lush terraformed paradise in Jupiter’s shadow, an android named Zee sets out in search of answers.",
@@ -1685,7 +1685,7 @@
     },
     {
       "id": "ender-lilies-switch",
-      "title_id": "",
+      "title_id": "0100CCF012E9A000",
       "name": "Ender Lilies: Quietus of the Knights",
       "genre": "Nhập vai",
       "description": "Ender Lilies is a dark fantasy 2D Action RPG about unraveling the mysteries of a nation destroyed by a cataclysmic event.",
@@ -1699,7 +1699,7 @@
     },
     {
       "id": "empire-of-angels-iv",
-      "title_id": "",
+      "title_id": "0100D1A01460A000",
       "name": "empire of angels iv",
       "genre": "Nhập vai",
       "description": "Sequel of Empire of Angels III, released on Windows, steam iOS, and Android devices. The game is all in 3D and full voiced.",
@@ -1713,7 +1713,7 @@
     },
     {
       "id": "eiyuden-chronicle-rising-vh",
-      "title_id": "",
+      "title_id": "010039B015CB6000",
       "name": "Eiyuden Chronicle: Rising",
       "genre": "Nhập vai",
       "description": "Eiyuden Chronicle: Rising is an action RPG set in the same world as Eiyuden Chronicle: Hundred Heroes.",
@@ -1727,7 +1727,7 @@
     },
     {
       "id": "eiyuden-chronicle-hundred-heroes",
-      "title_id": "",
+      "title_id": "0100ED9018F3E000",
       "name": "eiyuden chronicle hundred heroes",
       "genre": "Nhập vai",
       "description": "Eiyuden Chronicles: Hundred Heroes is designed to bring players a modern take on a classic JRPG experience. Get ready to lead 100+ playable characters through a war-torn world only you can save.",
@@ -1741,7 +1741,7 @@
     },
     {
       "id": "dying-light",
-      "title_id": "",
+      "title_id": "01008C8012920000",
       "name": "dying light",
       "genre": "Sinh tồn",
       "description": "You are a wanderer with the power to change the fate of The City. But your exceptional abilities come at a price.",
@@ -1755,7 +1755,7 @@
     },
     {
       "id": "dungeons-4",
-      "title_id": "",
+      "title_id": "0100F7901971C000",
       "name": "dungeons 4",
       "genre": "Mô phỏng",
       "description": "Dungeons 4 – The Good, the Bad and the Evil awaits the Absolute Evil and his more or less dedicated General Thalya with (train)wagon loads of evil work to do.",
@@ -1769,7 +1769,7 @@
     },
     {
       "id": "divinity-original-sin-2",
-      "title_id": "",
+      "title_id": "010027400CDC6000",
       "name": "divinity original sin 2",
       "genre": "Nhập vai",
       "description": "There can only be one God. The Divine is dead. The Void approaches. And the powers lying dormant within you are soon to awaken. The battle for Divinity has begun.",
@@ -1783,7 +1783,7 @@
     },
     {
       "id": "digimon-story-hacker-memory",
-      "title_id": "",
+      "title_id": "010014E00DB56000",
       "name": "digimon story hacker memory",
       "genre": "Nhập vai",
       "description": "Digimon Story: Cyber Sleuth – Hacker's Memory is a role-playing game, played from a third-person perspective where the player takes control of Keisuke Amasawa, a Digimon tamer who can command up to...",
@@ -1797,7 +1797,7 @@
     },
     {
       "id": "demon-slayer-sweep-the-board",
-      "title_id": "",
+      "title_id": "0100A7101B806000",
       "name": "demon slayer sweep the board",
       "genre": "Mô phỏng",
       "description": "Embark on an adventure through iconic settings from the anime Demon Slayer: Kimetsu no Yaiba in this action-packed board game.",
@@ -1811,7 +1811,7 @@
     },
     {
       "id": "demon-slayer-kimetsu-no-yaiba",
-      "title_id": "",
+      "title_id": "0100309016E7A000",
       "name": "demon slayer kimetsu no yaiba",
       "genre": "Mô phỏng",
       "description": "Embark on an adventure through iconic settings from the anime Demon Slayer: Kimetsu no Yaiba in this action-packed board game.",
@@ -1825,7 +1825,7 @@
     },
     {
       "id": "death-come-true",
-      "title_id": "",
+      "title_id": "010012B011AB2000",
       "name": "death come true",
       "genre": "Phiêu lưu",
       "description": "An authentic full motion video game from Kazutaka Kodaka, creator of the Danganronpa. Is this a game or a movie? The story reacts to your choices. The story takes place in a hotel.",
@@ -1839,7 +1839,7 @@
     },
     {
       "id": "dead-craft",
-      "title_id": "",
+      "title_id": "010088F01599C000",
       "name": "Deadcraft",
       "genre": "Sinh tồn",
       "description": "Farm the dead to stay alive in Deadcraft, a new twist on the zombie survival-action genre!",
@@ -1853,7 +1853,7 @@
     },
     {
       "id": "dead-cells",
-      "title_id": "",
+      "title_id": "0100646009FBE000",
       "name": "dead cells",
       "genre": "Hành động",
       "description": "Dead Cells is a 2D side-scrolling action platformer combining roguelike and Metroidvania design.",
@@ -1867,7 +1867,7 @@
     },
     {
       "id": "dave-the-diver",
-      "title_id": "",
+      "title_id": "010097F018538000",
       "name": "dave the diver",
       "genre": "Nhập vai",
       "description": "Dave the Diver is an action-adventure and management simulation game developed by Mintrocket.",
@@ -1881,7 +1881,7 @@
     },
     {
       "id": "darksiders-warmastered-edition",
-      "title_id": "",
+      "title_id": "0100E1400BA96000",
       "name": "darksiders warmastered edition",
       "genre": "Nhập vai",
       "description": "Deceived by the forces of evil into prematurely bringing about the end of the world, War – the first Horseman of the Apocalypse – stands accused of breaking the sacred law by inciting a war between...",
@@ -1895,7 +1895,7 @@
     },
     {
       "id": "darksiders-3",
-      "title_id": "",
+      "title_id": "0100F8F014190000",
       "name": "darksiders 3",
       "genre": "Nhập vai",
       "description": "Return to an apocalyptic planet Earth in Darksiders III, a hack-n-slash action adventure where players take on the role of FURY in her quest to hunt down and dispose of the Seven Deadly Sins.",
@@ -1909,7 +1909,7 @@
     },
     {
       "id": "darkest-dungeon",
-      "title_id": "",
+      "title_id": "01008F1008DA6000",
       "name": "darkest dungeon",
       "genre": "Nhập vai",
       "description": "Darkest Dungeon is a challenging gothic roguelike turn-based RPG about the psychological stresses of adventuring.",
@@ -1923,7 +1923,7 @@
     },
     {
       "id": "dark-souls-remastered",
-      "title_id": "",
+      "title_id": "01004AB00A260000",
       "name": "dark souls remastered",
       "genre": "Nhập vai",
       "description": "Dark Souls Remastered is a remastered version of the original game Dark Souls.",
@@ -1937,7 +1937,7 @@
     },
     {
       "id": "dredge",
-      "title_id": "",
+      "title_id": "01008CD0172D6000",
       "name": "dredge",
       "genre": "Nhập vai",
       "description": "Dredge is a fishing adventure with a sinister undercurrent. Sell your catch, upgrade your vessel and dredge the depths for long-buried relics.",
@@ -1951,7 +1951,7 @@
     },
     {
       "id": "don-t-starve",
-      "title_id": "",
+      "title_id": "0100751007ADA000",
       "name": "don t starve",
       "genre": "Sinh tồn",
       "description": "Don’t Starve is an uncompromising wilderness survival game full of science and magic. Enter a strange and unexplored world full of strange creatures, dangers, and surprises.",
@@ -1965,7 +1965,7 @@
     },
     {
       "id": "cuphead",
-      "title_id": "",
+      "title_id": "0100A5C00D162000",
       "name": "cuphead",
       "genre": "Hành động",
       "description": "Cuphead is a run-and-gun action game focused primarily on boss battles.",
@@ -1979,7 +1979,7 @@
     },
     {
       "id": "cult-of-the-lamb",
-      "title_id": "",
+      "title_id": "01002E7016C46000",
       "name": "cult of the lamb",
       "genre": "Nhập vai",
       "description": "Cult of the Lamb casts players in the role of a possessed lamb saved from annihilation by an ominous stranger, and must repay their debt by building a loyal following in his name.",
@@ -1993,7 +1993,7 @@
     },
     {
       "id": "crysis-remastered",
-      "title_id": "",
+      "title_id": "0100E66010ADE000",
       "name": "crysis remastered",
       "genre": "Hành động",
       "description": "With its 2007 release, Crysis set the industry standard for first person shooters with stunning visuals, highly evolved gameplay, and an enormous sandbox world.",
@@ -2007,7 +2007,7 @@
     },
     {
       "id": "crysis-3-remastered",
-      "title_id": "",
+      "title_id": "0100CD3010AE2000",
       "name": "crysis 3 remastered",
       "genre": "Hành động",
       "description": "Experience the single-player experience from the iconic first-person shooter, Crysis 3, optimized to take advantage of today's hardware in Crysis 3 Remastered.",
@@ -2021,7 +2021,7 @@
     },
     {
       "id": "crysis-2",
-      "title_id": "",
+      "title_id": "0100582010AE0000",
       "name": "crysis 2",
       "genre": "Hành động",
       "description": "Relive the legendary single-player campaign from the classic first-person shooter, Crysis 2, optimized for today's hardware in Crysis 2 Remastered.",
@@ -2035,7 +2035,7 @@
     },
     {
       "id": "crashlands",
-      "title_id": "",
+      "title_id": "010027100BD16000",
       "name": "crashlands",
       "genre": "Nhập vai",
       "description": "Crashlands is an outlandish story-driven-action-adventure set in a world of hidden magic and high technology.",
@@ -2049,7 +2049,7 @@
     },
     {
       "id": "crash-bandicoot-4-it-s-about-time",
-      "title_id": "",
+      "title_id": "010073401175E000",
       "name": "crash bandicoot 4 it s about time",
       "genre": "Hành động",
       "description": "Crash Bandicoot 4: It's About Time is the eighth Crash Bandicoot series game, though the fourth chronologically.",
@@ -2063,7 +2063,7 @@
     },
     {
       "id": "coffee-talk-2",
-      "title_id": "",
+      "title_id": "01004670193D6000",
       "name": "coffee talk 2",
       "genre": "Mô phỏng",
       "description": "Dust off your coffee machine and prepare your warmest smile to meet your customers again in the second episode of the much loved coffee brewing and heart-to-heart talking simulator; Coffee Talk...",
@@ -2077,7 +2077,7 @@
     },
     {
       "id": "chocobo-gp",
-      "title_id": "",
+      "title_id": "01006A30124CA000",
       "name": "chocobo gp",
       "genre": "Hành động",
       "description": "Get set for a new racing experience in Chocobo GP, featuring a roster of dozens of Chocobo characters, complete with their own unique abilities and variants.",
@@ -2091,7 +2091,7 @@
     },
     {
       "id": "child-of-light",
-      "title_id": "",
+      "title_id": "01007D000AD8A000",
       "name": "child of light",
       "genre": "Nhập vai",
       "description": "Own the Child of Light: Ultimate Edition with the full game plus seven add-on content packs.",
@@ -2105,7 +2105,7 @@
     },
     {
       "id": "chained-echoes",
-      "title_id": "",
+      "title_id": "0100C510166F0000",
       "name": "chained echoes",
       "genre": "Nhập vai",
       "description": "Take up your sword, channel your magic or board your Mech. Chained Echoes is a 16-bit SNES style RPG set in a fantasy world where dragons are as common as piloted mechanical suits.",
@@ -2119,7 +2119,7 @@
     },
     {
       "id": "celeste",
-      "title_id": "",
+      "title_id": "01002B30028F6000",
       "name": "celeste",
       "genre": "Hành động",
       "description": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall.",
@@ -2133,7 +2133,7 @@
     },
     {
       "id": "cat-quest-3",
-      "title_id": "",
+      "title_id": "010088501B8F2000",
       "name": "cat quest 3",
       "genre": "Nhập vai",
       "description": "In Cat Quest III you play as a purrivateer in a freely explorable 2.5D open-world swarming with Pi-rats. You can sail the seas in your ship for treasures galore!",
@@ -2147,7 +2147,7 @@
     },
     {
       "id": "crisis-core-ff7",
-      "title_id": "",
+      "title_id": "01004BC0166CC000",
       "name": "Crisis Core: Final Fantasy VII Reunion",
       "genre": "Nhập vai",
       "description": "Crisis Core: Final Fantasy VII - Reunion is an HD remaster of the smash hit prequel to Final Fantasy VII.",
@@ -2161,7 +2161,7 @@
     },
     {
       "id": "bright-memory-infinite-gold-edition",
-      "title_id": "",
+      "title_id": "01001A9018560000",
       "name": "bright memory infinite gold edition",
       "genre": "Hành động",
       "description": "Bright Memory: Infinite is an epic fusion of the FPS and action genres brought to you by indie developer FYQD-Studio.",
@@ -2175,7 +2175,7 @@
     },
     {
       "id": "bravely-default-2",
-      "title_id": "",
+      "title_id": "01006DC010326000",
       "name": "bravely default 2",
       "genre": "Nhập vai",
       "description": "A new world, a new story, and all-new Heroes of Light await in an original RPG experience arriving on the Nintendo Switch system in 2020!",
@@ -2203,7 +2203,7 @@
     },
     {
       "id": "bioshock",
-      "title_id": "",
+      "title_id": "0100AD10102B2000",
       "name": "bioshock",
       "genre": "Nhập vai",
       "description": "BioShock Remastered was released as a part of BioShock: The Collection and also available separately for PC.",
@@ -2217,7 +2217,7 @@
     },
     {
       "id": "bayonetta-3",
-      "title_id": "",
+      "title_id": "01004A4010FEA000",
       "name": "bayonetta 3",
       "genre": "Hành động",
       "description": "You’ve waited long enough. The witch. Is. Back! A new-look Bayonetta returns to battle foes with her signature Witch Time!",
