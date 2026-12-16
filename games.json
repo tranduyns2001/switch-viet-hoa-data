@@ -4,6 +4,34 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "stardew-valley",
+      "title_id": "",
+      "name": "stardew valley",
+      "genre": "Nhập vai",
+      "description": "Stardew Valley is an open-ended country-life RPG! You’ve inherited your grandfather’s old farm plot in Stardew Valley.",
+      "author": "",
+      "version": "unknown__0100E65002BB8000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Stardew-Valley/Stardew-Valley__vunknown__0100E65002BB8000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa93h.jpg",
+      "description_vi": "Stardew Valley là một game nhập vai cuộc sống nông thôn với thế giới mở! Bạn được thừa kế mảnh đất nông trại cũ của ông nội ở Thung lũng Stardew.",
+      "release_date": "2016-02-26"
+    },
+    {
+      "id": "star-ocean-the-second-story-r-switch",
+      "title_id": "",
+      "name": "star ocean the second story r switch",
+      "genre": "",
+      "description": "The highly acclaimed second instalment in the STAR OCEAN series, returns as STAR OCEAN THE SECOND STORY R. Space Date 366 - A Federation officer finds himself transported to a mystical planet.",
+      "author": "",
+      "version": "unknown__010065301A2E0000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Star-Ocean-The-Second-Story-R-Switch/Star-Ocean-The-Second-Story-R-Switch__vunknown__010065301A2E0000.rar",
+      "cover": "",
+      "description_vi": "Phần thứ hai được đánh giá cao trong loạt phim STAR OCEAN, trở lại với tên gọi STAR OCEAN THE SECOND STORY R. Space Date 366 - Một sĩ quan Liên bang thấy mình bị dịch chuyển đến một hành tinh huyền bí.",
+      "release_date": "2023-11-01"
+    },
+    {
       "id": "souldiers",
       "title_id": "",
       "name": "souldiers",
@@ -1360,20 +1388,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62ao.jpg",
       "description_vi": "Cuphead là một trò chơi hành động bắn súng tập trung chủ yếu vào các trận đấu trùm.",
       "release_date": "2017-09-29"
-    },
-    {
-      "id": "cult-of-the-lamb",
-      "title_id": "",
-      "name": "cult of the lamb",
-      "genre": "Nhập vai",
-      "description": "Cult of the Lamb casts players in the role of a possessed lamb saved from annihilation by an ominous stranger, and must repay their debt by building a loyal following in his name.",
-      "author": "",
-      "version": "unknown__01002E7016C46000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Cult-Of-The-Lamb/Cult-Of-The-Lamb__vunknown__01002E7016C46000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbwj.jpg",
-      "description_vi": "Cult of the Lamb đưa người chơi vào vai một con cừu bị ma ám, được một kẻ lạ mặt bí ẩn cứu thoát khỏi sự hủy diệt, và phải trả ơn bằng cách xây dựng một lượng tín đồ trung thành nhân danh hắn.",
-      "release_date": "2022-08-11"
     }
   ]
 }
