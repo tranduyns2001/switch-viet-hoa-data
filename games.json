@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "dead-craft",
+      "title_id": "",
+      "name": "dead craft",
+      "genre": "",
+      "description": "A small game about boss fights Mini-Dead is a short but intense boss fighting game, using a simple but incredibly effective game mechanic that runs at 144 fps which is perfect for those who want to...",
+      "author": "",
+      "version": "unknown__010088F01599C000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Dead-Craft/Dead-Craft__vunknown__010088F01599C000.rar",
+      "cover": "",
+      "description_vi": "Mini-Dead là một trò chơi nhỏ về các trận đấu trùm, ngắn nhưng gay cấn, sử dụng cơ chế chơi đơn giản nhưng cực kỳ hiệu quả, chạy ở tốc độ 144 khung hình/giây, hoàn hảo cho những ai muốn...",
+      "release_date": "2018-05-04"
+    },
+    {
       "id": "dave-the-diver",
       "title_id": "",
       "name": "dave the diver",
