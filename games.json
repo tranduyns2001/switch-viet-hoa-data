@@ -4,20 +4,6 @@
   "updated_at": "2026-12-16",
   "games": [
     {
-      "id": "gamedec-definitive-edition",
-      "title_id": "",
-      "name": "gamedec definitive edition",
-      "genre": "Nhập vai",
-      "description": "Gamedec is a single-player cyberpunk isometric RPG. You are a game detective, who solves crimes inside virtual worlds.",
-      "author": "",
-      "version": "unknown__01002A501869E000",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Gamedec-Definitive-Edition/Gamedec-Definitive-Edition__vunknown__01002A501869E000.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaw8r.jpg",
-      "description_vi": "Gamedec là một game nhập vai góc nhìn từ trên xuống theo phong cách cyberpunk dành cho người chơi đơn. Bạn vào vai một thám tử trong game, chuyên giải quyết các vụ án diễn ra trong thế giới ảo.",
-      "release_date": "2022-09-29"
-    },
-    {
       "id": "game-dev-tycoon",
       "title_id": "",
       "name": "game dev tycoon",
@@ -1262,20 +1248,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co616p.jpg",
       "description_vi": "Một game nhập vai hoàn toàn mới lấy bối cảnh thế giới của bộ anime nổi tiếng ONE PIECE! Vào vai các thành viên của băng hải tặc Mũ Rơm trong một cuộc phiêu lưu kỳ thú tại thế giới ONE PIECE!",
       "release_date": "2023-01-13"
-    },
-    {
-      "id": "mario-vs-donkey-kong",
-      "title_id": "",
-      "name": "mario vs donkey kong",
-      "genre": "Hành động",
-      "description": "A remake of the first game in the Mario vs. Donkey Kong series, originally released for the Game Boy Advance.",
-      "author": "",
-      "version": "1.0.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Mario-vs-Donkey-Kong/Mario-vs-Donkey-Kong__v1.0.0.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8eak.jpg",
-      "description_vi": "Đây là phiên bản làm lại của trò chơi đầu tiên trong loạt game Mario vs. Donkey Kong, ban đầu được phát hành cho hệ máy Game Boy Advance.",
-      "release_date": "2024-02-16"
     }
   ]
 }
