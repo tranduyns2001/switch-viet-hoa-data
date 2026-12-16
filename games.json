@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "my-hero-one-s-justice-2",
+      "title_id": "",
+      "name": "my hero one s justice 2",
+      "genre": "Hành động",
+      "description": "My Hero One's Justice 2, the over-the-top follow-up to the smash hit 3D arena fighter My Hero One's Justice, makes its heroic debut!",
+      "author": "",
+      "version": "unknown__01007E700DBF6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/My-Hero-One-s-Justice-2/My-Hero-One-s-Justice-2__vunknown__01007E700DBF6000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2hy5.jpg",
+      "description_vi": "My Hero One's Justice 2, phần tiếp theo hoành tráng của tựa game đối kháng 3D đình đám My Hero One's Justice, chính thức ra mắt!",
+      "release_date": "2020-03-12"
+    },
+    {
       "id": "my-friend-pedro",
       "title_id": "",
       "name": "my friend pedro",
@@ -1290,34 +1304,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9kr.jpg",
       "description_vi": "Một trò chơi nhập vai hành động kiểu rogue-lite, trong đó Zagreus, con trai của Hades, vị thần chết trong thần thoại Hy Lạp, cố gắng trốn thoát khỏi nhà và người cha hà khắc của mình bằng cách chiến đấu với linh hồn của người chết...",
       "release_date": "2020-09-17"
-    },
-    {
-      "id": "0100ba4026e94000",
-      "title_id": "",
-      "name": "0100BA4026E94000",
-      "genre": "",
-      "description": "Chưa có mô tả.",
-      "author": "LangMamMuoi",
-      "version": "1.1.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/0100ba4026e94000/0100ba4026e94000__v1.1.0.zip",
-      "cover": "",
-      "description_vi": "Chưa có mô tả.",
-      "release_date": ""
-    },
-    {
-      "id": "zengeon",
-      "title_id": "",
-      "name": "zengeon",
-      "genre": "Nhập vai",
-      "description": "Zengeon is an anime infused Action RPG and Roguelite with a selection of unique characters and varying play-styles.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Zengeon/Zengeon__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bzz.jpg",
-      "description_vi": "Zengeon là một game nhập vai hành động kết hợp yếu tố Roguelite lấy cảm hứng từ anime, với nhiều nhân vật độc đáo và lối chơi đa dạng.",
-      "release_date": "2019-06-24"
     }
   ]
 }
