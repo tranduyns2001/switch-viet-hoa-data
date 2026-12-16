@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "oceanhorn",
+      "title_id": "",
+      "name": "oceanhorn",
+      "genre": "Nhập vai",
+      "description": "You wake up and find a letter from your father. He is gone… The only lead is his old notebook and a mysterious necklace. What happened?",
+      "author": "",
+      "version": "unknown__01007D7001D0E000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Oceanhorn/Oceanhorn__vunknown__01007D7001D0E000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co262i.jpg",
+      "description_vi": "Bạn tỉnh dậy và thấy một lá thư từ cha mình. Ông ấy đã biến mất… Manh mối duy nhất là cuốn sổ tay cũ và một chiếc vòng cổ bí ẩn. Chuyện gì đã xảy ra?",
+      "release_date": "2015-03-17"
+    },
+    {
       "id": "nun-massacre",
       "title_id": "",
       "name": "nun massacre",
@@ -1304,34 +1318,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xh7.jpg",
       "description_vi": "Trải nghiệm nỗi kinh hoàng thầm lặng trong bức thư tình 1-bit gửi đến Junji Ito và H.P. Lovecraft. Điều hướng trong một thực tại roguelite địa ngục với lối chơi chiến đấu theo lượt và những lựa chọn khắc nghiệt.",
       "release_date": "2023-10-19"
-    },
-    {
-      "id": "witchspring3-refine-the-story-of-eirudy",
-      "title_id": "",
-      "name": "witchspring3 refine the story of eirudy",
-      "genre": "Nhập vai",
-      "description": "A lonely witch \"Eirudy\" who escaped from the witch hunt of an army and warriors, lives quietly in the remote deep forest.",
-      "author": "",
-      "version": "1.1__us__eu",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/WitchSpring3-ReFine-The-Story-of-Eirudy/WitchSpring3-ReFine-The-Story-of-Eirudy__v1.1__us__eu.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ro0.jpg",
-      "description_vi": "Một phù thủy cô độc tên là \"Eirudy\", người đã trốn thoát khỏi cuộc săn lùng phù thủy của một đội quân và các chiến binh, sống lặng lẽ trong khu rừng sâu hẻo lánh.",
-      "release_date": "2020-12-17"
-    },
-    {
-      "id": "vampyr",
-      "title_id": "",
-      "name": "vampyr",
-      "genre": "Nhập vai",
-      "description": "London, 1918. You are newly-turned Vampyr Dr. Jonathan Reid. As a doctor, you must find a cure to save the city’s flu-ravaged citizens. As a Vampyr, you are cursed to feed on those you vowed to heal.",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Vampyr/Vampyr__vunknown.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lrg.jpg",
-      "description_vi": "Luân Đôn, năm 1918. Bạn là bác sĩ Jonathan Reid, một người vừa biến thành ma cà rồng. Là một bác sĩ, bạn phải tìm ra phương thuốc để cứu những người dân thành phố đang bị dịch cúm tàn phá.",
-      "release_date": "2018-06-05"
     }
   ]
 }
