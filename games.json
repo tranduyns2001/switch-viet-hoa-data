@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "northgard",
+      "title_id": "",
+      "name": "northgard",
+      "genre": "Sinh tồn",
+      "description": "Northgard is a strategy game based on Norse mythology in which you control a clan of Vikings vying for the control of a mysterious newfound continent.",
+      "author": "",
+      "version": "unknown__0100A9E00D97A000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Northgard/Northgard__vunknown__0100A9E00D97A000.zip",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/guqifzispzew1rubnyzd.jpg",
+      "description_vi": "Northgard là một trò chơi chiến lược dựa trên thần thoại Bắc Âu, trong đó bạn điều khiển một bộ tộc Viking tranh giành quyền kiểm soát một lục địa mới bí ẩn.",
+      "release_date": "2018-03-07"
+    },
+    {
       "id": "nierautomata",
       "title_id": "",
       "name": "nierautomata",
@@ -1304,20 +1318,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lrg.jpg",
       "description_vi": "Luân Đôn, năm 1918. Bạn là bác sĩ Jonathan Reid, một người vừa biến thành ma cà rồng. Là một bác sĩ, bạn phải tìm ra phương thuốc để cứu những người dân thành phố đang bị dịch cúm tàn phá.",
       "release_date": "2018-06-05"
-    },
-    {
-      "id": "under-mine",
-      "title_id": "",
-      "name": "under mine",
-      "genre": "Khác",
-      "description": "A logic puzzle game - classic minesweeper with a modern twist.",
-      "author": "",
-      "version": "1.2.0",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Under-Mine/Under-Mine__v1.2.0.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vkn.jpg",
-      "description_vi": "Một trò chơi giải đố logic - trò chơi dò mìn cổ điển với một chút biến tấu hiện đại.",
-      "release_date": "2022-09-30"
     }
   ]
 }
