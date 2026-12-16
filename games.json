@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "la-noire",
+      "title_id": "",
+      "name": "la noire",
+      "genre": "Hành động",
+      "description": "L.A. Noire for PlayStation 4 and Xbox One delivers the complete original game and all additional downloadable content with a range of technical enhancements for greater visual fidelity and...",
+      "author": "",
+      "version": "unknown__0100830004FB6000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/La-Noire/La-Noire__vunknown__0100830004FB6000.rar",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ld0.jpg",
+      "description_vi": "Phiên bản L.A. Noire dành cho PlayStation 4 và Xbox One mang đến trọn vẹn trò chơi gốc và tất cả nội dung tải xuống bổ sung, cùng với một loạt các cải tiến kỹ thuật để nâng cao chất lượng hình ảnh và...",
+      "release_date": "2017-11-14"
+    },
+    {
       "id": "kingdom-come-deliverance",
       "title_id": "",
       "name": "kingdom come deliverance",
@@ -1262,34 +1276,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co21wr.jpg",
       "description_vi": "Trò chơi thứ tư trong series tiểu thuyết hình ảnh otome Amnesia.",
       "release_date": "2014-05-22"
-    },
-    {
-      "id": "persona-5-royal",
-      "title_id": "",
-      "name": "persona 5 royal",
-      "genre": "Nhập vai",
-      "description": "Persona 5 Royal is an enhanced version of the turn-based role-playing game Persona 5, set in modern-day Tokyo.",
-      "author": "",
-      "version": "1.11",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Persona-5-Royal/Persona-5-Royal__V1.11.zip.001",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclf1.jpg",
-      "description_vi": "Persona 5 Royal là phiên bản nâng cấp của trò chơi nhập vai theo lượt Persona 5, lấy bối cảnh Tokyo hiện đại.",
-      "release_date": "2019-10-31"
-    },
-    {
-      "id": "doraemon-friends-of-the-great-kingdom",
-      "title_id": "",
-      "name": "doraemon friends of the great kingdom",
-      "genre": "Mô phỏng",
-      "description": "Doraemon, Noby and their friends land on an unknown planet and decide to help a new friend fulfill his dreams—by farming! Plow the fields, harvest crops and tend to the animals.",
-      "author": "",
-      "version": "new.zip",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Doraemon-Friends-of-the-Great-Kingdom/Doraemon-Friends-of-the-Great-Kingdom__vnew.zip.zip",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4x7s.jpg",
-      "description_vi": "Doraemon, Noby và những người bạn của họ đáp xuống một hành tinh xa lạ và quyết định giúp một người bạn mới thực hiện ước mơ của mình—bằng cách làm nông! Cày ruộng, thu hoạch mùa màng và chăm sóc động vật.",
-      "release_date": "2022-11-01"
     }
   ]
 }
