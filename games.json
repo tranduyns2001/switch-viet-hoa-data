@@ -4,6 +4,20 @@
   "updated_at": "2026-12-16",
   "games": [
     {
+      "id": "nierautomata",
+      "title_id": "",
+      "name": "nierautomata",
+      "genre": "",
+      "description": "NieR: Automata is an action RPG, a sequel to Nier and a spin-off to the Drakenguard series.",
+      "author": "",
+      "version": "unknown__010056B015FE8000__0100B8E016F76000",
+      "status": "CO PATCH",
+      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/NierAutomata/NierAutomata__vunknown__010056B015FE8000__0100B8E016F76000.rar",
+      "cover": "",
+      "description_vi": "NieR: Automata là một game nhập vai hành động, phần tiếp theo của Nier và là một game ngoại truyện của series Drakenguard.",
+      "release_date": "2017-03-17"
+    },
+    {
       "id": "nexomon-extinction",
       "title_id": "",
       "name": "nexomon extinction",
@@ -1304,20 +1318,6 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vkn.jpg",
       "description_vi": "Một trò chơi giải đố logic - trò chơi dò mìn cổ điển với một chút biến tấu hiện đại.",
       "release_date": "2022-09-30"
-    },
-    {
-      "id": "hades",
-      "title_id": "",
-      "name": "hades",
-      "genre": "Nhập vai",
-      "description": "A rogue-lite hack and slash dungeon crawler in which Zagreus, son of Hades the Greek god of the dead, attempts to escape his home and his oppressive father by fighting the souls of the dead through...",
-      "author": "",
-      "version": "Chưa xác định",
-      "status": "CO PATCH",
-      "patch_url": "https://github.com/tranduyns2001/switch-viet-hoa-data/releases/download/Hades/Hades__vunknown.rar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9kr.jpg",
-      "description_vi": "Một trò chơi nhập vai hành động kiểu rogue-lite, trong đó Zagreus, con trai của Hades, vị thần chết trong thần thoại Hy Lạp, cố gắng trốn thoát khỏi nhà và người cha hà khắc của mình bằng cách chiến đấu với linh hồn của người chết...",
-      "release_date": "2020-09-17"
     }
   ]
 }
